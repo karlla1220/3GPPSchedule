@@ -14,10 +14,20 @@
     "content_type": "application/octet-stream",
     "content_disposition": null
   },
-  "agenda": null,
+  "agenda": {
+    "url": "https://www.3gpp.org/ftp/tsg_ran/WG2_RL2/TSGR2_136/Agenda/agenda.csv",
+    "name": "agenda.csv",
+    "size": 6189,
+    "sha256": "549f724a850bd121128e1eb3a26982fb566474459b17f57e7ed8645154eafd45",
+    "etag": "\"47db5f30b283dd1:0\"",
+    "last_modified": "Fri, 04 Dec 2026 05:42:02 GMT",
+    "ftp_modified": null,
+    "content_type": "application/octet-stream",
+    "content_disposition": null
+  },
   "email": {
     "list": "3GPP_TSG_RAN_WG2",
-    "checked_through": "2026-12-03T21:44:48+00:00"
+    "checked_through": "2026-12-04T05:58:28+00:00"
   },
   "metadata": {
     "starts_on": "2026-11-16",
