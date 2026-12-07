@@ -34,33 +34,10 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "7, 5",
+          "agenda_item": null,
           "group_header": "Early items",
-          "description": "Liaison activities of TSG RAN\nRAN WG reports/coordination",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "7",
-              "matched_agenda_item": "7",
-              "description": "Liaison activities of TSG RAN",
-              "hierarchy": [
-                {
-                  "agenda_item": "7",
-                  "description": "Liaison activities of TSG RAN"
-                }
-              ]
-            },
-            {
-              "agenda_item": "5",
-              "matched_agenda_item": "5",
-              "description": "RAN WG reports/coordination",
-              "hierarchy": [
-                {
-                  "agenda_item": "5",
-                  "description": "RAN WG reports/coordination"
-                }
-              ]
-            }
-          ],
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "grand_ballroom_a"
           ],
@@ -68,7 +45,11 @@
           "notes": [
             "Opening at 09:00"
           ],
-          "inferred_agenda_items": [],
+          "inferred_agenda_items": [
+            "1",
+            "5",
+            "7"
+          ],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -389,7 +370,7 @@
       ],
       "sessions": [
         {
-          "name": "ITU Adhoc",
+          "name": "TBD",
           "duration_minutes": 60,
           "start_time": "08:00",
           "end_time": "09:00",
@@ -398,7 +379,7 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "ITU Adhoc",
+          "group_header": "TBD",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
@@ -406,9 +387,7 @@
           ],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [
-            "6.1"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -1476,20 +1455,20 @@
       "caveats": []
     }
   ],
-  "source_file": "RAN#114 time plan v01.zip",
-  "generated_at": "2026-12-07 08:50",
+  "source_file": "RAN#114 time plan v02.zip",
+  "generated_at": "2026-12-07 12:49",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "RAN#114 time plan v01.zip",
+    "RAN#114 time plan v02.zip",
     "agenda.csv"
   ],
   "source_labels": {
-    "RAN#114 time plan v01.zip": "Time plan",
+    "RAN#114 time plan v02.zip": "Time plan",
     "agenda.csv": "Agenda"
   },
   "source_urls": {
-    "RAN#114 time plan v01.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v01.zip"
+    "RAN#114 time plan v02.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v02.zip"
   },
   "source_mails": {},
   "timezone": "America/New_York",
@@ -2185,7 +2164,7 @@
                 "text": "Band combination DB",
                 "color": "000000",
                 "strike": false,
-                "highlight": null,
+                "highlight": "yellow",
                 "bold": false,
                 "italic": false,
                 "underline": false,
@@ -2195,7 +2174,7 @@
                 "text": " (MCC): 2319",
                 "color": "000000",
                 "strike": false,
-                "highlight": null,
+                "highlight": "yellow",
                 "bold": false,
                 "italic": false,
                 "underline": false,
