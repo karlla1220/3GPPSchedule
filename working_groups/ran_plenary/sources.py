@@ -137,7 +137,7 @@ def meeting_dates(cfg, rows, previous) -> dict[str, meeting_turn.Dates]:
                                     {meeting_id(key): value for key, value in cfg['meetings'].items()})
 
 
-def select_timeplan(html: str, listing_url: str, previous: dict, dates: dict | None = None, now=None) -> dict:
+def listed_timeplans(html: str, listing_url: str) -> list[dict]:
     candidates = []
     skipped = []
     for anchor in BeautifulSoup(html, 'html.parser').find_all('a', href=True):
@@ -154,6 +154,13 @@ def select_timeplan(html: str, listing_url: str, previous: dict, dates: dict | N
                            'version': int(match.group(2)), 'listing_metadata': uploaded,
                            'uploaded_at': timestamp.group().replace('/', '-') if timestamp else ''})
     notices.unreadable_schedules('ran-plenary', 'RAN Plenary', skipped, FILE.fullmatch, FORMATS)
+    return candidates
+
+
+def select_timeplan(html: str, listing_url: str, previous: dict, dates: dict | None = None, now=None,
+                    more=()) -> dict:
+    """The timeplan to build from the Chair listing and more (Invitation/ copies)."""
+    candidates = [*listed_timeplans(html, listing_url), *more]
     if not candidates:
         raise NothingNewer('No RAN timeplan found in Chair listing')
     built = meeting_id(previous['meeting_number']) if previous.get('meeting_number') else None
@@ -162,7 +169,9 @@ def select_timeplan(html: str, listing_url: str, previous: dict, dates: dict | N
     candidates = [c for c in candidates if meeting_id(c['meeting_number']) == meeting]
     if not candidates:
         raise NothingNewer(f'No timeplan of {meeting} listed')
-    chosen = max(candidates, key=lambda c: (c['meeting_number'], c['version'], c['uploaded_at'], c['name']))
+    # The same version in the Chair folder wins over an Invitation/ copy.
+    chosen = max(candidates, key=lambda c: (c['meeting_number'], c['version'], c['url'].startswith(listing_url),
+                                            c['uploaded_at'], c['name']))
     old_rank = (previous.get('meeting_number', 0), previous.get('version', 0))
     if (chosen['meeting_number'], chosen['version']) < old_rank:
         raise NothingNewer('Chair listing would roll back the last successful timeplan')
@@ -217,17 +226,43 @@ def fetch_agenda(cfg, number, previous, http, cached, rows=None, dates=None, now
 
 
 
+def invitation_timeplans(cfg, previous, dates, rows, http, now) -> list[dict]:
+    """Timeplans in the meeting folders' Invitation/.
+
+    The chair puts the first versions there before the sync Chair folder
+    has them (RAN#114 v00 on 2026-12-07).
+    """
+    built = meeting_id(previous['meeting_number']) if previous.get('meeting_number') else None
+    folders = meeting_folders.resolve('ran-plenary', meeting_turn.to_read(built, dates, now), rows=rows,
+                                      override=cfg['meeting_specific_override'],
+                                      recorded=cfg['meeting_specific'], root=cfg['archive_url'], http=http)
+    found = []
+    for folder in folders.values():
+        url = folder + 'Invitation/'
+        try:
+            found += listed_timeplans(remote_files.get_listing(url, http=http).text, url)
+        except httpx.HTTPError as exc:
+            if not remote_files.is_absent(exc):
+                raise
+    return found
+
+
 def fetch_bundle(cfg, previous, http, cache_dir=DOWNLOADS / 'inputs', *, rows=None, now=None) -> Bundle:
     now = now or meeting_turn.right_now()
     dates = meeting_dates(cfg, rows, previous)
     try:
-        listing = remote_files.get_listing(cfg['chair_url'], http=http)
-        chosen = select_timeplan(listing.text, cfg['chair_url'], previous, dates, now)
-    except (httpx.HTTPError, NothingNewer) as exc:
-        absent = isinstance(exc, NothingNewer) or remote_files.is_absent(exc)
-        if not (absent and previous.get('timeplan')):
+        html = remote_files.get_listing(cfg['chair_url'], http=http).text
+    except httpx.HTTPError as exc:
+        if not (remote_files.is_absent(exc) and previous.get('timeplan')):
             raise
-        return built_bundle(cfg, previous, 'Chair folder absent' if isinstance(exc, httpx.HTTPError) else str(exc))
+        html = ''
+    try:
+        chosen = select_timeplan(html, cfg['chair_url'], previous, dates, now,
+                                 invitation_timeplans(cfg, previous, dates, rows, http, now))
+    except NothingNewer as exc:
+        if not previous.get('timeplan'):
+            raise
+        return built_bundle(cfg, previous, str(exc))
     cached = None
     try:
         cached = Bundle.load(cache_dir)

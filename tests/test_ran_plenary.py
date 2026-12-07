@@ -697,3 +697,24 @@ def test_venue_list_wins_over_last_build_zone_which_is_only_a_fallback(metadata)
     # Another venue never borrows the old zone.
     with pytest.raises(ValueError):
         pipeline.meeting_metadata(113, cfg, previous, None, broken, {**live, 'location': 'Lyon', 'country': 'FR'})
+
+
+def test_a_timeplan_in_the_meeting_invitation_folder_is_found_before_the_chair_folder_has_one(built, tmp_path):
+    # RAN#114 v00 was only in TSGR_114/Invitation/ while the sync Chair folder was empty.
+    invitation = sources.DEFAULTS['archive_url'] + 'TSGR_114/Invitation/'
+    v00 = 'RAN%23114%20time%20plan%20v00.zip'
+    rows = ROWS_113 + [{'Title': '3GPPRAN#114', 'TBId': 373, 'Id': 2, 'StartDate': '2026-12-07 09:00:00',
+                        'EndDate': '2026-12-10 17:00:00',
+                        'MtgDocURL': 'https://ftp.3gpp.org/tsg_ran/TSG_RAN/TSGR_114/Docs/'}]
+    listing = f'<table><tr><td><a href="{invitation}{v00}">{v00}</a></td><td>2026/11/20 10:00</td></tr></table>'
+    files = {CHAIR: chair_listing(), invitation: listing, invitation + v00: b'PK-inv'}
+    after = datetime.fromisoformat('2026-12-07T03:00+00:00')
+    with server(files) as http:
+        bundle = sources.fetch_bundle(sources.DEFAULTS, built, http, tmp_path / 'inputs', rows=rows, now=after)
+    assert (bundle.manifest['meeting_number'], bundle.timeplan) == (114, b'PK-inv')
+    # The same version in the Chair folder wins.
+    sources.remote_files.new_run()
+    files.update({CHAIR: chair_listing(v00), CHAIR + v00: b'PK-chair'})
+    with server(files) as http:
+        bundle = sources.fetch_bundle(sources.DEFAULTS, built, http, tmp_path / 'inputs', rows=rows, now=after)
+    assert bundle.timeplan == b'PK-chair'
