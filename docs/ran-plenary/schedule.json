@@ -582,7 +582,7 @@
           "stream": ""
         },
         {
-          "name": "Early items",
+          "name": "6G migration options, early items",
           "duration_minutes": 90,
           "start_time": "14:00",
           "end_time": "15:30",
@@ -590,10 +590,34 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": null,
-          "group_header": "Early items",
-          "description": null,
-          "agenda_descriptions": [],
+          "agenda_item": "8.3.1.1",
+          "group_header": "6G",
+          "description": "Migration options (including 6G-6G aggregation options)",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "8.3.1.1",
+              "matched_agenda_item": "8.3.1.1",
+              "description": "Migration options (including 6G-6G aggregation options)",
+              "hierarchy": [
+                {
+                  "agenda_item": "8",
+                  "description": "6G"
+                },
+                {
+                  "agenda_item": "8.3",
+                  "description": "Open REL-20 6G SIs"
+                },
+                {
+                  "agenda_item": "8.3.1",
+                  "description": "Study on 6G Radio [RAN1 led SI: FS_6G_Radio]"
+                },
+                {
+                  "agenda_item": "8.3.1.1",
+                  "description": "Migration options (including 6G-6G aggregation options)"
+                }
+              ]
+            }
+          ],
           "room_ids": [
             "grand_ballroom_a"
           ],
@@ -697,7 +721,7 @@
           "stream": ""
         },
         {
-          "name": "TBD",
+          "name": "Rel-21 Package (RAN4 NTN)",
           "duration_minutes": 60,
           "start_time": "18:00",
           "end_time": "19:00",
@@ -706,7 +730,7 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "TBD",
+          "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
@@ -714,7 +738,9 @@
           ],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [],
+          "inferred_agenda_items": [
+            "15.2.1"
+          ],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -1455,20 +1481,20 @@
       "caveats": []
     }
   ],
-  "source_file": "RAN#114 time plan v02.zip",
-  "generated_at": "2026-12-07 12:49",
+  "source_file": "RAN#114 time plan v03.zip",
+  "generated_at": "2026-12-07 18:08",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "RAN#114 time plan v02.zip",
+    "RAN#114 time plan v03.zip",
     "agenda.csv"
   ],
   "source_labels": {
-    "RAN#114 time plan v02.zip": "Time plan",
+    "RAN#114 time plan v03.zip": "Time plan",
     "agenda.csv": "Agenda"
   },
   "source_urls": {
-    "RAN#114 time plan v02.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v02.zip"
+    "RAN#114 time plan v03.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v03.zip"
   },
   "source_mails": {},
   "timezone": "America/New_York",
@@ -4183,7 +4209,7 @@
                 "text": "2425",
                 "color": "0000FF",
                 "strike": false,
-                "highlight": null,
+                "highlight": "yellow",
                 "bold": false,
                 "italic": false,
                 "underline": true,
@@ -4194,7 +4220,7 @@
                 "text": ", ",
                 "color": "000000",
                 "strike": false,
-                "highlight": null,
+                "highlight": "yellow",
                 "bold": false,
                 "italic": false,
                 "underline": false,
@@ -4204,7 +4230,7 @@
                 "text": "2556",
                 "color": "0000FF",
                 "strike": false,
-                "highlight": null,
+                "highlight": "yellow",
                 "bold": false,
                 "italic": false,
                 "underline": true,
