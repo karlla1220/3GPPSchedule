@@ -34,10 +34,33 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": null,
+          "agenda_item": "7, 5",
           "group_header": "Early items",
-          "description": null,
-          "agenda_descriptions": [],
+          "description": "Liaison activities of TSG RAN\nRAN WG reports/coordination",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "7",
+              "matched_agenda_item": "7",
+              "description": "Liaison activities of TSG RAN",
+              "hierarchy": [
+                {
+                  "agenda_item": "7",
+                  "description": "Liaison activities of TSG RAN"
+                }
+              ]
+            },
+            {
+              "agenda_item": "5",
+              "matched_agenda_item": "5",
+              "description": "RAN WG reports/coordination",
+              "hierarchy": [
+                {
+                  "agenda_item": "5",
+                  "description": "RAN WG reports/coordination"
+                }
+              ]
+            }
+          ],
           "room_ids": [
             "grand_ballroom_a"
           ],
@@ -45,11 +68,7 @@
           "notes": [
             "Opening at 09:00"
           ],
-          "inferred_agenda_items": [
-            "1",
-            "5",
-            "7"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -269,7 +288,7 @@
           "stream": ""
         },
         {
-          "name": "6G Diverse device types",
+          "name": "Rel-20 NTN DL compensation",
           "duration_minutes": 60,
           "start_time": "18:00",
           "end_time": "19:00",
@@ -277,30 +296,30 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "8.3.1.2",
-          "group_header": "6G",
-          "description": "Diverse device types",
+          "agenda_item": "9.3.1.6",
+          "group_header": "Rel-20",
+          "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
           "agenda_descriptions": [
             {
-              "agenda_item": "8.3.1.2",
-              "matched_agenda_item": "8.3.1.2",
-              "description": "Diverse device types",
+              "agenda_item": "9.3.1.6",
+              "matched_agenda_item": "9.3.1.6",
+              "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
               "hierarchy": [
                 {
-                  "agenda_item": "8",
-                  "description": "6G"
+                  "agenda_item": "9",
+                  "description": "NR"
                 },
                 {
-                  "agenda_item": "8.3",
-                  "description": "Open REL-20 6G SIs"
+                  "agenda_item": "9.3",
+                  "description": "Open REL-20 NR or NR+LTE WIs (not spectrum related)"
                 },
                 {
-                  "agenda_item": "8.3.1",
-                  "description": "Study on 6G Radio [RAN1 led SI: FS_6G_Radio]"
+                  "agenda_item": "9.3.1",
+                  "description": "Related to RAN1 led WIs"
                 },
                 {
-                  "agenda_item": "8.3.1.2",
-                  "description": "Diverse device types"
+                  "agenda_item": "9.3.1.6",
+                  "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]"
                 }
               ]
             }
@@ -537,7 +556,7 @@
           "stream": ""
         },
         {
-          "name": "Rel-20 NTN DL compensation",
+          "name": "6G Diverse device types",
           "duration_minutes": 60,
           "start_time": "12:30",
           "end_time": "13:30",
@@ -545,30 +564,30 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "9.3.1.6",
-          "group_header": "Rel-20",
-          "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
+          "agenda_item": "8.3.1.2",
+          "group_header": "6G",
+          "description": "Diverse device types",
           "agenda_descriptions": [
             {
-              "agenda_item": "9.3.1.6",
-              "matched_agenda_item": "9.3.1.6",
-              "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
+              "agenda_item": "8.3.1.2",
+              "matched_agenda_item": "8.3.1.2",
+              "description": "Diverse device types",
               "hierarchy": [
                 {
-                  "agenda_item": "9",
-                  "description": "NR"
+                  "agenda_item": "8",
+                  "description": "6G"
                 },
                 {
-                  "agenda_item": "9.3",
-                  "description": "Open REL-20 NR or NR+LTE WIs (not spectrum related)"
+                  "agenda_item": "8.3",
+                  "description": "Open REL-20 6G SIs"
                 },
                 {
-                  "agenda_item": "9.3.1",
-                  "description": "Related to RAN1 led WIs"
+                  "agenda_item": "8.3.1",
+                  "description": "Study on 6G Radio [RAN1 led SI: FS_6G_Radio]"
                 },
                 {
-                  "agenda_item": "9.3.1.6",
-                  "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]"
+                  "agenda_item": "8.3.1.2",
+                  "description": "Diverse device types"
                 }
               ]
             }
@@ -891,6 +910,29 @@
           "stream": ""
         },
         {
+          "name": "1st sweep / comebacks",
+          "duration_minutes": 90,
+          "start_time": "11:00",
+          "end_time": "12:30",
+          "day": "Wednesday",
+          "room_col_start": 2,
+          "room_col_end": 3,
+          "chair": null,
+          "agenda_item": null,
+          "group_header": "Comebacks",
+          "description": null,
+          "agenda_descriptions": [],
+          "room_ids": [
+            "grand_ballroom_a"
+          ],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [],
+          "email_details": [],
+          "part": null,
+          "stream": ""
+        },
+        {
           "name": "TBD",
           "duration_minutes": 60,
           "start_time": "12:30",
@@ -937,7 +979,7 @@
           "stream": ""
         },
         {
-          "name": "6G RAN study",
+          "name": "Comebacks",
           "duration_minutes": 90,
           "start_time": "14:00",
           "end_time": "15:30",
@@ -946,7 +988,7 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "6G",
+          "group_header": "Comebacks",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
@@ -954,10 +996,7 @@
           ],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [
-            "8.3.1",
-            "8.4.1"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -1009,7 +1048,7 @@
           "stream": ""
         },
         {
-          "name": "1st sweep / comebacks",
+          "name": "Comebacks",
           "duration_minutes": 120,
           "start_time": "16:00",
           "end_time": "18:00",
@@ -1247,7 +1286,7 @@
           "stream": ""
         },
         {
-          "name": "6G RAN study",
+          "name": "Comebacks",
           "duration_minutes": 90,
           "start_time": "11:00",
           "end_time": "12:30",
@@ -1256,7 +1295,7 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "6G",
+          "group_header": "Comebacks",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
@@ -1264,10 +1303,7 @@
           ],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [
-            "8.3.1",
-            "8.4.1"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -1440,20 +1476,20 @@
       "caveats": []
     }
   ],
-  "source_file": "RAN#114 time plan v00.zip",
-  "generated_at": "2026-12-06 23:13",
+  "source_file": "RAN#114 time plan v01.zip",
+  "generated_at": "2026-12-07 08:50",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "RAN#114 time plan v00.zip",
+    "RAN#114 time plan v01.zip",
     "agenda.csv"
   ],
   "source_labels": {
-    "RAN#114 time plan v00.zip": "Time plan",
+    "RAN#114 time plan v01.zip": "Time plan",
     "agenda.csv": "Agenda"
   },
   "source_urls": {
-    "RAN#114 time plan v00.zip": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Invitation/RAN%23114%20time%20plan%20v00.zip"
+    "RAN#114 time plan v01.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v01.zip"
   },
   "source_mails": {},
   "timezone": "America/New_York",
@@ -1572,13 +1608,14 @@
               },
               {
                 "text": "2270",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262270.zip"
               }
             ]
           },
@@ -1596,13 +1633,14 @@
               },
               {
                 "text": "2271",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262271.zip"
               }
             ]
           }
@@ -1662,7 +1700,7 @@
     {
       "id": "t1.r2",
       "title": "Incoming LSs",
-      "documents": "LS on Wireless Emergency Alerts: 2287\nLS on ISG SEM Launch: 2316\nLS on Sustainable AI in telecom networks: 2317\nRAN cc-ed. No presentation unless requested: 2293, 2301",
+      "documents": "LS on Wireless Emergency Alerts: 2287\nLS on ISG SEM Launch: 2316\nLS on Sustainable AI in telecom networks: 2317\nLS on International Optical NW towards 2030 from ITU-T: 2899\nRAN cc-ed. No presentation unless requested: 2293, 2301",
       "agenda_item": "7",
       "rich_text": {
         "title": [
@@ -1716,23 +1754,25 @@
               },
               {
                 "text": "2",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262287.zip"
               },
               {
                 "text": "287",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262287.zip"
               }
             ]
           },
@@ -1769,7 +1809,7 @@
                 "shading": null
               },
               {
-                "text": ": 2316",
+                "text": ": ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -1777,6 +1817,17 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2316",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262316.zip"
               }
             ]
           },
@@ -1793,7 +1844,7 @@
                 "shading": null
               },
               {
-                "text": ": 2317",
+                "text": ": ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -1801,6 +1852,82 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2317",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262317.zip"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "LS on",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " International Optical ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "NW",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " towards 2030 ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "from ITU-T: ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2899",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262899.zip"
               }
             ]
           },
@@ -1907,13 +2034,14 @@
               },
               {
                 "text": "2272",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262272.zip"
               },
               {
                 "text": ", RAN2:",
@@ -1937,13 +2065,14 @@
               },
               {
                 "text": "2274",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262274.zip"
               },
               {
                 "text": ", RAN3:",
@@ -1967,13 +2096,14 @@
               },
               {
                 "text": "2276",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262276.zip"
               },
               {
                 "text": ", ",
@@ -1997,13 +2127,14 @@
               },
               {
                 "text": "2278",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262278.zip"
               },
               {
                 "text": ", ",
@@ -2037,13 +2168,14 @@
               },
               {
                 "text": "2280",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262280.zip"
               }
             ]
           },
@@ -2106,7 +2238,7 @@
     {
       "id": "t1.r4",
       "title": "Rel-21 5G-Adv/LTE",
-      "documents": "Incoming LSs on NTN: 2314, 2315\nHigh level: 2727, 2837, 2811, 2840\nRAN1/2/3 NTN: 2322, 2333, 2343, 2346, 2349, 2350, 2351, 2363, 2364, 2381, 2386, 2403, 2408, 2419, 2534, 2535, 2536, 2552, 2569, 2578, 2594, 2623, 2644, 2646, 2663, 2711, 2716, 2768, 2779, 2791, 2795, 2796, 2812 – to be moderated by Sorour (RAN1 VC)\nRAN1/2/3 other topics: 2361, 2382, 2404, 2420, 2549, 2550, 2551, 2553, 2561, 2562, 2654, 2771 – to be moderated by Xiaodong (RAN1 Chair)\nRAN4 NTN: 2335, 2337, 2339, 2347, 2362, 2368, 2383, 2405, 2452, 2598, 2608, 2615, 2658, 2676, 2685, 2686, 2687, 2688, 2698, 2709, 2720, 2763, 2765, 2775, 2799, 2803, 2804 – to be moderated by Yang (RAN4 Chair)\nRAN4 other topics: 2338, 2340, 2384, 2406, 2579, 2597, 2609, 2633, 2649, 2659, 2710, 2764, 2774, 2825 – to be moderated by Xutao (RAN VC)",
+      "documents": "Incoming LSs on NTN: 2314, 2315, 2898\nHigh level: 2727, 2837, 2811, 2840, 2318\nRAN1/2/3 NTN: 2322, 2333, 2343, 2346, 2349, 2350, 2351, 2363, 2364, 2381, 2386, 2403, 2408, 2419, 2534, 2535, 2536, 2552, 2569, 2578, 2594, 2623, 2644, 2646, 2663, 2711, 2716, 2768, 2779, 2791, 2795, 2796, 2812 – to be moderated by Sorour (RAN1 VC)\nRAN1/2/3 other topics: 2361, 2382, 2404, 2420, 2549, 2550, 2551, 2553, 2561, 2562, 2654, 2771 – to be moderated by Xiaodong (RAN1 Chair)\nRAN4 NTN: 2335, 2337, 2339, 2347, 2362, 2368, 2383, 2405, 2452, 2598, 2608, 2615, 2658, 2676, 2685, 2686, 2687, 2688, 2698, 2709, 2720, 2763, 2765, 2775, 2799, 2803, 2804 – to be moderated by Yang (RAN4 Chair)\nRAN4 other topics: 2338, 2340, 2384, 2406, 2579, 2597, 2609, 2633, 2649, 2659, 2710, 2764, 2774, 2825 – to be moderated by Xutao (RAN VC)",
       "agenda_item": "15, 15.X, 15.X.X",
       "rich_text": {
         "title": [
@@ -2149,7 +2281,7 @@
                 "shading": null
               },
               {
-                "text": "ncoming LSs on NTN: 2314, 2315",
+                "text": "ncoming LSs on NTN: ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2157,6 +2289,59 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2314",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262314.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2315",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262315.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2898",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262898.zip"
               }
             ]
           },
@@ -2171,6 +2356,27 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2318",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262318.zip"
               }
             ]
           },
@@ -2319,7 +2525,27 @@
                 "shading": null
               },
               {
-                "text": " – to be moderated by Xutao (RAN VC)",
+                "text": " – to be moderated by ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "Xutao",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " (RAN VC)",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2385,7 +2611,7 @@
     {
       "id": "t1.r5",
       "title": "6G Diverse device types",
-      "documents": "RAN4 LS: 2302, 2303 (RAN cc-ed)\n2332, 2352, 2355, 2366, 2367, 2377, 2395, 2399, 2418, 2449, 2547, 2568, 2602, 2604, 2607, 2621, 2643, 2660, 2693, 2704, 2721, 2762, 2769, 2770, 2816, 2829 – to be moderated by Wanshi (Apple)",
+      "documents": "RAN4 LS: 2302, 2303 (RAN cc-ed)\nModerator summary: 2902\n2332, 2352, 2355, 2366, 2367, 2377, 2395, 2399, 2418, 2449, 2547, 2568, 2602, 2604, 2607, 2621, 2643, 2660, 2693, 2704, 2721, 2762, 2769, 2770, 2816, 2829 – to be moderated by Wanshi (Apple)",
       "agenda_item": "8.3.1.2",
       "rich_text": {
         "title": [
@@ -2429,16 +2655,28 @@
               },
               {
                 "text": "2",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262302.zip"
               },
               {
-                "text": "302, 2303 (RAN cc-ed)",
+                "text": "302",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262302.zip"
+              },
+              {
+                "text": ", 2303 (RAN cc-ed)",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2452,7 +2690,52 @@
           {
             "runs": [
               {
-                "text": "2332, 2352, 2355, 2366, 2367, 2377, 2395, 2399, 2418, 2449, 2547, 2568, 2602, 2604, 2607, 2621, 2643, 2660, 2693, 2704, 2721, 2762, 2769, 2770, 2816, 2829 – to be moderated by Wanshi (Apple)",
+                "text": "Moderator summary: ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2902",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262902.zip"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2332, 2352, 2355, 2366, 2367, 2377, 2395, 2399, 2418, 2449, 2547, 2568, 2602, 2604, 2607, 2621, 2643, 2660, 2693, 2704, 2721, 2762, 2769, 2770, 2816, 2829 – to be moderated by ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "Wanshi",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " (Apple)",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2520,7 +2803,7 @@
     {
       "id": "t1.r6",
       "title": "6G Migration options (including 6G-6G aggregation options)",
-      "documents": "LS on migration from NGMN: 2313\nSA2 LS: 2305\n2331, 2359, 2372, 2376, 2397, 2398, 2417, 2423, 2454, 2532, 2538, 2558, 2560, 2563, 2570, 2595, 2599, 2603, 2606, 2612, 2620, 2627, 2645, 2657, 2695, 2696, 2700, 2702, 2703, 2759, 2782, 2784, 2810, 2815, 2835 – to be moderated by Diana (RAN2 Chair)",
+      "documents": "LS on migration from NGMN: 2313\nSA2 LS: 2305\n2612, 2810, 2759, 2398, 2331, 2359, 2372, 2376, 2397, 2417, 2423, 2454, 2532, 2538, 2558, 2560, 2563, 2570, 2595, 2599, 2603, 2606, 2620, 2627, 2657, 2695, 2696, 2700, 2702, 2703, 2782, 2784, 2815, 2835 – to be moderated by Diana (RAN2 Chair)",
       "agenda_item": "8.3.1.1",
       "rich_text": {
         "title": [
@@ -2563,7 +2846,7 @@
                 "shading": null
               },
               {
-                "text": "S on migration from NGMN: 2313",
+                "text": "S on migration from NGMN: ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2571,6 +2854,17 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2313",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262313.zip"
               }
             ]
           },
@@ -2588,6 +2882,32 @@
               },
               {
                 "text": "2305",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262305.zip"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2612",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262612.zip"
+              },
+              {
+                "text": ", ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2595,13 +2915,82 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
-              }
-            ]
-          },
-          {
-            "runs": [
+              },
               {
-                "text": "2331, 2359, 2372, 2376, 2397, 2398, 2417, 2423, 2454, 2532, 2538, 2558, 2560, 2563, 2570, 2595, 2599, 2603, 2606, 2612, 2620, 2627, 2645, 2657, 2695, 2696, 2700, 2702, 2703, 2759, 2782, 2784, 2810, 2815, 2835",
+                "text": "2810",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262810.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2759",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262759.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2398",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262398.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2331, 2359, 2372, 2376, 2397, 2417, 2423, 2454, 2532, 2538, 2558, 2560, 2563, 2570, 2595, 2599, 2603, 2606, ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2620, 2627, 2657, 2695, 2696, 2700, 2702, 2703, 2782, 2784, 2815, 2835",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2713,23 +3102,25 @@
             "runs": [
               {
                 "text": "2",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262312.zip"
               },
               {
                 "text": "312",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262312.zip"
               }
             ]
           }
@@ -2819,7 +3210,18 @@
           {
             "runs": [
               {
-                "text": "2325, 2677, 2793",
+                "text": "2325",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262325.zip"
+              },
+              {
+                "text": ", ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2827,6 +3229,38 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2677",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262677.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2793",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262793.zip"
               }
             ]
           }
@@ -2879,7 +3313,7 @@
     {
       "id": "t1.r9",
       "title": "Rel-20 NR NTN using DL Compensation",
-      "documents": "2321, 2334, 2341, 2380, 2400, 2409, 2410, 2411, 2554, 2652, 2662, 2761, 2781, 2794, 2832, 2833, 2839 – to be moderated by Alberto (Qualcomm)",
+      "documents": "2410, 2321, 2839, 2334, 2341, 2380, 2400, 2409, 2411, 2554, 2652, 2662, 2761, 2781, 2794, 2832, 2833 – to be moderated by Alberto (Qualcomm)",
       "agenda_item": "9.3.1.6",
       "rich_text": {
         "title": [
@@ -2902,7 +3336,70 @@
           {
             "runs": [
               {
-                "text": "2321, 2334, 2341, 2380, 2400, 2409, 2410, 2411, 2554, 2652, 2662, 2761, 2781, 2794, 2832, 2833, 2839",
+                "text": "2410",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262410.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2321",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262321.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2839",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262839.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2334, 2341, 2380, 2400, 2409, 2411, 2554, 2652, 2662, 2761, 2781, 2794, 2832, 2833",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -2922,47 +3419,7 @@
                 "shading": null
               },
               {
-                "text": "– to be moderated by ",
-                "color": "000000",
-                "strike": false,
-                "highlight": null,
-                "bold": false,
-                "italic": false,
-                "underline": false,
-                "shading": null
-              },
-              {
-                "text": "Alberto",
-                "color": "000000",
-                "strike": false,
-                "highlight": null,
-                "bold": false,
-                "italic": false,
-                "underline": false,
-                "shading": null
-              },
-              {
-                "text": " (",
-                "color": "000000",
-                "strike": false,
-                "highlight": null,
-                "bold": false,
-                "italic": false,
-                "underline": false,
-                "shading": null
-              },
-              {
-                "text": "Qualcomm",
-                "color": "000000",
-                "strike": false,
-                "highlight": null,
-                "bold": false,
-                "italic": false,
-                "underline": false,
-                "shading": null
-              },
-              {
-                "text": ")",
+                "text": "– to be moderated by Alberto (Qualcomm)",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3020,7 +3477,7 @@
     {
       "id": "t1.r10",
       "title": "TEI20 on NR-NTN",
-      "documents": "RAN1 LS: 2298\n2342, 2348, 2412, 2650, 2661, 2780\nWID draft and motivation paper in 9.1.1: 2718, 2719",
+      "documents": "RAN1 LS: 2298\n2780, 2342, 2348, 2412, 2650, 2661\nWID draft and motivation paper in 9.1.1: 2718, 2719",
       "agenda_item": "9.5, 9.1.1",
       "rich_text": {
         "title": [
@@ -3053,7 +3510,7 @@
           {
             "runs": [
               {
-                "text": "RAN1 LS: 2298",
+                "text": "RAN1 LS: ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3061,13 +3518,55 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2298",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262298.zip"
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "2342, 2348, 2412, 2650, 2661, 2780",
+                "text": "2780",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262780.zip"
+              },
+              {
+                "text": ",",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2342, 2348, 2412, 2650, 2661",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3092,16 +3591,28 @@
               },
               {
                 "text": "2",
-                "color": "000000",
+                "color": "0000FF",
                 "strike": false,
                 "highlight": null,
                 "bold": false,
                 "italic": false,
-                "underline": false,
-                "shading": null
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262718.zip"
               },
               {
-                "text": "718, 2719",
+                "text": "718",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262718.zip"
+              },
+              {
+                "text": ", 2719",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3180,7 +3691,7 @@
     {
       "id": "t1.r11",
       "title": "Rel-20 Ambient IoT Phase 2",
-      "documents": "Check point: 2426, 2572, 2647, 2634\nBand combinations: 2611",
+      "documents": "Check point on DO-A: 2426, 2572, 2664, 2647, 2634\nBand combinations: 2611",
       "agenda_item": "9.3.1.4",
       "rich_text": {
         "title": [
@@ -3223,7 +3734,79 @@
           {
             "runs": [
               {
-                "text": "Check point: 2426, 2572, 2647, ",
+                "text": "Check point",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " on DO-A",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": ": 2426, ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2572",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262572.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2664",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262664.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2647, ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3267,7 +3850,7 @@
                 "shading": null
               },
               {
-                "text": "and combinations: 2611",
+                "text": "and combinations: ",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3275,6 +3858,17 @@
                 "italic": false,
                 "underline": false,
                 "shading": null
+              },
+              {
+                "text": "2611",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262611.zip"
               }
             ]
           }
@@ -3335,7 +3929,7 @@
     {
       "id": "t1.r12",
       "title": "Rel-20 AI/ML for NR air interface Phase 2",
-      "documents": "2388, 2610, 2682",
+      "documents": "2388, 2610, 2682, 2389 (revised WID)",
       "agenda_item": "9.3.1.3",
       "rich_text": {
         "title": [
@@ -3379,6 +3973,28 @@
             "runs": [
               {
                 "text": "2",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262388.zip"
+              },
+              {
+                "text": "388",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262388.zip"
+              },
+              {
+                "text": ", 2610, 2682",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3388,7 +4004,48 @@
                 "shading": null
               },
               {
-                "text": "388, 2610, 2682",
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2389",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262389.zip"
+              },
+              {
+                "text": " (",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "revised ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "WID)",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3455,8 +4112,141 @@
     },
     {
       "id": "t1.r13",
+      "title": "Rel-20 ISAC",
+      "documents": "RAN1 LS: 2299 (RAN cc-ed)\n2401, 2425, 2556",
+      "agenda_item": "",
+      "rich_text": {
+        "title": [
+          {
+            "runs": [
+              {
+                "text": "Rel-20 ISAC",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              }
+            ]
+          }
+        ],
+        "documents": [
+          {
+            "runs": [
+              {
+                "text": "RAN",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "1 LS: ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2299",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": " (RAN cc-ed)",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2401",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262401.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2425",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262425.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2556",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262556.zip"
+              }
+            ]
+          }
+        ],
+        "agenda_item": [
+          {
+            "runs": []
+          }
+        ]
+      },
+      "agenda_descriptions": []
+    },
+    {
+      "id": "t1.r14",
       "title": "Rel-21 6G WI high level direction",
-      "documents": "2323, 2326, 2344, 2360, 2369, 2373, 2374, 2375, 2385, 2413, 2414, 2416, 2421, 2422, 2424, 2531, 2533, 2555, 2573, 2596, 2605, 2613, 2614, 2617, 2628, 2653, 2655, 2665, 2681, 2694, 2697, 2712, 2715, 2717, 2766, 2767, 2798, 2814, 2828, 2845",
+      "documents": "2326, 2369, 2414, 2424, 2617, 2655, 2766, 2323, 2344, 2360, 2373, 2374, 2375, 2385, 2413, 2416, 2421, 2422, 2531, 2533, 2555, 2573, 2596, 2605, 2613, 2614, 2628, 2653, 2665, 2681, 2694, 2697, 2712, 2715, 2717, 2767, 2798, 2814, 2828, 2845",
       "agenda_item": "8.1",
       "rich_text": {
         "title": [
@@ -3489,7 +4279,154 @@
           {
             "runs": [
               {
-                "text": "2323, 2326, 2344, 2360, 2369, 2373, 2374, 2375, 2385, 2413, 2414, 2416, 2421, 2422, 2424, 2531, 2533, 2555, 2573, 2596, 2605, 2613, 2614, 2617, 2628, 2653, 2655, 2665, 2681, 2694, 2697, 2712, 2715, 2717, 2766, 2767, 2798, 2814, 2828, 2845",
+                "text": "2326",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262326.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2369",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262369.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2414",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262414.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2424",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262424.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2617",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262617.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2655",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262655.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2766",
+                "color": "0000FF",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": true,
+                "shading": null,
+                "href": "https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_114/Docs/RP-262766.zip"
+              },
+              {
+                "text": ", ",
+                "color": "000000",
+                "strike": false,
+                "highlight": null,
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "shading": null
+              },
+              {
+                "text": "2323, 2344, 2360, 2373, 2374, 2375, 2385, 2413, 2416, 2421, 2422, 2531, 2533, 2555, 2573, 2596, 2605, 2613, 2614, 2628, 2653, 2665, 2681, 2694, 2697, 2712, 2715, 2717, 2767, 2798, 2814, 2828, 2845",
                 "color": "000000",
                 "strike": false,
                 "highlight": null,
@@ -3547,9 +4484,9 @@
       ]
     },
     {
-      "id": "t1.r14",
+      "id": "t1.r15",
       "title": "Any other topics on 6G study",
-      "documents": "Security check point: 2311 (SA3 LS), 2310 (SA3 LS, RAN cc-ed), 2616, 2601, 2622, 2656\nRAN-CN interface: 2723, 2600, \n6G data collection and transfer framework: 2307 (SA2 LS), 2705, 2651\nInter-RAT mobility: 2636, 2699\n\n…\n…",
+      "documents": "Security check point: 2311 (SA3 LS), 2310 (SA3 LS, RAN cc-ed), 2616, 2601, 2622, 2656\nRAN-CN interface: 2723, 2600, \n6G data collection and transfer framework: 2307 (SA2 LS), 2705, 2651\nInter-RAT mobility: 2636, 2699\n…\n…",
       "agenda_item": "8.3.1",
       "rich_text": {
         "title": [
@@ -3716,9 +4653,6 @@
             ]
           },
           {
-            "runs": []
-          },
-          {
             "runs": [
               {
                 "text": "…",
@@ -3807,30 +4741,6 @@
       ]
     },
     {
-      "id": "t1.r15",
-      "title": "",
-      "documents": "",
-      "agenda_item": "",
-      "rich_text": {
-        "title": [
-          {
-            "runs": []
-          }
-        ],
-        "documents": [
-          {
-            "runs": []
-          }
-        ],
-        "agenda_item": [
-          {
-            "runs": []
-          }
-        ]
-      },
-      "agenda_descriptions": []
-    },
-    {
       "id": "t1.r16",
       "title": "",
       "documents": "",
@@ -3856,78 +4766,6 @@
     },
     {
       "id": "t1.r17",
-      "title": "",
-      "documents": "",
-      "agenda_item": "",
-      "rich_text": {
-        "title": [
-          {
-            "runs": []
-          }
-        ],
-        "documents": [
-          {
-            "runs": []
-          }
-        ],
-        "agenda_item": [
-          {
-            "runs": []
-          }
-        ]
-      },
-      "agenda_descriptions": []
-    },
-    {
-      "id": "t1.r18",
-      "title": "",
-      "documents": "",
-      "agenda_item": "",
-      "rich_text": {
-        "title": [
-          {
-            "runs": []
-          }
-        ],
-        "documents": [
-          {
-            "runs": []
-          }
-        ],
-        "agenda_item": [
-          {
-            "runs": []
-          }
-        ]
-      },
-      "agenda_descriptions": []
-    },
-    {
-      "id": "t1.r19",
-      "title": "",
-      "documents": "",
-      "agenda_item": "",
-      "rich_text": {
-        "title": [
-          {
-            "runs": []
-          }
-        ],
-        "documents": [
-          {
-            "runs": []
-          }
-        ],
-        "agenda_item": [
-          {
-            "runs": []
-          }
-        ]
-      },
-      "agenda_descriptions": []
-    },
-    {
-      "id": "t1.r20",
       "title": "",
       "documents": "",
       "agenda_item": "",
