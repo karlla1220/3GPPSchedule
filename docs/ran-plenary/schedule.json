@@ -9,7 +9,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -18,7 +18,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -34,41 +34,22 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "7, 5",
+          "agenda_item": null,
           "group_header": "Early items",
-          "description": "Liaison activities of TSG RAN\nRAN WG reports/coordination",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "7",
-              "matched_agenda_item": "7",
-              "description": "Liaison activities of TSG RAN",
-              "hierarchy": [
-                {
-                  "agenda_item": "7",
-                  "description": "Liaison activities of TSG RAN"
-                }
-              ]
-            },
-            {
-              "agenda_item": "5",
-              "matched_agenda_item": "5",
-              "description": "RAN WG reports/coordination",
-              "hierarchy": [
-                {
-                  "agenda_item": "5",
-                  "description": "RAN WG reports/coordination"
-                }
-              ]
-            }
-          ],
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [
             "Opening at 09:00"
           ],
-          "inferred_agenda_items": [],
+          "inferred_agenda_items": [
+            "1",
+            "5",
+            "7"
+          ],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -87,7 +68,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -104,13 +85,13 @@
           "day": "Monday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Xiaodong (RAN1 Chair)",
+          "chair": "Xiaodong",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -129,13 +110,13 @@
           "day": "Monday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Yang (RAN4 Chair)",
+          "chair": "Yang",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -160,7 +141,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -183,7 +164,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -200,7 +181,7 @@
           "day": "Monday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Wanshi (Apple)",
+          "chair": "Wanshi",
           "agenda_item": "8.3.1.2",
           "group_header": "6G",
           "description": "Diverse device types",
@@ -230,7 +211,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -253,7 +234,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -270,13 +251,13 @@
           "day": "Monday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Xutao (RAN VC)",
+          "chair": "Xutao",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -295,7 +276,7 @@
           "day": "Monday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Alberto (Qualcomm)",
+          "chair": "Alberto",
           "agenda_item": "9.3.1.6",
           "group_header": "Rel-20",
           "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
@@ -325,7 +306,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -372,7 +353,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -381,7 +362,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -402,7 +383,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -419,13 +400,13 @@
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Sorour (RAN1 VC)",
+          "chair": "Sorour",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -450,7 +431,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -473,7 +454,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -496,7 +477,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -519,7 +500,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -542,7 +523,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -561,7 +542,7 @@
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Wanshi (Apple)",
+          "chair": "Wanshi",
           "agenda_item": "8.3.1.2",
           "group_header": "6G",
           "description": "Diverse device types",
@@ -591,7 +572,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -608,7 +589,7 @@
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Diana (RAN2 Chair)",
+          "chair": "Diana",
           "agenda_item": "8.3.1.1",
           "group_header": "6G",
           "description": "Migration options (including 6G-6G aggregation options)",
@@ -638,7 +619,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -661,7 +642,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -678,7 +659,7 @@
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Alberto (Qualcomm)",
+          "chair": "Alberto",
           "agenda_item": "9.3.1.6",
           "group_header": "Rel-20",
           "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
@@ -708,7 +689,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -731,7 +712,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -748,13 +729,13 @@
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Xiaodong (RAN1 Chair)",
+          "chair": "Xiaodong",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -773,13 +754,13 @@
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Yang (RAN4 Chair)",
+          "chair": "Yang",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -828,7 +809,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -837,7 +818,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -858,7 +839,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -875,7 +856,7 @@
           "day": "Wednesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Alberto (Qualcomm)",
+          "chair": "Alberto",
           "agenda_item": "9.3.1.6",
           "group_header": "Rel-20",
           "description": "NR NTN using DL Compensation [New RAN1 led WI: NR_NTN_DLCOMP]",
@@ -905,7 +886,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -928,7 +909,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -938,7 +919,7 @@
           "stream": ""
         },
         {
-          "name": "TBD",
+          "name": "Rel-20 NTN 8 SSB",
           "duration_minutes": 30,
           "start_time": "10:30",
           "end_time": "11:00",
@@ -947,15 +928,17 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "TBD",
+          "group_header": "Rel-20",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [],
+          "inferred_agenda_items": [
+            "9.1.1"
+          ],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -968,13 +951,13 @@
           "day": "Wednesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Sorour (RAN1 VC)",
+          "chair": "Sorour",
           "agenda_item": null,
           "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -999,7 +982,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1022,7 +1005,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1039,7 +1022,7 @@
           "day": "Wednesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Wanshi (Apple)",
+          "chair": "Wanshi",
           "agenda_item": "8.3.1.2",
           "group_header": "6G",
           "description": "Diverse device types",
@@ -1069,7 +1052,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1092,7 +1075,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1115,7 +1098,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1138,7 +1121,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1161,7 +1144,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1184,7 +1167,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1207,7 +1190,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1254,7 +1237,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -1263,7 +1246,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -1284,7 +1267,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1307,7 +1290,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1330,7 +1313,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1353,7 +1336,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1376,7 +1359,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1399,7 +1382,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1422,7 +1405,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1445,7 +1428,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1455,7 +1438,7 @@
           "stream": ""
         },
         {
-          "name": "Comebacks",
+          "name": "Migrations, Comebacks",
           "duration_minutes": 90,
           "start_time": "14:00",
           "end_time": "15:30",
@@ -1468,7 +1451,32 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
+          ],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [
+            "8.3.1.1"
+          ],
+          "email_details": [],
+          "part": null,
+          "stream": ""
+        },
+        {
+          "name": "TBD",
+          "duration_minutes": 30,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "day": "Thursday",
+          "room_col_start": 2,
+          "room_col_end": 3,
+          "chair": null,
+          "agenda_item": null,
+          "group_header": "TBD",
+          "description": null,
+          "agenda_descriptions": [],
+          "room_ids": [
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1491,30 +1499,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
-          ],
-          "room_scope": "assigned",
-          "notes": [],
-          "inferred_agenda_items": [],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "TBD",
-          "duration_minutes": 30,
-          "start_time": "15:30",
-          "end_time": "16:00",
-          "day": "Thursday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": null,
-          "agenda_item": null,
-          "group_header": "TBD",
-          "description": null,
-          "agenda_descriptions": [],
-          "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1537,7 +1522,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [
@@ -1576,20 +1561,20 @@
       "caveats": []
     }
   ],
-  "source_file": "RAN#114 time plan v05.zip",
-  "generated_at": "2026-12-08 18:11",
+  "source_file": "RAN#114 time plan v06.zip",
+  "generated_at": "2026-12-09 08:33",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "RAN#114 time plan v05.zip",
+    "RAN#114 time plan v06.zip",
     "agenda.csv"
   ],
   "source_labels": {
-    "RAN#114 time plan v05.zip": "Time plan",
+    "RAN#114 time plan v06.zip": "Time plan",
     "agenda.csv": "Agenda"
   },
   "source_urls": {
-    "RAN#114 time plan v05.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v05.zip"
+    "RAN#114 time plan v06.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v06.zip"
   },
   "source_mails": {},
   "timezone": "America/New_York",
