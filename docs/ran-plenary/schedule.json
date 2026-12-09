@@ -9,7 +9,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -18,7 +18,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -39,7 +39,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [
@@ -68,7 +68,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -91,7 +91,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -116,7 +116,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -141,7 +141,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -164,7 +164,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -211,7 +211,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -234,7 +234,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -257,7 +257,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -306,7 +306,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -353,7 +353,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -362,7 +362,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -383,7 +383,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -406,7 +406,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -431,7 +431,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -454,7 +454,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -477,7 +477,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -500,7 +500,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -523,7 +523,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -572,7 +572,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -595,7 +595,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -620,7 +620,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -667,7 +667,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -690,7 +690,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -713,7 +713,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -738,7 +738,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -787,7 +787,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -796,7 +796,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -817,7 +817,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -864,7 +864,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -887,7 +887,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -910,7 +910,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -933,7 +933,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -958,7 +958,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1005,7 +1005,7 @@
             }
           ],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1028,7 +1028,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1053,7 +1053,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1076,7 +1076,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1099,7 +1099,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1124,7 +1124,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1147,7 +1147,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1157,7 +1157,7 @@
           "stream": ""
         },
         {
-          "name": "TBD",
+          "name": "Rel-21 Package (RAN4 NTN)",
           "duration_minutes": 60,
           "start_time": "18:00",
           "end_time": "19:00",
@@ -1166,15 +1166,17 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "TBD",
+          "group_header": "Rel-21 5G-Adv",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [],
+          "inferred_agenda_items": [
+            "15.2.1"
+          ],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -1217,7 +1219,7 @@
           "name": "Main: Grand Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-a",
+          "id": "grand_ballroom_a",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -1226,7 +1228,7 @@
           "name": "Breakout: Grand Ballroom B",
           "table_index": 0,
           "room_index_in_table": 0,
-          "id": "grand-ballroom-b",
+          "id": "grand_ballroom_b",
           "kind": "",
           "detail": "",
           "stream": ""
@@ -1247,7 +1249,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1270,7 +1272,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1293,7 +1295,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1316,7 +1318,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1339,7 +1341,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1362,7 +1364,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1385,7 +1387,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1408,7 +1410,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1431,7 +1433,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1456,7 +1458,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1479,7 +1481,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-b"
+            "grand_ballroom_b"
           ],
           "room_scope": "assigned",
           "notes": [],
@@ -1502,7 +1504,7 @@
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [
-            "grand-ballroom-a"
+            "grand_ballroom_a"
           ],
           "room_scope": "assigned",
           "notes": [
@@ -1541,20 +1543,20 @@
       "caveats": []
     }
   ],
-  "source_file": "RAN#114 time plan v07.zip",
-  "generated_at": "2026-12-09 10:51",
+  "source_file": "RAN#114 time plan v08.zip",
+  "generated_at": "2026-12-09 13:08",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "RAN#114 time plan v07.zip",
+    "RAN#114 time plan v08.zip",
     "agenda.csv"
   ],
   "source_labels": {
-    "RAN#114 time plan v07.zip": "Time plan",
+    "RAN#114 time plan v08.zip": "Time plan",
     "agenda.csv": "Agenda"
   },
   "source_urls": {
-    "RAN#114 time plan v07.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v07.zip"
+    "RAN#114 time plan v08.zip": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN/Inbox/Chair/RAN%23114%20time%20plan%20v08.zip"
   },
   "source_mails": {},
   "timezone": "America/New_York",
