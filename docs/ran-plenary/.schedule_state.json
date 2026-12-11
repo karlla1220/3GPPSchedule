@@ -28,6 +28,16 @@
     "content_type": "application/octet-stream",
     "content_disposition": null
   },
+  "portal_metadata": {
+    "starts_at": "2026-12-07T09:00:00-05:00",
+    "ends_at": "2026-12-10T17:00:00-05:00",
+    "starts_on": "2026-12-07",
+    "ends_on": "2026-12-10",
+    "location": "Boston",
+    "country": "US",
+    "portal_timezone": "(GMT-05:00) Eastern Time (US & Canada)",
+    "portal_id": 60802
+  },
   "metadata": {
     "starts_at": "2026-12-07T09:00:00-05:00",
     "ends_at": "2026-12-10T17:00:00-05:00",
