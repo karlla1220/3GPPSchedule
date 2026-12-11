@@ -22,21 +22,11 @@
     "name": "agenda.csv",
     "size": 14333,
     "sha256": "b439919cf7932199608fbc1ab439bfc60fa1b7007518bb7d42365b8b3a4fdf27",
-    "etag": "\"78c1b4a087dd1:0\"",
-    "last_modified": "Wed, 09 Dec 2026 05:42:02 GMT",
+    "etag": "\"842369593289dd1:0\"",
+    "last_modified": "Fri, 11 Dec 2026 05:42:03 GMT",
     "ftp_modified": null,
     "content_type": "application/octet-stream",
     "content_disposition": null
-  },
-  "portal_metadata": {
-    "starts_at": "2026-12-07T09:00:00-05:00",
-    "ends_at": "2026-12-10T17:00:00-05:00",
-    "starts_on": "2026-12-07",
-    "ends_on": "2026-12-10",
-    "location": "Boston",
-    "country": "US",
-    "portal_timezone": "(GMT-05:00) Eastern Time (US & Canada)",
-    "portal_id": 60802
   },
   "metadata": {
     "starts_at": "2026-12-07T09:00:00-05:00",
