@@ -11,10 +11,10 @@
     "uploaded_at": "2026-12-09 17:06",
     "size": 144667,
     "sha256": "b40ab821223d24cf24b1cc786524de5803d1a8eb3a65a3f91443b4a5540d9861",
-    "etag": "\"0cb95b0ff87dd1:0\"",
+    "etag": null,
     "last_modified": "Wed, 09 Dec 2026 17:06:54 GMT",
-    "ftp_modified": null,
-    "content_type": "application/x-zip-compressed",
+    "ftp_modified": "213 20261209170654",
+    "content_type": "application/octet-stream",
     "content_disposition": null
   },
   "agenda": {
