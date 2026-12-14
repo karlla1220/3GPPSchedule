@@ -51,7 +51,7 @@
     "ends_at": "2026-11-20T17:30:00-06:00"
   },
   "warnings": [
-    "RAN4 officials history unavailable (Server error '525 <none>' for url 'https://www.3gpp.org/dynareport?code=TSG-WG--R4--officialsHistory.htm'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/525); chairs shown as written",
+    "RAN4 officials history unavailable (The read operation timed out); chairs shown as written",
     "tue-r3c4: '[216][217] NR_UE_OTA_Enh & [219] 6G_testability_OTA, Chaired by Ruixin Wang (vivo)' names topic 219, not its number; agenda items left out",
     "thu-r3c4: '[206] NR_Mob_Ph5_RRM, Chaired by Hua Li (Apple)' names topic 207, not its number; agenda items left out"
   ],
