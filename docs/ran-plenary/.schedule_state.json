@@ -7,7 +7,7 @@
     "name": "RAN#114 time plan v08.zip",
     "meeting_number": 114,
     "version": 8,
-    "listing_metadata": "RAN#114 time plan v08.zip 2026/12/09 17:06 141,2 KB",
+    "listing_metadata": "RAN#114 time plan v08.zip 2026/12/09 17:06 144667",
     "uploaded_at": "2026-12-09 17:06",
     "size": 144667,
     "sha256": "b40ab821223d24cf24b1cc786524de5803d1a8eb3a65a3f91443b4a5540d9861",
@@ -27,16 +27,6 @@
     "ftp_modified": null,
     "content_type": "application/octet-stream",
     "content_disposition": null
-  },
-  "portal_metadata": {
-    "starts_at": "2026-12-07T09:00:00-05:00",
-    "ends_at": "2026-12-10T17:00:00-05:00",
-    "starts_on": "2026-12-07",
-    "ends_on": "2026-12-10",
-    "location": "Boston",
-    "country": "US",
-    "portal_timezone": "(GMT-05:00) Eastern Time (US & Canada)",
-    "portal_id": 60802
   },
   "metadata": {
     "starts_at": "2026-12-07T09:00:00-05:00",
