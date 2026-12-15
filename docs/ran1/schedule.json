@@ -6,7 +6,7 @@
       "day_name": "Monday",
       "rooms": [
         {
-          "name": "Main",
+          "name": "Champions Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
           "id": "",
@@ -15,7 +15,7 @@
           "stream": ""
         },
         {
-          "name": "Brk1",
+          "name": "BMO 225-226",
           "table_index": 0,
           "room_index_in_table": 1,
           "id": "",
@@ -24,7 +24,7 @@
           "stream": ""
         },
         {
-          "name": "Brk2",
+          "name": "BMO 214-215",
           "table_index": 0,
           "room_index_in_table": 2,
           "id": "",
@@ -33,7 +33,7 @@
           "stream": ""
         },
         {
-          "name": "Offline1",
+          "name": "BMO 212",
           "table_index": 1,
           "room_index_in_table": 0,
           "id": "",
@@ -42,7 +42,7 @@
           "stream": ""
         },
         {
-          "name": "Offline2",
+          "name": "BMO 221",
           "table_index": 1,
           "room_index_in_table": 1,
           "id": "",
@@ -188,7 +188,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 10:00-10:30 Main + Brk1 + Brk2",
+              "session": "Mon 10:00-10:30 Champions Ballroom A + BMO 225-226 + BMO 214-215",
               "quote": "online discussion at 10:00 on Monday morning, you may prioritize the proposals in section 4",
               "mode": "online",
               "summary": "Online discussion on Section 4 proposals",
@@ -202,23 +202,6 @@
               "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;ebeb71a2.2611c",
               "author": "songxinghua",
               "sent": "2026-11-15T01:12:58-06:00"
-            },
-            {
-              "kind": "session",
-              "session": "Mon 10:00-10:30 Main + Brk1 + Brk2",
-              "quote": "Really appreciated if the first-round comments can be provided before 9:00 AM before the first online session.",
-              "mode": "online",
-              "summary": "First-round comments due before 9:00 AM for the first online session",
-              "topics": [],
-              "day": "Monday",
-              "input_due": {
-                "at": "09:00"
-              },
-              "split": [],
-              "mail": "1f7a387c.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;1f7a387c.2611c",
-              "author": "songxinghua",
-              "sent": "2026-11-15T06:05:45-06:00"
             }
           ],
           "part": null,
@@ -329,7 +312,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 11:20-12:00 Main + Brk1 + Brk2",
+              "session": "Mon 11:20-12:00 Champions Ballroom A + BMO 225-226 + BMO 214-215",
               "quote": "I plan to use this document for discussion on Monday morning session. The list of proposals that I would like to start with are provided in Section 2.",
               "mode": null,
               "summary": "Discussion on Monday morning based on moderator summary v00 (Section 2)",
@@ -399,7 +382,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 12:00-12:30 Main + Brk1 + Brk2",
+              "session": "Mon 12:00-12:30 Champions Ballroom A + BMO 225-226 + BMO 214-215",
               "quote": "For the online/offline discussions on 11/16 Mon, please first focus on Section 2, 3, 4, 5 and proposals with [High].",
               "mode": "online",
               "summary": "Focus on Section 2, 3, 4, 5 and [High] proposals",
@@ -419,7 +402,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 12:00-12:30 Main + Brk1 + Brk2",
+              "session": "Mon 12:00-12:30 Champions Ballroom A + BMO 225-226 + BMO 214-215",
               "quote": "The following is uploaded to Index for online discussion. We will briefly discuss Section 2 before goes to proposals in Section 1.5",
               "mode": "online",
               "summary": "Online discussion on Section 2 and proposals in Section 1.5",
@@ -493,7 +476,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 11:00-11:40 Offline1",
+              "session": "Mon 11:00-11:40 BMO 212",
               "quote": "We will have our first offline after morning coffee break.",
               "mode": "offline",
               "summary": "First offline session after morning coffee break",
@@ -507,7 +490,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 11:00-11:40 Offline1",
+              "session": "Mon 11:00-11:40 BMO 212",
               "quote": "For the offline, we will start from non-AI part.",
               "mode": "offline",
               "summary": "Offline will start from non-AI part",
@@ -523,7 +506,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 11:00-11:40 Offline1",
+              "session": "Mon 11:00-11:40 BMO 212",
               "quote": "For today’s offline/online, let’s start with the observations on CJT and CJTC -> AP/P  ->DLable, etc , if time is allowed.",
               "mode": "offline",
               "summary": "Start with observations on CJT and CJTC, then AP/P and DLable",
@@ -649,7 +632,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 12:05-12:30 Offline1",
+              "session": "Mon 12:05-12:30 BMO 212",
               "quote": "Our first offline session is at 12:05pm on Monday.",
               "mode": "offline",
               "summary": "First offline session",
@@ -771,7 +754,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 11:40-12:00 Offline2",
+              "session": "Mon 11:40-12:00 BMO 221",
               "quote": "we will have an offline session on Monday at 11:40 AM",
               "mode": "offline",
               "summary": "Offline session",
@@ -840,7 +823,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 12:00-12:30 Offline2",
+              "session": "Mon 12:00-12:30 BMO 221",
               "quote": "Our first offline session then follow-by an online session will be on Monday noon starting from around 12:00pm Calgary local time. To allow some FL processing time to revise proposals, please share your inputs if possible by Monday 10:00 AM",
               "mode": "offline",
               "summary": "Offline session starting around 12:00",
@@ -858,7 +841,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 12:00-12:30 Offline2",
+              "session": "Mon 12:00-12:30 BMO 221",
               "quote": "The FLS that I will be using for Monday’s offline session is uploaded under the folder “Monday_offline”. ... Proposals to be discussed in this offline are in Section 4.1.",
               "mode": "offline",
               "summary": "FLS uploaded for Monday offline; proposals to discuss are in Section 4.1",
@@ -931,7 +914,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:00-15:00 Main",
+              "session": "Mon 14:00-15:00 Champions Ballroom A",
               "quote": "Please take a look before online. It seem they are two observations that can be handled early, i.e. afternoon online.",
               "mode": "online",
               "summary": "Discuss CJT and CJTC observations, then AP/P and DLable",
@@ -950,7 +933,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:00-15:00 Main",
+              "session": "Mon 14:00-15:00 Champions Ballroom A",
               "quote": "The following observations/proposal are to be proposed today’s online.",
               "mode": "online",
               "summary": "Observation A.2-1 (CJT codebook) proposed for today's online",
@@ -966,7 +949,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:00-15:00 Main",
+              "session": "Mon 14:00-15:00 Champions Ballroom A",
               "quote": "We will use this version for online discussion later. I’ll discuss P5.1, P4.2-5, O4.2-2 and others, if time allows.",
               "mode": "online",
               "summary": "Online discussion covering P5.1, P4.2-5, O4.2-2 and others using v035_Futurewei3_Mod2",
@@ -1038,7 +1021,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:00-15:35 Main",
+              "session": "Mon 15:00-15:35 Champions Ballroom A",
               "quote": "The proposals for discussion in the 1st online session are listed in Section 3.2.",
               "mode": "online",
               "summary": "Discuss proposals listed in Section 3.2",
@@ -1107,7 +1090,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:35-16:05 Main",
+              "session": "Mon 15:35-16:05 Champions Ballroom A",
               "quote": "Proposals/observations for online are provided in section 4.",
               "mode": "online",
               "summary": "Proposals/observations for online provided in Section 4",
@@ -1180,7 +1163,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 16:05-16:30 Main",
+              "session": "Mon 16:05-16:30 Champions Ballroom A",
               "quote": "The final version (R1-2609716) with the proposals for today online can be found in the draft folder",
               "mode": "online",
               "summary": "Online session with final proposals in R1-2609716",
@@ -1240,7 +1223,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:00-14:40 Brk1",
+              "session": "Mon 14:00-14:40 BMO 225-226",
               "quote": "The FLS for today online has been uploaded into the inbox in R1-2609258.\nThe proposals for discussion/and potentiel agreements coud be found within section 13.",
               "mode": "online",
               "summary": "FLS uploaded in R1-2609258; proposals for discussion/agreements in section 13",
@@ -1302,7 +1285,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:40-15:00 Brk1",
+              "session": "Mon 14:40-15:00 BMO 225-226",
               "quote": "If you provide your comments by lunch break on Monday I will try to take them into account for the 1st online session.",
               "mode": "online",
               "summary": "1st online session (comments by Monday lunch break)",
@@ -1364,7 +1347,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:00-15:40 Brk1",
+              "session": "Mon 15:00-15:40 BMO 225-226",
               "quote": "If you enter your comments by Monday lunch time, I will try to take them into account for the first online session.",
               "mode": "online",
               "summary": "First online session; enter comments marked [HIGH**] by Monday lunch time",
@@ -1473,7 +1456,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:00-14:30 Brk2",
+              "session": "Mon 14:00-14:30 BMO 214-215",
               "quote": "I plan to take the Q3-1-1, Q3-2 and Q3-3-1 on Monday online at 14:00. Comments provided by Monday noon Calgary time will make it to my processing.",
               "mode": "online",
               "summary": "Online discussion on Q3-1-1, Q3-2, and Q3-3-1",
@@ -1549,7 +1532,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:30-15:20 Brk2",
+              "session": "Mon 14:30-15:20 BMO 214-215",
               "quote": "For the online discussion, I plan to also address the FL proposal [P1-1-2] and FL proposal [P1-2-2] first.",
               "mode": "online",
               "summary": "Online discussion to first address proposals [P1-1-2] and [P1-2-2]",
@@ -1566,7 +1549,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:30-15:20 Brk2",
+              "session": "Mon 14:30-15:20 BMO 214-215",
               "quote": "R1-2609865 is now available in Inbox for online session. Please check the proposals in Section 2.2.",
               "mode": "online",
               "summary": "R1-2609865 available for online session; check Section 2.2 proposals",
@@ -1639,7 +1622,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:20-15:50 Brk2",
+              "session": "Mon 15:20-15:50 BMO 214-215",
               "quote": "followed by an online session at 3:20 PM",
               "mode": "online",
               "summary": "Online session",
@@ -1708,7 +1691,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:50-16:30 Brk2",
+              "session": "Mon 15:50-16:30 BMO 214-215",
               "quote": "then follow-by an online session will be on Monday noon starting from around 12:00pm Calgary local time.",
               "mode": "online",
               "summary": "Online session following the offline session",
@@ -1773,7 +1756,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:00-14:25 Offline1",
+              "session": "Mon 14:00-14:25 BMO 212",
               "quote": "We will have a short offline and an online session on Monday. The plan is to start with Proposal 1-1 followed by Proposal 1-3 (if time allows).",
               "mode": "offline",
               "summary": "Offline session on Proposals 1-1 and 1-3",
@@ -1838,7 +1821,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:25-14:50 Offline1",
+              "session": "Mon 14:25-14:50 BMO 212",
               "quote": "On Monday, we have short offline and then online, for which I plan to focus on section 3.1 and time permitting 2.2/2.3/2.4.",
               "mode": "offline",
               "summary": "Offline on Monday covering section 3.1 and time permitting 2.2/2.3/2.4",
@@ -1855,7 +1838,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:25-14:50 Offline1",
+              "session": "Mon 14:25-14:50 BMO 212",
               "quote": "For the upcoming offline, our plan remains as I informed earlier: starting section 3.1, followed by 2.2/2.3/2.4 (if time permits), using v26 from Qualcomm.",
               "mode": "offline",
               "summary": "Offline discussing section 3.1, then 2.2/2.3/2.4 (time permitting), using v26",
@@ -1926,7 +1909,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:50-15:30 Offline1",
+              "session": "Mon 14:50-15:30 BMO 212",
               "quote": "Note that we HAVE off/online time on Monday in this meeting",
               "mode": "offline",
               "summary": "Monday offline session",
@@ -1940,7 +1923,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:50-15:30 Offline1",
+              "session": "Mon 14:50-15:30 BMO 212",
               "quote": "(Note that we HAVE off/online time on Monday in this meeting)",
               "mode": "offline",
               "summary": "Offline session on Monday",
@@ -1954,7 +1937,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:50-15:30 Offline1",
+              "session": "Mon 14:50-15:30 BMO 212",
               "quote": "Monday Offline (PM 2:50 ~ PM 3:30): DMRS related proposals\n*\tProposal 4.1.1-2: Extend Nmax=48 for both waveforms\n*\tProposal 4.1.1-3: FD-OCC sequence\n*\tProposal 4.1.1-4: Orphan RE",
               "mode": "offline",
               "summary": "Monday offline on DMRS related proposals (4.1.1-2 to 4.4.1-1)",
@@ -2034,7 +2017,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:30-15:50 Offline1",
+              "session": "Mon 15:30-15:50 BMO 212",
               "quote": "The first Offline session on Monday will take place already at 15:30. I will do my best to consider comments received before the lunch break, i.e., at 12:30.",
               "mode": "offline",
               "summary": "Offline session on Monday; comments requested by 12:30",
@@ -2110,7 +2093,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 15:50-16:30 Offline1",
+              "session": "Mon 15:50-16:30 BMO 212",
               "quote": "The plan for today's offline session regarding the RS part is to discuss\nproposal 5-2, using proposal 5-1 as a backup.",
               "mode": "offline",
               "summary": "Offline RS part: discuss proposal 5-2 (backup proposal 5-1)",
@@ -2178,7 +2161,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:00-14:30 Offline2",
+              "session": "Mon 14:00-14:30 BMO 221",
               "quote": "The first offline session is Monday 14:00pm",
               "mode": "offline",
               "summary": "First offline session",
@@ -2236,7 +2219,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 14:30-16:00 Offline2",
+              "session": "Mon 14:30-16:00 BMO 221",
               "quote": "The offline session at Monday will start from 2:30pm. Therefore, please provide your comments by 11:00am at latest.\n-          The plan is to start with profile-based and scattering point/object based me",
               "mode": "offline",
               "summary": "Monday offline from 14:30; comments due by 11:00",
@@ -2257,7 +2240,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 14:30-16:00 Offline2",
+              "session": "Mon 14:30-16:00 BMO 221",
               "quote": "As ISAC offline session starts at 2:30 pm on Monday, it would be great to provide responses as early as possible.",
               "mode": "offline",
               "summary": "ISAC offline session starts at 2:30 pm; provide responses as early as possible",
@@ -2320,7 +2303,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 16:00-16:30 Offline2",
+              "session": "Mon 16:00-16:30 BMO 221",
               "quote": "Our first offline session is at 4:00pm on Monday. Please provide your inputs (if any ) by 12:00pm of Monday Calgary time.",
               "mode": "offline",
               "summary": "First offline session; inputs due by 12:00 Monday",
@@ -2406,7 +2389,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 17:00-17:50 Main",
+              "session": "Mon 17:00-17:50 Champions Ballroom A",
               "quote": "Since WUS (10.6.x) has its first online session at 17:00 on Monday, and considering the slow speed for uploading comments, please prioritize comments for sections of FL comments and proposals marked as HIGH. For that session, I will have a first cut-off on Monday at 15:00.",
               "mode": "online",
               "summary": "Online session for 10.6.x; comments cut-off at 15:00",
@@ -2426,7 +2409,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 17:00-17:50 Main",
+              "session": "Mon 17:00-17:50 Champions Ballroom A",
               "quote": "As we will have an online at 17.00pm on Monday, please provide your comments to Proposal 5.2.2-1 and Proposal 4.2.5-1 before 15:00 Monday local time",
               "mode": "online",
               "summary": "Online session; comments on Proposals 5.2.2-1 & 4.2.5-1 due by 15:00 Monday",
@@ -2447,7 +2430,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 17:00-17:50 Main",
+              "session": "Mon 17:00-17:50 Champions Ballroom A",
               "quote": "proposals for today’s online discussion",
               "mode": "online",
               "summary": "Online discussion on Sec. 2 proposals",
@@ -2466,7 +2449,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 17:00-17:50 Main",
+              "session": "Mon 17:00-17:50 Champions Ballroom A",
               "quote": "R1-2610895 is available in the inbox, for Monday online session. Considering Proposals based on evaluation results need more time to discuss offline, the following proposal will be brought up during Monday online session",
               "mode": "online",
               "summary": "Online session to discuss Proposal #6-1a (R1-2610895)",
@@ -2580,7 +2563,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 18:20-18:40 Main",
+              "session": "Mon 18:20-18:40 Champions Ballroom A",
               "quote": "We will have a short offline and an online session on Monday. The plan is to start with Proposal 1-1 followed by Proposal 1-3 (if time allows).",
               "mode": "online",
               "summary": "Online session on Proposals 1-1 and 1-3",
@@ -2597,7 +2580,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 18:20-18:40 Main",
+              "session": "Mon 18:20-18:40 Champions Ballroom A",
               "quote": "R1-2609358 has been uploaded with proposal in section 2 for today's online session.",
               "mode": "online",
               "summary": "R1-2609358 uploaded with proposal in section 2 for today's online session",
@@ -2664,7 +2647,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 18:40-19:00 Main",
+              "session": "Mon 18:40-19:00 Champions Ballroom A",
               "quote": "On Monday, we have short offline and then online, for which I plan to focus on section 3.1 and time permitting 2.2/2.3/2.4.",
               "mode": "online",
               "summary": "Online on Monday covering section 3.1 and time permitting 2.2/2.3/2.4",
@@ -2681,7 +2664,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 18:40-19:00 Main",
+              "session": "Mon 18:40-19:00 Champions Ballroom A",
               "quote": "The following tdoc has been uploaded in Inbox, which captures proposals to be treated in the upcoming online in section 6",
               "mode": "online",
               "summary": "Online session to treat proposals in section 6 (R1-2610408)",
@@ -2754,7 +2737,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 17:00-17:20 Brk1",
+              "session": "Mon 17:00-17:20 BMO 225-226",
               "quote": "The offline will be followed by Online at 17:00.",
               "mode": "online",
               "summary": "Online session on Monday following offline",
@@ -2827,7 +2810,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 17:20-18:10 Brk1",
+              "session": "Mon 17:20-18:10 BMO 225-226",
               "quote": "For today's online session for the RS part, the plan is to endorse the\nobservations first and then discuss proposal 5-3 and the outcome of the\noffline session.",
               "mode": "online",
               "summary": "Online RS part: endorse observations, then discuss proposal 5-3 and offline outcome",
@@ -2902,7 +2885,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 18:10-19:00 Brk1",
+              "session": "Mon 18:10-19:00 BMO 225-226",
               "quote": "Note that we HAVE off/online time on Monday in this meeting",
               "mode": "online",
               "summary": "Monday online session",
@@ -2916,7 +2899,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 18:10-19:00 Brk1",
+              "session": "Mon 18:10-19:00 BMO 225-226",
               "quote": "(Note that we HAVE off/online time on Monday in this meeting)",
               "mode": "online",
               "summary": "Online session on Monday",
@@ -2930,7 +2913,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 18:10-19:00 Brk1",
+              "session": "Mon 18:10-19:00 BMO 225-226",
               "quote": "Monday Online (PM 6:10 ~ PM 7:00)\n*\tWill discuss the outcome of offline session",
               "mode": "online",
               "summary": "Monday online to discuss outcome of offline session",
@@ -2948,7 +2931,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 18:10-19:00 Brk1",
+              "session": "Mon 18:10-19:00 BMO 225-226",
               "quote": "You can check “Online Monday proposals.docx” file for today (Monday)’s proposal.",
               "mode": "online",
               "summary": "Check Online Monday proposals.docx file for Monday online session",
@@ -3062,7 +3045,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 18:00-19:00 Brk2",
+              "session": "Mon 18:00-19:00 BMO 214-215",
               "quote": "The online proposal based on offline discussion was uploaded as R1-2610355\nin the inbox.",
               "mode": "online",
               "summary": "Online proposal uploaded as R1-2610355",
@@ -3133,7 +3116,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 17:00-17:50 Offline1",
+              "session": "Mon 17:00-17:50 BMO 212",
               "quote": "provide your comments to other proposals after the online session before 4:30 PM in the afternoon (30 mins before the offline discussion)",
               "mode": "offline",
               "summary": "Offline discussion; comments due by 16:30 (30 mins before)",
@@ -3204,7 +3187,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 17:50-18:20 Offline1",
+              "session": "Mon 17:50-18:20 BMO 212",
               "quote": "For the online/offline discussions on 11/16 Mon, please first focus on Section 2, 3, 4, 5 and proposals with [High].",
               "mode": "offline",
               "summary": "Focus on Section 2, 3, 4, 5 and [High] proposals",
@@ -3224,7 +3207,7 @@
             },
             {
               "kind": "session",
-              "session": "Mon 17:50-18:20 Offline1",
+              "session": "Mon 17:50-18:20 BMO 212",
               "quote": "For offline discussion, please check /RAN/RAN1/Inbox/drafts/10.5.1 (Initial access and mobility)/10.5.1.3 (Bandwidth operation)/Online_Offline_Proposals\nSection 1.5 includes the proposals to be discussed.",
               "mode": "offline",
               "summary": "Offline discussion on proposals in Section 1.5",
@@ -3340,7 +3323,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Mon 17:00-17:30 Offline2",
+              "session": "Mon 17:00-17:30 BMO 221",
               "quote": "the second offline session in Monday 17:00pm",
               "mode": "offline",
               "summary": "Second offline session",
@@ -3528,7 +3511,7 @@
       "day_name": "Tuesday",
       "rooms": [
         {
-          "name": "Main",
+          "name": "Champions Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
           "id": "",
@@ -3537,7 +3520,7 @@
           "stream": ""
         },
         {
-          "name": "Brk1",
+          "name": "BMO 225-226",
           "table_index": 0,
           "room_index_in_table": 1,
           "id": "",
@@ -3546,7 +3529,7 @@
           "stream": ""
         },
         {
-          "name": "Brk2",
+          "name": "BMO 214-215",
           "table_index": 0,
           "room_index_in_table": 2,
           "id": "",
@@ -3555,7 +3538,7 @@
           "stream": ""
         },
         {
-          "name": "Offline1",
+          "name": "BMO 212",
           "table_index": 1,
           "room_index_in_table": 0,
           "id": "",
@@ -3564,7 +3547,7 @@
           "stream": ""
         },
         {
-          "name": "Offline2",
+          "name": "BMO 221",
           "table_index": 1,
           "room_index_in_table": 1,
           "id": "",
@@ -3679,7 +3662,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 09:00-09:50 Main",
+              "session": "Tue 09:00-09:50 Champions Ballroom A",
               "quote": "I plan to use this for online discussion for Tuesday.",
               "mode": "online",
               "summary": "Online discussion on Tuesday using FL summary v28",
@@ -3973,7 +3956,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 08:00-08:30 Brk2",
+              "session": "Tue 08:00-08:30 BMO 214-215",
               "quote": "Really appreciate if you can provide your inputs by Monday Oct. 12th 19:00 local time, considering that we will have online session on Tuesday morning.",
               "mode": "online",
               "summary": "Online session on Tuesday morning; inputs due Monday 19:00",
@@ -3990,7 +3973,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 08:00-08:30 Brk2",
+              "session": "Tue 08:00-08:30 BMO 214-215",
               "quote": "The online proposals are listed in Section 2.\nLet’s discuss in tomorrow.",
               "mode": "online",
               "summary": "Discussion of online proposals in Section 2",
@@ -4058,7 +4041,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 08:30-09:00 Brk2",
+              "session": "Tue 08:30-09:00 BMO 214-215",
               "quote": "The proposals for online discussion on Tuesday is also included.",
               "mode": "online",
               "summary": "Online discussion on Tuesday",
@@ -4112,24 +4095,7 @@
           "room_scope": "assigned",
           "notes": [],
           "inferred_agenda_items": [],
-          "email_details": [
-            {
-              "kind": "session",
-              "session": "Tue 09:00-09:25 Brk2",
-              "quote": "Given that the online session is on Tuesday morning, please provide your feedback before the end of Monday session.",
-              "mode": "online",
-              "summary": "Online session on SBFD TX/RX/measurement procedures",
-              "topics": [
-                "SBFD TX/RX/measurement procedures"
-              ],
-              "day": "Tuesday",
-              "split": [],
-              "mail": "6f09ba83.2611b",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;6f09ba83.2611b",
-              "author": "Yanping Xing",
-              "sent": "2026-11-13T19:42:58-06:00"
-            }
-          ],
+          "email_details": [],
           "part": null,
           "stream": ""
         },
@@ -4171,27 +4137,7 @@
           "room_scope": "assigned",
           "notes": [],
           "inferred_agenda_items": [],
-          "email_details": [
-            {
-              "kind": "session",
-              "session": "Tue 09:25-09:40 Brk2",
-              "quote": "Considering we will have online on Tuesday, please provide your comments by Monday 18.00 local time if possible.",
-              "mode": "online",
-              "summary": "Online session on R19 LP-WUS; comments due Monday 18:00",
-              "topics": [
-                "R19 LP-WUS"
-              ],
-              "day": "Tuesday",
-              "input_due": {
-                "at": "18:00"
-              },
-              "split": [],
-              "mail": "d401989e.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;d401989e.2611c",
-              "author": "Qu Xin (vivo)",
-              "sent": "2026-11-14T21:31:52-06:00"
-            }
-          ],
+          "email_details": [],
           "part": null,
           "stream": ""
         },
@@ -4230,7 +4176,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 09:40-09:50 Brk2",
+              "session": "Tue 09:40-09:50 BMO 214-215",
               "quote": "Since we have online meeting at Tuesday morning, it is appreciated if you can provide your comments before Tuesday 9:00am!",
               "mode": "online",
               "summary": "Online meeting on Tuesday morning; comments due by 09:00",
@@ -4270,7 +4216,42 @@
           "inferred_agenda_items": [
             "9.6"
           ],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Tue 09:50-10:30 BMO 214-215",
+              "quote": "Tuesday before coffee\n6G Initial Access\n6G FEC\nR20 AI/ML\nR20 MIMO\n6G MIMO\nTEI20\nCoverage",
+              "mode": null,
+              "summary": "Tuesday before coffee: TEI20, Coverage",
+              "topics": [
+                "TEI20",
+                "Coverage"
+              ],
+              "day": "Tuesday",
+              "split": [],
+              "mail": "133c0b39.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;133c0b39.2611c",
+              "author": "BENDLIN, RALF M",
+              "sent": "2026-11-16T21:58:02-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Tue 09:50-10:30 BMO 214-215",
+              "quote": "Draft session notes with proposals for all Tuesday sessions (TEI20, Coverage, IoT-NTN, NR-NTN) are now available here:",
+              "mode": null,
+              "summary": "Draft session notes with proposals available (TEI20, Coverage)",
+              "topics": [
+                "TEI20",
+                "Coverage"
+              ],
+              "day": "Tuesday",
+              "split": [],
+              "mail": "5533a9af.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;5533a9af.2611c",
+              "author": "BENDLIN, RALF M",
+              "sent": "2026-11-17T08:36:32-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -4367,7 +4348,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 08:35-09:20 Offline1",
+              "session": "Tue 08:35-09:20 BMO 212",
               "quote": "Tomorrow offline will start from leftovers from today, followed by Proposal 5.1-1 (rev2).",
               "mode": "offline",
               "summary": "Offline starting with leftovers from today, then Proposal 5.1-1 (rev2)",
@@ -4384,7 +4365,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 08:35-09:20 Offline1",
+              "session": "Tue 08:35-09:20 BMO 212",
               "quote": "Today’s offline will start with section 2.2, followed by 2.3 and 2.4.",
               "mode": "offline",
               "summary": "Offline will start with section 2.2, followed by 2.3 and 2.4",
@@ -4456,7 +4437,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 09:20-09:50 Offline1",
+              "session": "Tue 09:20-09:50 BMO 212",
               "quote": "There are some proposals not updated(that is not intended to be discussed tomorrow morning) and it will be updated after that.",
               "mode": null,
               "summary": "Session tomorrow morning (some proposals not updated yet)",
@@ -4497,7 +4478,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 09:50-10:30 Offline1",
+              "session": "Tue 09:50-10:30 BMO 212",
               "quote": "Our first offline and online session will be on Tuesday morning, so please try to upload your comments by Monday 10/12 19:30 local time.",
               "mode": "offline",
               "summary": "First offline session (chaired remotely)",
@@ -4511,7 +4492,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 09:50-10:30 Offline1",
+              "session": "Tue 09:50-10:30 BMO 212",
               "quote": "For Tuesday’s offline session, we will start with 2.1a.",
               "mode": "offline",
               "summary": "Start with Proposal 2.1a in Tuesday offline",
@@ -4551,7 +4532,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 08:00-09:30 Offline2",
+              "session": "Tue 08:00-09:30 BMO 221",
               "quote": "prepare the proposals for Tuesday online/offline discussion",
               "mode": "offline",
               "summary": "Proposals prepared for Tuesday offline discussion",
@@ -4568,7 +4549,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 08:00-09:30 Offline2",
+              "session": "Tue 08:00-09:30 BMO 221",
               "quote": "the schedule for Tuesday morning offline (start from 8am) is announced here as follows\n9.3.1 30min\n9.3.2 30min\n9.3.3 30min",
               "mode": "offline",
               "summary": "Tuesday morning offline schedule: 9.3.1 (30m), 9.3.2 (30m), 9.3.3 (30m)",
@@ -4596,7 +4577,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 08:00-09:30 Offline2",
+              "session": "Tue 08:00-09:30 BMO 221",
               "quote": "Please have a check on the proposals for offline discussion on Tuesday morning.",
               "mode": "offline",
               "summary": "Offline discussion on Tuesday morning with updated proposals in FL Summary v16",
@@ -4610,7 +4591,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 08:00-09:30 Offline2",
+              "session": "Tue 08:00-09:30 BMO 221",
               "quote": "Due the limited time, we may not go through all of them in the morning offline session.",
               "mode": "offline",
               "summary": "Discuss Section 4.1 proposals in morning offline",
@@ -4650,7 +4631,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 09:30-10:00 Offline2",
+              "session": "Tue 09:30-10:00 BMO 221",
               "quote": "For our Tuesday offline session, please find the following schedule:\n1. CSI – 09:30~09:50\n2. SRS – 09:50~10:00",
               "mode": "offline",
               "summary": "Offline session: CSI (09:30-09:50), SRS (09:50-10:00)",
@@ -4781,7 +4762,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 11:00-11:45 Main",
+              "session": "Tue 11:00-11:45 Champions Ballroom A",
               "quote": "The deadline for Round 2 inputs is before morning coffee break as we have an online after morning coffee break.",
               "mode": "online",
               "summary": "Online session after morning coffee break; Round 2 inputs due before",
@@ -4863,7 +4844,42 @@
           "inferred_agenda_items": [
             "9.6"
           ],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Tue 11:00-11:40 BMO 225-226",
+              "quote": "Tuesday after coffee\n6G MC\n6G ISAC\n6G MIMO\n6G MIMO\nIoT-NTN\nNR-NTN",
+              "mode": null,
+              "summary": "Tuesday after coffee: IoT-NTN, NR-NTN",
+              "topics": [
+                "IoT-NTN",
+                "NR-NTN"
+              ],
+              "day": "Tuesday",
+              "split": [],
+              "mail": "133c0b39.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;133c0b39.2611c",
+              "author": "BENDLIN, RALF M",
+              "sent": "2026-11-16T21:58:02-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Tue 11:00-11:40 BMO 225-226",
+              "quote": "Draft session notes with proposals for all Tuesday sessions (TEI20, Coverage, IoT-NTN, NR-NTN) are now available here:",
+              "mode": null,
+              "summary": "Draft session notes with proposals available (IoT-NTN, NR-NTN)",
+              "topics": [
+                "IoT-NTN",
+                "NR-NTN"
+              ],
+              "day": "Tuesday",
+              "split": [],
+              "mail": "5533a9af.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;5533a9af.2611c",
+              "author": "BENDLIN, RALF M",
+              "sent": "2026-11-17T08:36:32-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -4908,7 +4924,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 11:40-12:30 Brk1",
+              "session": "Tue 11:40-12:30 BMO 225-226",
               "quote": "Our first offline and online session will be on Tuesday morning, so please try to upload your comments by Monday 10/12 19:30 local time.",
               "mode": "online",
               "summary": "First online session",
@@ -4922,7 +4938,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 11:40-12:30 Brk1",
+              "session": "Tue 11:40-12:30 BMO 225-226",
               "quote": "For the morning online session, let us try to progress on these four proposals.",
               "mode": "online",
               "summary": "Progress on Proposals 2.1a, 2.5a, 2.6a, and 3.1a",
@@ -5043,7 +5059,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 11:00-11:35 Offline1",
+              "session": "Tue 11:00-11:35 BMO 212",
               "quote": "For the offline session today, the plan is to discuss the following\nproposals. Thank you.\nProposal 5-1\n-\nSupport PT-RS for FR1 including around 7GHz\n   -\nConsider at least the following to determine the pres",
               "mode": "offline",
               "summary": "Discuss Proposal 5-1, (Updated) Proposal 5.4-1b, and (Updated) Proposal 5.4-2",
@@ -5120,7 +5136,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 11:35-12:15 Offline1",
+              "session": "Tue 11:35-12:15 BMO 212",
               "quote": "The official deadline of companies input for this Round#1 is 2 hours before Tuesday offline local time.",
               "mode": "offline",
               "summary": "Round#1 inputs due 2 hours before Tuesday offline session",
@@ -5137,7 +5153,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 11:35-12:15 Offline1",
+              "session": "Tue 11:35-12:15 BMO 212",
               "quote": "provide comments until 2 hours before Tuesday offline local time.",
               "mode": "offline",
               "summary": "Comments on Part1 PUSCH MIMO V001 due 2 hours before Tuesday offline",
@@ -5156,7 +5172,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 11:35-12:15 Offline1",
+              "session": "Tue 11:35-12:15 BMO 212",
               "quote": "Please check the above things, and provide comments until 2 hours before Tuesday offline local time.",
               "mode": "offline",
               "summary": "Comments due 2 hours before Tuesday offline",
@@ -5173,7 +5189,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 11:35-12:15 Offline1",
+              "session": "Tue 11:35-12:15 BMO 212",
               "quote": "Tuesday Offline (40min, AM 11:35 ~ PM 12:15): \n*\tProposal 3.3.2-1: single/fixed CW-to-layer mapping\n*\tProposal 3.3.2-2: per-layer modulation\n*\tObservation 3.3.2-3: for CW-to-layer mapping\n*\tProposal 3.1.2-1",
               "mode": "offline",
               "summary": "Offline on Proposals 3.3.2-1, 3.3.2-2, 3.1.2-1, 3.1.2-3, 3.5.2-1, Obs 3.3.2-3",
@@ -5250,7 +5266,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 12:15-12:30 Offline1",
+              "session": "Tue 12:15-12:30 BMO 212",
               "quote": "For the offline today, I am planning to treat:\n*\nQuick check of 6.1 (5 min)\n*\nCheck 5.1-3, 5.1-1 (main focus)\n*\nCheck for any progress in 3.1\n*\nBackup 4.3-1",
               "mode": "offline",
               "summary": "Offline discussing 6.1, 5.1-3, 5.1-1, 3.1, and backup 4.3-1",
@@ -5338,7 +5354,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 11:00-11:45 Offline2",
+              "session": "Tue 11:00-11:45 BMO 221",
               "quote": "For other CSI prediction observations, I made symmetric change as the spatial domain observation. Please review and I’ll check the status in tomorrow offline.",
               "mode": "offline",
               "summary": "Check status of CSI prediction observations in tomorrow's offline",
@@ -5567,7 +5583,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 14:35-15:35 Main",
+              "session": "Tue 14:35-15:35 Champions Ballroom A",
               "quote": "For observation 4.2-2, I simplify the main bullet for non-AI UE side similarly as AI UE side, as I commented earlier online. I think I have already addressed all the issues, and this version should be stable. I’ll directly go online tomorrow.",
               "mode": "online",
               "summary": "Observation 4.2-2 to directly go online tomorrow",
@@ -5637,7 +5653,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:35-16:00 Main",
+              "session": "Tue 15:35-16:00 Champions Ballroom A",
               "quote": "The final version (R1-2609717) with the proposals for today online can be found in the draft folder",
               "mode": "online",
               "summary": "Online session with proposals in R1-2609717",
@@ -5746,22 +5762,22 @@
           "stream": ""
         },
         {
-          "name": "AI 9.1 AIML",
-          "duration_minutes": 50,
+          "name": "AI 9.2 MIMO",
+          "duration_minutes": 40,
           "start_time": "14:30",
-          "end_time": "15:20",
+          "end_time": "15:10",
           "day": "Tuesday",
           "room_col_start": 3,
           "room_col_end": 4,
           "chair": "Sorour",
-          "agenda_item": "9.1",
+          "agenda_item": "9.2",
           "group_header": "R20",
-          "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
+          "description": "NR MIMO Phase 6",
           "agenda_descriptions": [
             {
-              "agenda_item": "9.1",
-              "matched_agenda_item": "9.1",
-              "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
+              "agenda_item": "9.2",
+              "matched_agenda_item": "9.2",
+              "description": "NR MIMO Phase 6",
               "hierarchy": [
                 {
                   "agenda_item": "9",
@@ -5770,13 +5786,13 @@
                   "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
                 },
                 {
-                  "agenda_item": "9.1",
-                  "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
+                  "agenda_item": "9.2",
+                  "description": "NR MIMO Phase 6",
                   "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.2%20%28NR_MIMO_Ph6%29/"
                 }
               ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.2%20%28NR_MIMO_Ph6%29/"
             }
           ],
           "room_ids": [],
@@ -5786,60 +5802,45 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 14:30-15:20 Brk1",
-              "quote": "For the afternoon online session, the plan is to discuss agenda 9.1.2.",
+              "session": "Tue 14:30-15:10 BMO 225-226",
+              "quote": "Tuesday online session for Rel-20 MIMO is updated",
               "mode": "online",
-              "summary": "Discuss agenda 9.1.2",
-              "topics": [
-                "agenda 9.1.2"
-              ],
-              "day": "Tuesday",
-              "split": [],
-              "mail": "f0b57c06.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;f0b57c06.2611c",
-              "author": "Chenxi Hao",
-              "sent": "2026-11-17T08:15:04-06:00"
-            },
-            {
-              "kind": "tentative",
-              "session": "Tue 14:30-15:20 Brk1",
-              "agenda_item": "10.3.2",
-              "quote": "For the online session this afternoon, in v01 of schedule, there is a conflict between our online and offline session, both starting at 2:30pm. I asked the Chair to swap our online session with R20 MIMO session so our online will start at 3:10pm.",
-              "mode": "online",
-              "summary": "Online session swapped to start at 3:10pm",
+              "summary": "Tuesday online session for Rel-20 MIMO updated",
               "topics": [],
-              "start": "15:10",
               "day": "Tuesday",
               "split": [],
-              "mail": "9fbf6fde.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;9fbf6fde.2611c",
-              "author": "Jing Sun",
-              "sent": "2026-11-17T10:40:01-06:00"
+              "mail": "6b042c9c.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;6b042c9c.2611c",
+              "author": "Darcy Tsai (蔡承融)",
+              "sent": "2026-11-17T11:19:50-06:00"
             },
             {
               "kind": "session",
-              "session": "Tue 14:30-15:20 Brk1",
-              "quote": "For afternoon section discussion 9.1.2, the FL summary is uploaded http://10.10.10.10/ftp/RAN/RAN1/Inbox/R1-2609842.zip.\nAll the remaining issues have been on the table for a while.",
-              "mode": null,
-              "summary": "Discussion on 9.1.2, covering proposals 1-1, 1-2, 2-1, 3-1, 3-2, 1-3",
+              "session": "Tue 14:30-15:10 BMO 225-226",
+              "quote": "For today's online session, we start with DL CSI part first and switch to SRS part in the last 10 minutes.",
+              "mode": "online",
+              "summary": "Online session starts with DL CSI, SRS in last 10 minutes",
               "topics": [
-                "9.1.2",
-                "proposal 1-1",
-                "1-2",
-                "2-1",
-                "3-1",
-                "3-2",
-                "1-3"
+                "DL CSI",
+                "SRS"
               ],
               "day": "Tuesday",
               "tdocs": [
-                "R1-2609842"
+                "R1-2609214"
               ],
-              "split": [],
-              "mail": "4f29eb19.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;4f29eb19.2611c",
-              "author": "Huaning Niu",
-              "sent": "2026-11-17T11:33:56-06:00"
+              "split": [
+                {
+                  "topic": "DL CSI part first"
+                },
+                {
+                  "topic": "SRS part",
+                  "minutes": 10
+                }
+              ],
+              "mail": "3de6f721.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;3de6f721.2611c",
+              "author": "Rebecca Chen (陳薏如)",
+              "sent": "2026-11-17T13:56:32-06:00"
             }
           ],
           "part": null,
@@ -5848,8 +5849,8 @@
         {
           "name": "AI 10.3.2 Modulation",
           "duration_minutes": 30,
-          "start_time": "15:20",
-          "end_time": "15:50",
+          "start_time": "15:10",
+          "end_time": "15:40",
           "day": "Tuesday",
           "room_col_start": 3,
           "room_col_end": 4,
@@ -5891,7 +5892,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:20-15:50 Brk1",
+              "session": "Tue 15:10-15:40 BMO 225-226",
               "quote": "followed by online",
               "mode": "online",
               "summary": "Online session following the offline",
@@ -5902,28 +5903,43 @@
               "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;38ed44a2.2611b",
               "author": "Jing Sun",
               "sent": "2026-11-13T21:57:24-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Tue 15:10-15:40 BMO 225-226",
+              "quote": "For the online session this afternoon, in v01 of schedule, there is a conflict between our online and offline session, both starting at 2:30pm. I asked the Chair to swap our online session with R20 MIMO session so our online will start at 3:10pm.",
+              "mode": "online",
+              "summary": "Online session swapped to start at 3:10pm",
+              "topics": [],
+              "start": "15:10",
+              "day": "Tuesday",
+              "split": [],
+              "mail": "9fbf6fde.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;9fbf6fde.2611c",
+              "author": "Jing Sun",
+              "sent": "2026-11-17T10:40:01-06:00"
             }
           ],
           "part": null,
           "stream": ""
         },
         {
-          "name": "AI 9.2 MIMO",
-          "duration_minutes": 40,
-          "start_time": "15:50",
+          "name": "AI 9.1 AIML",
+          "duration_minutes": 50,
+          "start_time": "15:40",
           "end_time": "16:30",
           "day": "Tuesday",
           "room_col_start": 3,
           "room_col_end": 4,
           "chair": "Sorour",
-          "agenda_item": "9.2",
+          "agenda_item": "9.1",
           "group_header": "R20",
-          "description": "NR MIMO Phase 6",
+          "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
           "agenda_descriptions": [
             {
-              "agenda_item": "9.2",
-              "matched_agenda_item": "9.2",
-              "description": "NR MIMO Phase 6",
+              "agenda_item": "9.1",
+              "matched_agenda_item": "9.1",
+              "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
               "hierarchy": [
                 {
                   "agenda_item": "9",
@@ -5932,13 +5948,13 @@
                   "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
                 },
                 {
-                  "agenda_item": "9.2",
-                  "description": "NR MIMO Phase 6",
+                  "agenda_item": "9.1",
+                  "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
                   "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.2%20%28NR_MIMO_Ph6%29/"
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
                 }
               ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.2%20%28NR_MIMO_Ph6%29/"
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
             }
           ],
           "room_ids": [],
@@ -5948,45 +5964,44 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:50-16:30 Brk1",
-              "quote": "Tuesday online session for Rel-20 MIMO is updated",
+              "session": "Tue 15:40-16:30 BMO 225-226",
+              "quote": "For the afternoon online session, the plan is to discuss agenda 9.1.2.",
               "mode": "online",
-              "summary": "Tuesday online session for Rel-20 MIMO updated",
-              "topics": [],
+              "summary": "Discuss agenda 9.1.2",
+              "topics": [
+                "agenda 9.1.2"
+              ],
               "day": "Tuesday",
               "split": [],
-              "mail": "6b042c9c.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;6b042c9c.2611c",
-              "author": "Darcy Tsai (蔡承融)",
-              "sent": "2026-11-17T11:19:50-06:00"
+              "mail": "f0b57c06.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;f0b57c06.2611c",
+              "author": "Chenxi Hao",
+              "sent": "2026-11-17T08:15:04-06:00"
             },
             {
               "kind": "session",
-              "session": "Tue 15:50-16:30 Brk1",
-              "quote": "For today's online session, we start with DL CSI part first and switch to SRS part in the last 10 minutes.",
-              "mode": "online",
-              "summary": "Online session starts with DL CSI, SRS in last 10 minutes",
+              "session": "Tue 15:40-16:30 BMO 225-226",
+              "quote": "For afternoon section discussion 9.1.2, the FL summary is uploaded http://10.10.10.10/ftp/RAN/RAN1/Inbox/R1-2609842.zip.\nAll the remaining issues have been on the table for a while.",
+              "mode": null,
+              "summary": "Discussion on 9.1.2, covering proposals 1-1, 1-2, 2-1, 3-1, 3-2, 1-3",
               "topics": [
-                "DL CSI",
-                "SRS"
+                "9.1.2",
+                "proposal 1-1",
+                "1-2",
+                "2-1",
+                "3-1",
+                "3-2",
+                "1-3"
               ],
               "day": "Tuesday",
               "tdocs": [
-                "R1-2609214"
+                "R1-2609842"
               ],
-              "split": [
-                {
-                  "topic": "DL CSI part first"
-                },
-                {
-                  "topic": "SRS part",
-                  "minutes": 10
-                }
-              ],
-              "mail": "3de6f721.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;3de6f721.2611c",
-              "author": "Rebecca Chen (陳薏如)",
-              "sent": "2026-11-17T13:56:32-06:00"
+              "split": [],
+              "mail": "4f29eb19.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;4f29eb19.2611c",
+              "author": "Huaning Niu",
+              "sent": "2026-11-17T11:33:56-06:00"
             }
           ],
           "part": null,
@@ -6135,7 +6150,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:10-16:00 Brk2",
+              "session": "Tue 15:10-16:00 BMO 214-215",
               "quote": "prepare the proposals for Tuesday online/offline discussion",
               "mode": "online",
               "summary": "Proposals prepared for Tuesday online discussion",
@@ -6152,7 +6167,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 15:10-16:00 Brk2",
+              "session": "Tue 15:10-16:00 BMO 214-215",
               "quote": "FL summary v17 is uploaded to the draft folder, and R1-2609344 is available in the inbox for Tuesday online session.",
               "mode": "online",
               "summary": "FL summary v17 uploaded; R1-2609344 in inbox for Tuesday online session",
@@ -6311,7 +6326,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 14:30-14:55 Offline1",
+              "session": "Tue 14:30-14:55 BMO 212",
               "quote": "offline/online sessions).\nPlease provide comments as early as possible, considering we will have offline/online discussions after lunch today.",
               "mode": "offline",
               "summary": "Offline discussion after lunch on Proposals #4-2-2a and #6-1a",
@@ -6382,7 +6397,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 14:55-15:35 Offline1",
+              "session": "Tue 14:55-15:35 BMO 212",
               "quote": "For Tuesday’s offline and online discussions, the deadline for comments is Tuesday at 11:00.",
               "mode": "offline",
               "summary": "Offline discussion; comments deadline Tuesday at 11:00",
@@ -6500,7 +6515,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 16:10-16:30 Offline1",
+              "session": "Tue 16:10-16:30 BMO 212",
               "quote": "The following is to be discussed in our first offline:",
               "mode": "offline",
               "summary": "Discuss FL Proposals 3-3-2', 4-3-1', 4-1-1', and 3-1-1'",
@@ -6614,7 +6629,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 14:30-15:00 Offline2",
+              "session": "Tue 14:30-15:00 BMO 221",
               "quote": "According to the v02 of schedule, the first offline is at 2:30pm Tuesday",
               "mode": "offline",
               "summary": "First offline session",
@@ -6683,7 +6698,24 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:00-15:20 Offline2",
+              "session": "Tue 15:00-15:20 BMO 221",
+              "quote": "Round 2 is expected to close by 14:00 on Tuesday, local time, allowing some time for the offline/online discussions tomorrow.",
+              "mode": "offline",
+              "summary": "Offline discussion for AI 10.5.4.2",
+              "topics": [],
+              "day": "Tuesday",
+              "input_due": {
+                "at": "14:00"
+              },
+              "split": [],
+              "mail": "eef36ec5.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;eef36ec5.2611c",
+              "author": "Lei Zhang (Fujitsu)",
+              "sent": "2026-11-16T23:51:41-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Tue 15:00-15:20 BMO 221",
               "quote": "We will have a 20-minute offline session from 3:00 pm, local time.",
               "mode": "offline",
               "summary": "Offline discussion on Proposal 7-1-1, 5-1-1, and Observations 5-2-2, 3-2-1",
@@ -6757,7 +6789,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:20-15:50 Offline2",
+              "session": "Tue 15:20-15:50 BMO 221",
               "quote": "As we will have an offline session on Tuesday ~3:20PM, please provide your comments and inputs by 3:00PM Tuesday.",
               "mode": "offline",
               "summary": "Offline session, inputs due by 15:00",
@@ -6829,7 +6861,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 15:50-16:30 Offline2",
+              "session": "Tue 15:50-16:30 BMO 221",
               "quote": "The FLS for our Tuesday offline discussion is now uploaded in the folder “Tuesday_offline”. There is only one version in the folder, please check Section 4.2 for proposals for the offline session.",
               "mode": "offline",
               "summary": "FLS uploaded for Tuesday offline; check Section 4.2 for proposals",
@@ -6899,7 +6931,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 17:00-17:30 Main",
+              "session": "Tue 17:00-17:30 Champions Ballroom A",
               "quote": "R1-2609886 is now available in the inbox for today's online. We will go through observation 4-1C, 4-1B and 4-1A in section 6.",
               "mode": "online",
               "summary": "Online discussion on observations 4-1C, 4-1B, 4-1A in section 6 (R1-2609886)",
@@ -6969,7 +7001,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 17:30-17:50 Main",
+              "session": "Tue 17:30-17:50 Champions Ballroom A",
               "quote": "offline/online sessions).\nPlease provide comments as early as possible, considering we will have offline/online discussions after lunch today.",
               "mode": "online",
               "summary": "Online discussion after lunch on Proposals #4-2-2a and #6-1a",
@@ -6986,7 +7018,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 17:30-17:50 Main",
+              "session": "Tue 17:30-17:50 Champions Ballroom A",
               "quote": "R1-26010896 is uploaded for online session. The proposal in Section 2 (as copied below) will be discussion.",
               "mode": "online",
               "summary": "Online session to discuss Proposal #6-1a in Section 2 (R1-26010896)",
@@ -7057,7 +7089,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 17:50-18:25 Main",
+              "session": "Tue 17:50-18:25 Champions Ballroom A",
               "quote": "For Tuesday’s offline and online discussions, the deadline for comments is Tuesday at 11:00.",
               "mode": "online",
               "summary": "Online discussion; comments deadline Tuesday at 11:00",
@@ -7074,7 +7106,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 17:50-18:25 Main",
+              "session": "Tue 17:50-18:25 Champions Ballroom A",
               "quote": "proposals for today’s online discussion",
               "mode": "online",
               "summary": "Proposals in Sec. 2 for today's online discussion",
@@ -7147,7 +7179,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 18:25-19:00 Main",
+              "session": "Tue 18:25-19:00 Champions Ballroom A",
               "quote": "The updated proposals for online are summarized in section 2.2 in R1-2609536.",
               "mode": "online",
               "summary": "Updated proposals for online summarized in section 2.2 in R1-2609536",
@@ -7272,7 +7304,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 17:20-18:10 Brk1",
+              "session": "Tue 17:20-18:10 BMO 225-226",
               "quote": "For today’s online session, we will start with PDSCH part.\nPlan is to treat the following proposals:\n*\nProposal 4-3-1: TB mapping within a PDSCH\n*\nProposal 4-8-1: Precoding granularity",
               "mode": "online",
               "summary": "Online session starts with PDSCH part: Proposals 4-3-1 and 4-8-1",
@@ -7344,7 +7376,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 18:10-19:00 Brk1",
+              "session": "Tue 18:10-19:00 BMO 225-226",
               "quote": "Please provide your view until 2hrs before our online session today.",
               "mode": "online",
               "summary": "Provide views on Round 2 FL summary docs 2 hrs before online session",
@@ -7361,7 +7393,7 @@
             },
             {
               "kind": "session",
-              "session": "Tue 18:10-19:00 Brk1",
+              "session": "Tue 18:10-19:00 BMO 225-226",
               "quote": "R1-2609608 has been uploaded in INBOX for our upcoming online.",
               "mode": "online",
               "summary": "R1-2609608 uploaded in INBOX for upcoming online session",
@@ -7434,7 +7466,24 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 17:00-17:30 Brk2",
+              "session": "Tue 17:00-17:30 BMO 214-215",
+              "quote": "Round 2 is expected to close by 14:00 on Tuesday, local time, allowing some time for the offline/online discussions tomorrow.",
+              "mode": "online",
+              "summary": "Online discussion for AI 10.5.4.2",
+              "topics": [],
+              "day": "Tuesday",
+              "input_due": {
+                "at": "14:00"
+              },
+              "split": [],
+              "mail": "eef36ec5.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;eef36ec5.2611c",
+              "author": "Lei Zhang (Fujitsu)",
+              "sent": "2026-11-16T23:51:41-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Tue 17:00-17:30 BMO 214-215",
               "quote": "We will have a 30-minute online session from 5:00 pm, local time.",
               "mode": "online",
               "summary": "Online session on Proposal 7-1-1, Conclusions 1-1-1 & 1-1-2, Observation 3-2-1",
@@ -7561,7 +7610,27 @@
           "room_scope": "assigned",
           "notes": [],
           "inferred_agenda_items": [],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Tue 18:10-19:00 BMO 214-215",
+              "quote": "Tuesday Online (50min, PM 6:10 ~ PM 7:00)\n*\tWill discuss the outcome of offline session (+ stable proposals in FL summary)",
+              "mode": "online",
+              "summary": "Online on outcome of offline session and stable proposals in FL summary",
+              "topics": [
+                "outcome of offline session",
+                "stable proposals in FL summary"
+              ],
+              "start": "18:10",
+              "end": "19:00",
+              "day": "Tuesday",
+              "split": [],
+              "mail": "f99c3c8c.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;f99c3c8c.2611c",
+              "author": "Youngrok Jang",
+              "sent": "2026-11-17T05:19:49-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -7617,7 +7686,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Tue 17:00-17:50 Offline1",
+              "session": "Tue 17:00-17:50 BMO 212",
               "quote": "For the offline discussion, let us focus on proposal 4-6a related to SSB periodicity where some good progress is required.",
               "mode": "offline",
               "summary": "Focus on Proposal 4-6a on SSB periodicity in offline discussion",
@@ -7961,7 +8030,7 @@
       "day_name": "Wednesday",
       "rooms": [
         {
-          "name": "Main",
+          "name": "Champions Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
           "id": "",
@@ -7970,7 +8039,7 @@
           "stream": ""
         },
         {
-          "name": "Brk1",
+          "name": "BMO 225-226",
           "table_index": 0,
           "room_index_in_table": 1,
           "id": "",
@@ -7979,7 +8048,7 @@
           "stream": ""
         },
         {
-          "name": "Brk2",
+          "name": "BMO 214-215",
           "table_index": 0,
           "room_index_in_table": 2,
           "id": "",
@@ -7988,7 +8057,7 @@
           "stream": ""
         },
         {
-          "name": "Offline1",
+          "name": "BMO 212",
           "table_index": 1,
           "room_index_in_table": 0,
           "id": "",
@@ -7997,7 +8066,7 @@
           "stream": ""
         },
         {
-          "name": "Offline2",
+          "name": "BMO 221",
           "table_index": 1,
           "room_index_in_table": 1,
           "id": "",
@@ -8112,7 +8181,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:50-09:30 Main",
+              "session": "Wed 08:50-09:30 Champions Ballroom A",
               "quote": "I plan to use this for further online discussion on Wednesday.",
               "mode": "online",
               "summary": "Online discussion using FL summary v43 (Proposal #9-1, #3-4A, observations)",
@@ -8184,7 +8253,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 09:30-10:00 Main",
+              "session": "Wed 09:30-10:00 Champions Ballroom A",
               "quote": "R1-2610233 is uploaded to inbox for Wed online, where online proposals can be found in Section 1.5.",
               "mode": "online",
               "summary": "Online proposals for Wed online in R1-2610233 Section 1.5",
@@ -8299,7 +8368,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:00-08:40 Brk1",
+              "session": "Wed 08:00-08:40 BMO 225-226",
               "quote": "The FL summary for online has been uploaded",
               "mode": "online",
               "summary": "FL summary for upcoming online session uploaded",
@@ -8483,7 +8552,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:00-08:10 Brk2",
+              "session": "Wed 08:00-08:10 BMO 214-215",
               "quote": "a summary version (R1-2610934) is uploaded for online discussion at 8:00 AM on Wednesday",
               "mode": "online",
               "summary": "Online discussion of summary R1-2610934 and draft TP R1-2610933",
@@ -8542,7 +8611,27 @@
           "room_scope": "assigned",
           "notes": [],
           "inferred_agenda_items": [],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Wed 08:10-08:25 BMO 214-215",
+              "quote": "Hiroki will discuss the issue on Wed",
+              "mode": null,
+              "summary": "Discussion on RAN4 LS on channel modelling",
+              "topics": [
+                "LS on channel modelling for FR1 L3 non-collocated inter-frequency cell-level prediction"
+              ],
+              "day": "Wednesday",
+              "tdocs": [
+                "R1-2609010"
+              ],
+              "split": [],
+              "mail": "12dccc9e.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;12dccc9e.2611c",
+              "author": "Daewon Lee",
+              "sent": "2026-11-16T10:22:23-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -8640,7 +8729,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:50-09:50 Brk2",
+              "session": "Wed 08:50-09:50 BMO 214-215",
               "quote": "R1-2609866 for tomorrow’s online session is available in the inbox now. Please check the proposals in Section 2.3.",
               "mode": "online",
               "summary": "Online session: R1-2609866 available, check proposals in Section 2.3",
@@ -8680,7 +8769,24 @@
           "inferred_agenda_items": [
             "9.6"
           ],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Wed 09:50-10:30 BMO 214-215",
+              "quote": "Wednesday before coffee\n6G Initial Access\n6G MC\nNTN-NR\nR20 AI/ML\n6G ISAC\nMIMO",
+              "mode": null,
+              "summary": "Wednesday before coffee: MIMO",
+              "topics": [
+                "MIMO"
+              ],
+              "day": "Wednesday",
+              "split": [],
+              "mail": "133c0b39.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;133c0b39.2611c",
+              "author": "BENDLIN, RALF M",
+              "sent": "2026-11-16T21:58:02-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -8777,7 +8883,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:35-09:20 Offline1",
+              "session": "Wed 08:35-09:20 BMO 212",
               "quote": "In tomorrow offline, we will treat section 5.1, followed by section 2.1, 2.6 and section 4.",
               "mode": "offline",
               "summary": "Offline on section 5.1, followed by section 2.1, 2.6 and section 4",
@@ -8796,7 +8902,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 08:35-09:20 Offline1",
+              "session": "Wed 08:35-09:20 BMO 212",
               "quote": "In tomorrow offline, we will start from section 5.1, followed by section 2.1 and 2.6.",
               "mode": "offline",
               "summary": "Offline start with section 5.1, followed by section 2.1 and 2.6",
@@ -8938,7 +9044,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:00-08:30 Offline2",
+              "session": "Wed 08:00-08:30 BMO 221",
               "quote": "we will have a 30-minute offline session tomorrow at 8 am. Plan is to treat Proposal 4-3-1, considering the guidance provided by Madam Chair.",
               "mode": "offline",
               "summary": "Offline session to treat Proposal 4-3-1 per Madam Chair's guidance",
@@ -9009,7 +9115,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 08:30-09:00 Offline2",
+              "session": "Wed 08:30-09:00 BMO 221",
               "quote": "Tuesday Offline (30min, AM 8:30 ~ PM 9:00): \n*\tProposal 6.1.2: Category A PUCCH format\n*\tProposal 6.2.1: Category B PUCCH format",
               "mode": "offline",
               "summary": "Offline on Proposals 6.1.2 & 6.2.1 (Category A/B PUCCH format)",
@@ -9071,7 +9177,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 09:00-10:30 Offline2",
+              "session": "Wed 09:00-10:30 BMO 221",
               "quote": "The latest FL summary (v102) to be used for offline discussion tomorrow is uploaded into the inbox.\nLet’s discuss tomorrow.",
               "mode": "offline",
               "summary": "Offline discussion using latest FL summary (v102)",
@@ -9200,7 +9306,25 @@
           "inferred_agenda_items": [
             "9.6"
           ],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Wed 11:00-11:40 BMO 225-226",
+              "quote": "Wednesday after coffee\n6G MC\n6G ISAC\n6G MIMO\nA-IoT\nAI/ML",
+              "mode": null,
+              "summary": "Wednesday after coffee: A-IoT, AI/ML",
+              "topics": [
+                "A-IoT",
+                "AI/ML"
+              ],
+              "day": "Wednesday",
+              "split": [],
+              "mail": "133c0b39.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;133c0b39.2611c",
+              "author": "BENDLIN, RALF M",
+              "sent": "2026-11-16T21:58:02-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -9293,7 +9417,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 11:00-11:30 Brk2",
+              "session": "Wed 11:00-11:30 BMO 214-215",
               "quote": "FL summary was updated as v034 based on discussions, which also includes the proposal for discussion in online session on Wed.",
               "mode": "online",
               "summary": "Online session on Wednesday discusses updated FL summary v034 proposal",
@@ -9409,7 +9533,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 11:00-11:45 Offline1",
+              "session": "Wed 11:00-11:45 BMO 212",
               "quote": "We’ll have our 3rd offline after coffee break.",
               "mode": "offline",
               "summary": "3rd offline after coffee break",
@@ -9553,7 +9677,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 11:00-12:30 Offline2",
+              "session": "Wed 11:00-12:30 BMO 221",
               "quote": "Please have a check on the proposals for Wednesday morning offline.",
               "mode": "offline",
               "summary": "Check FL summary v18 proposals for Wednesday morning offline",
@@ -9567,7 +9691,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 11:00-12:30 Offline2",
+              "session": "Wed 11:00-12:30 BMO 221",
               "quote": "putting some candidate proposals in section 4.3 for Wednesday morning offline discussion",
               "mode": "offline",
               "summary": "Candidate proposals in section 4.3 for morning offline discussion",
@@ -9583,7 +9707,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 11:00-12:30 Offline2",
+              "session": "Wed 11:00-12:30 BMO 221",
               "quote": "the schedule for Wednesday morning offline (start from 11am) is announced here as follows\n9.3.1 30min\n9.3.2 20min\n9.3.3 40min",
               "mode": "offline",
               "summary": "Wednesday morning offline schedule: 9.3.1 (30m), 9.3.2 (20m), 9.3.3 (40m)",
@@ -9718,7 +9842,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 14:35-15:35 Main",
+              "session": "Wed 14:35-15:35 Champions Ballroom A",
               "quote": "some updated proposals in section 7, which should be stable\n(except some small comments to be addressed online)",
               "mode": "online",
               "summary": "Online session to address small comments on updated Section 7 proposals",
@@ -9734,7 +9858,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 14:35-15:35 Main",
+              "session": "Wed 14:35-15:35 Champions Ballroom A",
               "quote": "I have updated observations for AI-CSI (except LLS observation 1.1). I think some of them are very stable, if please take a look before online.",
               "mode": "online",
               "summary": "Review updated AI-CSI observations before online session",
@@ -9752,7 +9876,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 14:35-15:35 Main",
+              "session": "Wed 14:35-15:35 Champions Ballroom A",
               "quote": "Please check the proposals for today’s online.",
               "mode": "online",
               "summary": "Proposals 3.1.1B, 3.1.2B, 3.2.1B, 3.8.3.1B, 3.4.1B and Observation 3.2 for online",
@@ -9827,7 +9951,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 15:35-16:05 Main",
+              "session": "Wed 15:35-16:05 Champions Ballroom A",
               "quote": "Final version for round 3 FL summary is uploaded in R1-2609887 for online. Observations and one proposal in section 6 will be presented for online.",
               "mode": "online",
               "summary": "Observations and one proposal in section 6 presented from R1-2609887",
@@ -9900,7 +10024,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 16:05-16:30 Main",
+              "session": "Wed 16:05-16:30 Champions Ballroom A",
               "quote": "The official deadline of companies input for this round#3 is 2 hours before Wednesday online.",
               "mode": "online",
               "summary": "Deadline for Round#3 input is 2 hours before Wednesday online",
@@ -9917,7 +10041,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 16:05-16:30 Main",
+              "session": "Wed 16:05-16:30 Champions Ballroom A",
               "quote": "The final version (R1-2609718) with the proposals for today online can be found in the draft folder",
               "mode": "online",
               "summary": "Proposals for today's online session uploaded in R1-2609718",
@@ -10041,7 +10165,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 14:20-15:10 Brk1",
+              "session": "Wed 14:20-15:10 BMO 225-226",
               "quote": "For today’s online session, we will start with DMRS part (~15 min), followed by PDSCH part.\nPlan is to treat the following proposals:\n*\nProposal 4-8-1: Precoding granularity\n*\nProposal 4-3-2: TB mapping",
               "mode": "online",
               "summary": "Online session starts with DMRS (~15 min), then PDSCH: Proposals 4-8-1, 4-3-2",
@@ -10066,7 +10190,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 14:20-15:10 Brk1",
+              "session": "Wed 14:20-15:10 BMO 225-226",
               "quote": "FL summary with proposals for online session has been uploaded to inbox: R1-2610250.zip",
               "mode": "online",
               "summary": "FL summary uploaded (R1-2610250.zip) for online session",
@@ -10137,7 +10261,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 15:10-16:00 Brk1",
+              "session": "Wed 15:10-16:00 BMO 225-226",
               "quote": "Tuesday Online (50min, PM 3:10 ~ PM 4:00)\n*\tWill discuss the outcome of offline session (+ stable proposals in FL summary)",
               "mode": "online",
               "summary": "Online discussion on offline session outcome and stable proposals",
@@ -10156,7 +10280,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 15:10-16:00 Brk1",
+              "session": "Wed 15:10-16:00 BMO 225-226",
               "quote": "Please provide your view until 2hrs before our online session today.",
               "mode": "online",
               "summary": "Provide views on Round 3 FL summary until 2 hours before online session",
@@ -10173,7 +10297,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 15:10-16:00 Brk1",
+              "session": "Wed 15:10-16:00 BMO 225-226",
               "quote": "Today’s online, I will discuss UCI related issues e.g., category A, B, and remaining PUCCH related issues.\n(also evaluation assumption of UCI on PUSCH)",
               "mode": "online",
               "summary": "Discuss UCI related issues (category A, B, remaining PUCCH, UCI on PUSCH eval)",
@@ -10193,7 +10317,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 15:10-16:00 Brk1",
+              "session": "Wed 15:10-16:00 BMO 225-226",
               "quote": "R1-2609609 has been uploaded in INBOX for our upcoming online.",
               "mode": "online",
               "summary": "R1-2609609 uploaded for upcoming online session",
@@ -10353,7 +10477,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 14:30-15:10 Brk2",
+              "session": "Wed 14:30-15:10 BMO 214-215",
               "quote": "FL proposals for upcoming online is in section 4.2 of v020",
               "mode": "online",
               "summary": "FL proposals for upcoming online in section 4.2 of v020",
@@ -10372,7 +10496,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 14:30-15:10 Brk2",
+              "session": "Wed 14:30-15:10 BMO 214-215",
               "quote": "putting some candidate proposals in section 4.4 for Wednesday afternoon online discussion",
               "mode": "online",
               "summary": "Candidate proposals in section 4.4 for online discussion",
@@ -10490,63 +10614,10 @@
           "stream": ""
         },
         {
-          "name": "10.5.1.1",
-          "duration_minutes": 30,
-          "start_time": "14:00",
-          "end_time": "14:30",
-          "day": "Wednesday",
-          "room_col_start": 5,
-          "room_col_end": 6,
-          "chair": null,
-          "agenda_item": "10.5.1.1",
-          "group_header": "6GR",
-          "description": "Synchronization acquisition and beam measurement",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.5.1.1",
-              "matched_agenda_item": "10.5.1.1",
-              "description": "Synchronization acquisition and beam measurement",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Rel-20 Study of 6GR",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
-                },
-                {
-                  "agenda_item": "10.5",
-                  "description": "Multi-antenna system",
-                  "has_description": true
-                },
-                {
-                  "agenda_item": "10.5.1",
-                  "description": "Initial access and mobility",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.1%20%28Initial%20access%20and%20mobility%29/"
-                },
-                {
-                  "agenda_item": "10.5.1.1",
-                  "description": "Synchronization acquisition and beam measurement",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.1%20%28Initial%20access%20and%20mobility%29/10.5.1.1%20%28sync%20acquisition%20and%20beam%20measurement%29/"
-                }
-              ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.1%20%28Initial%20access%20and%20mobility%29/10.5.1.1%20%28sync%20acquisition%20and%20beam%20measurement%29/"
-            }
-          ],
-          "room_ids": [],
-          "room_scope": "assigned",
-          "notes": [],
-          "inferred_agenda_items": [],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
           "name": "10.6.1.1",
           "duration_minutes": 40,
-          "start_time": "14:30",
-          "end_time": "15:10",
+          "start_time": "14:00",
+          "end_time": "14:40",
           "day": "Wednesday",
           "room_col_start": 5,
           "room_col_end": 6,
@@ -10598,8 +10669,8 @@
         {
           "name": "10.6.1.2",
           "duration_minutes": 35,
-          "start_time": "15:10",
-          "end_time": "15:45",
+          "start_time": "14:40",
+          "end_time": "15:15",
           "day": "Wednesday",
           "room_col_start": 5,
           "room_col_end": 6,
@@ -10647,7 +10718,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 15:10-15:45 Offline1",
+              "session": "Wed 14:40-15:15 BMO 212",
               "quote": "For Wednesday offline/online, I'm planning to discuss the following:\n8 observations in section 5.1.1\n[FL2] Proposal 5.2.1-2\n[FL2]Proposal 5.2.5",
               "mode": "offline",
               "summary": "Offline discussion on Section 5.1.1 observations and Proposals 5.2.1-2, 5.2.5",
@@ -10670,8 +10741,8 @@
         {
           "name": "10.6.2",
           "duration_minutes": 25,
-          "start_time": "15:45",
-          "end_time": "16:10",
+          "start_time": "15:15",
+          "end_time": "15:40",
           "day": "Wednesday",
           "room_col_start": 5,
           "room_col_end": 6,
@@ -10713,7 +10784,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 15:45-16:10 Offline1",
+              "session": "Wed 15:15-15:40 BMO 212",
               "quote": "I plan to first discuss Proposal #3-2-1a during offline session after lunch. After some discussion on Proposal #3-2-1a, if time allows, I may check the bullets in Proposal #4-2-2a",
               "mode": "offline",
               "summary": "Offline discussion on Proposal #3-2-1a, then Proposal #4-2-2a if time allows",
@@ -10735,8 +10806,8 @@
         {
           "name": "10.6.3",
           "duration_minutes": 20,
-          "start_time": "16:10",
-          "end_time": "16:30",
+          "start_time": "15:40",
+          "end_time": "16:00",
           "day": "Wednesday",
           "room_col_start": 5,
           "room_col_end": 6,
@@ -10769,6 +10840,59 @@
                 }
               ],
               "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.6.3%20%28WUS%20with%20other%20functionalities%29/"
+            }
+          ],
+          "room_ids": [],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [],
+          "email_details": [],
+          "part": null,
+          "stream": ""
+        },
+        {
+          "name": "10.5.1.1",
+          "duration_minutes": 30,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "day": "Wednesday",
+          "room_col_start": 5,
+          "room_col_end": 6,
+          "chair": null,
+          "agenda_item": "10.5.1.1",
+          "group_header": "6GR",
+          "description": "Synchronization acquisition and beam measurement",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "10.5.1.1",
+              "matched_agenda_item": "10.5.1.1",
+              "description": "Synchronization acquisition and beam measurement",
+              "hierarchy": [
+                {
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
+                },
+                {
+                  "agenda_item": "10.5",
+                  "description": "Multi-antenna system",
+                  "has_description": true
+                },
+                {
+                  "agenda_item": "10.5.1",
+                  "description": "Initial access and mobility",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.1%20%28Initial%20access%20and%20mobility%29/"
+                },
+                {
+                  "agenda_item": "10.5.1.1",
+                  "description": "Synchronization acquisition and beam measurement",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.1%20%28Initial%20access%20and%20mobility%29/10.5.1.1%20%28sync%20acquisition%20and%20beam%20measurement%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.1%20%28Initial%20access%20and%20mobility%29/10.5.1.1%20%28sync%20acquisition%20and%20beam%20measurement%29/"
             }
           ],
           "room_ids": [],
@@ -10878,7 +11002,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 14:30-15:00 Offline2",
+              "session": "Wed 14:30-15:00 BMO 221",
               "quote": "for UCI/ULPC issues, I would like to treat at least on Wednesday offline/online",
               "mode": "offline",
               "summary": "Offline covering UCI/ULPC issues",
@@ -10948,7 +11072,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 15:00-15:30 Offline2",
+              "session": "Wed 15:00-15:30 BMO 221",
               "quote": "Please note that we will have an offline session today at 3:00 PM.",
               "mode": "offline",
               "summary": "Offline session today at 3:00 PM",
@@ -11084,7 +11208,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 17:00-18:00 Main",
+              "session": "Wed 17:00-18:00 Champions Ballroom A",
               "quote": "For Wednesday offline/online, I'm planning to discuss the following:\n8 observations in section 5.1.1\n[FL2] Proposal 5.2.1-2\n[FL2]Proposal 5.2.5",
               "mode": "online",
               "summary": "Online discussion on Section 5.1.1 observations and Proposals 5.2.1-2, 5.2.5",
@@ -11102,7 +11226,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 17:00-18:00 Main",
+              "session": "Wed 17:00-18:00 Champions Ballroom A",
               "quote": "Two proposals for coming online:\n[FL2] Proposal 5.2.1-2r1:\nFor studying DL WUS monitoring during active time, the following schemes are considered for performance comparison",
               "mode": "online",
               "summary": "Proposals 5.2.1-2r1 and 5.2.5 for upcoming online",
@@ -11123,7 +11247,7 @@
             },
             {
               "kind": "session",
-              "session": "Wed 17:00-18:00 Main",
+              "session": "Wed 17:00-18:00 Champions Ballroom A",
               "quote": "proposals for today’s online discussion",
               "mode": "online",
               "summary": "Proposals for online discussion in Sec. 2 of R1-2610843",
@@ -11187,7 +11311,7 @@
           "stream": ""
         },
         {
-          "name": "TBD: AI 8.1",
+          "name": "AI 10.3.1 Channel coding",
           "duration_minutes": 20,
           "start_time": "17:40",
           "end_time": "18:00",
@@ -11195,29 +11319,34 @@
           "room_col_start": 3,
           "room_col_end": 4,
           "chair": "Sorour",
-          "agenda_item": "8.1",
-          "group_header": "",
-          "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+          "agenda_item": "10.3.1",
+          "group_header": "6GR",
+          "description": "Channel coding",
           "agenda_descriptions": [
             {
-              "agenda_item": "8.1",
-              "matched_agenda_item": "8.1",
-              "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+              "agenda_item": "10.3.1",
+              "matched_agenda_item": "10.3.1",
+              "description": "Channel coding",
               "hierarchy": [
                 {
-                  "agenda_item": "8",
-                  "description": "Maintenance on Rel-19 NR and E-UTRA",
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
                   "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8%20%28Maintenance%20on%20Rel-19%20NR%20and%20E-UTRA%29/"
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
                 },
                 {
-                  "agenda_item": "8.1",
-                  "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+                  "agenda_item": "10.3",
+                  "description": "Channel coding and modulation for 6GR interface",
+                  "has_description": true
+                },
+                {
+                  "agenda_item": "10.3.1",
+                  "description": "Channel coding",
                   "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.3.1%20%28Channel%20coding%29/"
                 }
               ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.3.1%20%28Channel%20coding%29/"
             }
           ],
           "room_ids": [],
@@ -11333,7 +11462,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 17:30-18:00 Brk2",
+              "session": "Wed 17:30-18:00 BMO 214-215",
               "quote": "for UCI/ULPC issues, I would like to treat at least on Wednesday offline/online",
               "mode": "online",
               "summary": "Online covering UCI/ULPC issues",
@@ -11403,7 +11532,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Wed 17:00-17:30 Offline1",
+              "session": "Wed 17:00-17:30 BMO 212",
               "quote": "I will futher following up during offline meeting today (Wed).",
               "mode": "offline",
               "summary": "Offline meeting to follow up on FL summary v47",
@@ -11622,7 +11751,7 @@
       "day_name": "Thursday",
       "rooms": [
         {
-          "name": "Main",
+          "name": "Champions Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
           "id": "",
@@ -11631,7 +11760,7 @@
           "stream": ""
         },
         {
-          "name": "Brk1",
+          "name": "BMO 225-226",
           "table_index": 0,
           "room_index_in_table": 1,
           "id": "",
@@ -11640,7 +11769,7 @@
           "stream": ""
         },
         {
-          "name": "Brk2",
+          "name": "BMO 214-215",
           "table_index": 0,
           "room_index_in_table": 2,
           "id": "",
@@ -11649,7 +11778,7 @@
           "stream": ""
         },
         {
-          "name": "Offline1",
+          "name": "BMO 212",
           "table_index": 1,
           "room_index_in_table": 0,
           "id": "",
@@ -11658,7 +11787,7 @@
           "stream": ""
         },
         {
-          "name": "Offline2",
+          "name": "BMO 221",
           "table_index": 1,
           "room_index_in_table": 1,
           "id": "",
@@ -11826,7 +11955,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 09:50-10:30 Main",
+              "session": "Thu 09:50-10:30 Champions Ballroom A",
               "quote": "This version will be used for online discussion today (Thu).",
               "mode": "online",
               "summary": "Online discussion today using updated FL summary v65",
@@ -11972,7 +12101,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 09:00-09:40 Brk1",
+              "session": "Thu 09:00-09:40 BMO 225-226",
               "quote": "The FLS for today online has been uploaded into the inbox in R1-2609261.",
               "mode": "online",
               "summary": "FLS uploaded in R1-2609261 for today's online session",
@@ -12037,7 +12166,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 09:40-10:30 Brk1",
+              "session": "Thu 09:40-10:30 BMO 225-226",
               "quote": "The FL summary for online has been uploaded",
               "mode": "online",
               "summary": "FL summary for upcoming online session uploaded",
@@ -12103,7 +12232,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 08:00-08:50 Brk2",
+              "session": "Thu 08:00-08:50 BMO 214-215",
               "quote": "contains the proposal for online session on Thursday",
               "mode": "online",
               "summary": "Online session proposal in FL summary v042 (inc. [FL3][H] in Sec 6)",
@@ -12174,7 +12303,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 08:50-09:50 Brk2",
+              "session": "Thu 08:50-09:50 BMO 214-215",
               "quote": "R1-2609868 for tomorrow’s online session is now available in Inbox, which is the same as v043 in draft folder. Please check the proposals in Section 2.4.",
               "mode": "online",
               "summary": "Online session: R1-2609868 in Inbox, check Section 2.4 proposals and Part 2",
@@ -12205,10 +12334,24 @@
           "room_col_start": 4,
           "room_col_end": 5,
           "chair": "Hiroki",
-          "agenda_item": null,
+          "agenda_item": "7, 8.1, 11",
           "group_header": "TEI",
-          "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+          "description": "Pre-Rel-19 NR Maintenance",
           "agenda_descriptions": [
+            {
+              "agenda_item": "7",
+              "matched_agenda_item": "7",
+              "description": "Pre-Rel-19 NR Maintenance",
+              "hierarchy": [
+                {
+                  "agenda_item": "7",
+                  "description": "Pre-Rel-19 NR Maintenance",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/7%20%28Pre-Rel-19%20NR%20Maintenance%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/7%20%28Pre-Rel-19%20NR%20Maintenance%29/"
+            },
             {
               "agenda_item": "8.1",
               "matched_agenda_item": "8.1",
@@ -12228,20 +12371,30 @@
                 }
               ],
               "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+            },
+            {
+              "agenda_item": "11",
+              "matched_agenda_item": "11",
+              "description": "TEI",
+              "hierarchy": [
+                {
+                  "agenda_item": "11",
+                  "description": "TEI",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/11%20%28TEI%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/11%20%28TEI%29/"
             }
           ],
           "room_ids": [],
           "room_scope": "assigned",
           "notes": [],
-          "inferred_agenda_items": [
-            "7",
-            "8.1",
-            "11"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 09:50-10:30 Brk2",
+              "session": "Thu 09:50-10:30 BMO 214-215",
               "quote": "Based on Chair’s guidance, this agenda will be discussed at Thursday morning, it is appreciated if you can provide your comments before Thursday 9:00 am!",
               "mode": null,
               "summary": "Discussion on Thursday morning; comments due Thursday 9:00 am",
@@ -12260,7 +12413,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 09:50-10:30 Brk2",
+              "session": "Thu 09:50-10:30 BMO 214-215",
               "quote": "a new summary\nversion (R1-2610958) is uploaded to /RAN/RAN1/Inbox for tomorrow online\ndiscussion.",
               "mode": "online",
               "summary": "Online discussion on summary R1-2610958 and updated TP R1-2610957",
@@ -12373,7 +12526,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 08:35-09:20 Offline1",
+              "session": "Thu 08:35-09:20 BMO 212",
               "quote": "For tomorrow offline, please provide your inputs, if not yet done, in section 2.6 and section 4.",
               "mode": "offline",
               "summary": "Provide inputs for section 2.6 and section 4 for Thursday offline",
@@ -12467,7 +12620,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 09:50-10:30 Offline1",
+              "session": "Thu 09:50-10:30 BMO 212",
               "quote": "In Thursday offline and online sessions, we will discuss the remaining conclusions 3.2, 3.3, 3.4a and proposal 3.6.",
               "mode": "offline",
               "summary": "Discuss conclusions 3.2, 3.3, 3.4a and proposal 3.6 in offline",
@@ -12593,7 +12746,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 08:20-09:10 Offline2",
+              "session": "Thu 08:20-09:10 BMO 221",
               "quote": "for today’s offline session (50 min), we will discuss only the PDSCH part and the following proposals in order:\n*\n(quick check) Proposal 4-9-2 (rate matching)\n  *\nProposal 4-6-2 (FDRA)\n  *\nProposal 4-5-1-1",
               "mode": "offline",
               "summary": "Discuss PDSCH proposals 4-9-2, 4-6-2, 4-5-1-1, 4-1-2-1, 4-1-2-2 in offline session",
@@ -12668,7 +12821,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 09:10-10:00 Offline2",
+              "session": "Thu 09:10-10:00 BMO 221",
               "quote": "Thursday Offline (50min, AM 9:10 ~ PM 10:00): \n*\tProposal 3.1.1-1: 2TX codebook\n*\tProposal 5.1.1-4: Evaluation assumption for TBoMS and across-slot PUSCH\n*\tProposal 6.6.1: UL power control in 6GR (5G UL PC as",
               "mode": "offline",
               "summary": "Offline on Proposals 3.1.1-1, 5.1.1-4, 6.6.1, and 4.7.3-2",
@@ -12713,7 +12866,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 10:00-10:30 Offline2",
+              "session": "Thu 10:00-10:30 BMO 221",
               "quote": "today's offline schedule. We will first quickly check if any update is needed for the RRC table, and the rest of the time will be reserved for DL CSI discussion.",
               "mode": "offline",
               "summary": "Offline schedule: quick check on RRC table, followed by DL CSI discussion",
@@ -12927,7 +13080,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 11:40-12:30 Brk1",
+              "session": "Thu 11:40-12:30 BMO 225-226",
               "quote": "For today’s first online session (morning), we will treat the following proposals:\n*\nProposal 4-9-2 (rate matching)\n*\nProposal 4-5-2-1/2 (multi-slot TDRA)\n*\nProposal 4-6-2 (FDRA)\n*\nProposal 4-5-1-1",
               "mode": "online",
               "summary": "Treat Proposals 4-9-2, 4-5-2-1/2, 4-6-2, and 4-5-1-1",
@@ -12949,10 +13102,58 @@
           "stream": ""
         },
         {
-          "name": "10.8.1",
+          "name": "10.8.2",
           "duration_minutes": 45,
           "start_time": "11:00",
           "end_time": "11:45",
+          "day": "Thursday",
+          "room_col_start": 4,
+          "room_col_end": 5,
+          "chair": "Hiroki",
+          "agenda_item": "10.8.2",
+          "group_header": "6GR",
+          "description": "Aspects of integration with communication",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "10.8.2",
+              "matched_agenda_item": "10.8.2",
+              "description": "Aspects of integration with communication",
+              "hierarchy": [
+                {
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
+                },
+                {
+                  "agenda_item": "10.8",
+                  "description": "ISAC",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/"
+                },
+                {
+                  "agenda_item": "10.8.2",
+                  "description": "Aspects of integration with communication",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.2%20%28Aspects%20of%20integration%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.2%20%28Aspects%20of%20integration%29/"
+            }
+          ],
+          "room_ids": [],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [],
+          "email_details": [],
+          "part": null,
+          "stream": ""
+        },
+        {
+          "name": "10.8.1",
+          "duration_minutes": 45,
+          "start_time": "11:45",
+          "end_time": "12:30",
           "day": "Thursday",
           "room_col_start": 4,
           "room_col_end": 5,
@@ -12995,7 +13196,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 11:00-11:45 Brk2",
+              "session": "Thu 11:45-12:30 BMO 214-215",
               "quote": "The 2nd round FL summary (R1-2609697) to be used for online discussion tomorrow is uploaded into the inbox. The online proposals are listed in section 2.4.",
               "mode": "online",
               "summary": "Online discussion on proposals in section 2.4 (FL summary R1-2609697)",
@@ -13013,54 +13214,6 @@
               "sent": "2026-11-18T21:55:52-06:00"
             }
           ],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "10.8.2",
-          "duration_minutes": 45,
-          "start_time": "11:45",
-          "end_time": "12:30",
-          "day": "Thursday",
-          "room_col_start": 4,
-          "room_col_end": 5,
-          "chair": "Hiroki",
-          "agenda_item": "10.8.2",
-          "group_header": "6GR",
-          "description": "Aspects of integration with communication",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.8.2",
-              "matched_agenda_item": "10.8.2",
-              "description": "Aspects of integration with communication",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Rel-20 Study of 6GR",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
-                },
-                {
-                  "agenda_item": "10.8",
-                  "description": "ISAC",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/"
-                },
-                {
-                  "agenda_item": "10.8.2",
-                  "description": "Aspects of integration with communication",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.2%20%28Aspects%20of%20integration%29/"
-                }
-              ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.2%20%28Aspects%20of%20integration%29/"
-            }
-          ],
-          "room_ids": [],
-          "room_scope": "assigned",
-          "notes": [],
-          "inferred_agenda_items": [],
-          "email_details": [],
           "part": null,
           "stream": ""
         },
@@ -13116,7 +13269,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 11:00-11:45 Offline1",
+              "session": "Thu 11:00-11:45 BMO 212",
               "quote": "Please provide your comments in the FL summary, preferably before Thursday morning coffee break, to facilitate our offline discussion after the coffee break.",
               "mode": "offline",
               "summary": "Offline discussion after Thursday morning coffee break",
@@ -13260,7 +13413,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 11:00-12:30 Offline2",
+              "session": "Thu 11:00-12:30 BMO 221",
               "quote": "the schedule for Thursday morning offline (start from 11am) is announced here as follows\n9.3.1 30min\n9.3.2 20min\n9.3.3 40min",
               "mode": "offline",
               "summary": "Schedule for Thursday morning offline: 9.3.1 (30m), 9.3.2 (20m), 9.3.3 (40m)",
@@ -13288,7 +13441,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 11:00-12:30 Offline2",
+              "session": "Thu 11:00-12:30 BMO 221",
               "quote": "putting some candidate proposals in section 4.5 for Thursday morning offline discussion",
               "mode": "offline",
               "summary": "Candidate proposals in section 4.5 for Thursday morning offline",
@@ -13411,7 +13564,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 15:00-15:35 Main",
+              "session": "Thu 15:00-15:35 Champions Ballroom A",
               "quote": "The issues for discussion online this afternoon are presented in Section 3.8.",
               "mode": "online",
               "summary": "Online discussion on issues presented in Section 3.8",
@@ -13484,7 +13637,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 15:35-16:00 Main",
+              "session": "Thu 15:35-16:00 Champions Ballroom A",
               "quote": "The official deadline of companies input for this round#4 is 2 hours before Thursday online.",
               "mode": "online",
               "summary": "Deadline for Round#4 input is 2 hours before Thursday online",
@@ -13501,7 +13654,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 15:35-16:00 Main",
+              "session": "Thu 15:35-16:00 Champions Ballroom A",
               "quote": "The final version (R1-2609719) with the proposals for today online can be found in the draft folder",
               "mode": "online",
               "summary": "Proposals for today's online session uploaded as R1-2609719",
@@ -13568,95 +13721,10 @@
           "stream": ""
         },
         {
-          "name": "AI 9.1 AIML",
-          "duration_minutes": 50,
-          "start_time": "14:00",
-          "end_time": "14:50",
-          "day": "Thursday",
-          "room_col_start": 3,
-          "room_col_end": 4,
-          "chair": "Sorour",
-          "agenda_item": "9.1",
-          "group_header": "R20",
-          "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "9.1",
-              "matched_agenda_item": "9.1",
-              "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
-              "hierarchy": [
-                {
-                  "agenda_item": "9",
-                  "description": "Release 20 NR",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
-                },
-                {
-                  "agenda_item": "9.1",
-                  "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
-                  "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
-                }
-              ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
-            }
-          ],
-          "room_ids": [],
-          "room_scope": "assigned",
-          "notes": [],
-          "inferred_agenda_items": [],
-          "email_details": [
-            {
-              "kind": "session",
-              "session": "Thu 14:00-14:50 Brk1",
-              "quote": "In Thursday offline and online sessions, we will discuss the remaining conclusions 3.2, 3.3, 3.4a and proposal 3.6.",
-              "mode": "online",
-              "summary": "Discuss conclusions 3.2, 3.3, 3.4a and proposal 3.6 in online",
-              "topics": [
-                "remaining conclusions 3.2",
-                "3.3",
-                "3.4a",
-                "proposal 3.6"
-              ],
-              "day": "Thursday",
-              "split": [],
-              "mail": "54eb6118.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;54eb6118.2611c",
-              "author": "Chenxi Hao",
-              "sent": "2026-11-19T09:15:47-06:00"
-            },
-            {
-              "kind": "session",
-              "session": "Thu 14:00-14:50 Brk1",
-              "quote": "the remaining 3 proposals for afternoon online are: \nProposal 3-1(r1): \nAgreement:\nFor model applicability procedure for inference with Option B, the following inference related parameters are provided",
-              "mode": "online",
-              "summary": "Online session to discuss Proposal 3-1(r1), Proposal 3-2(r1), Proposal 1-3",
-              "topics": [
-                "Proposal 3-1(r1)",
-                "Proposal 3-2(r1)",
-                "Proposal 1-3"
-              ],
-              "day": "Thursday",
-              "tdocs": [
-                "R1-2609843",
-                "R1-2610935",
-                "R1-2610936"
-              ],
-              "split": [],
-              "mail": "771a8851.2611c",
-              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;771a8851.2611c",
-              "author": "Huaning Niu",
-              "sent": "2026-11-19T12:34:06-06:00"
-            }
-          ],
-          "part": null,
-          "stream": ""
-        },
-        {
           "name": "AI 10.5.2.1 PDCCH",
           "duration_minutes": 40,
-          "start_time": "14:50",
-          "end_time": "15:30",
+          "start_time": "14:00",
+          "end_time": "14:40",
           "day": "Thursday",
           "room_col_start": 3,
           "room_col_end": 4,
@@ -13708,8 +13776,8 @@
         {
           "name": "AI 10.5.2.3 PUxCH",
           "duration_minutes": 60,
-          "start_time": "15:30",
-          "end_time": "16:30",
+          "start_time": "14:40",
+          "end_time": "15:40",
           "day": "Thursday",
           "room_col_start": 3,
           "room_col_end": 4,
@@ -13757,7 +13825,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 15:30-16:30 Brk1",
+              "session": "Thu 14:40-15:40 BMO 225-226",
               "quote": "Please provide your view until 2hrs before our online session today.",
               "mode": "online",
               "summary": "Provide views on Round 4 FL summary until 2 hours before online session",
@@ -13774,7 +13842,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 15:30-16:30 Brk1",
+              "session": "Thu 14:40-15:40 BMO 225-226",
               "quote": "our online time slot is as follows:\n*\t14:40 ~ 15:40 (60min)",
               "mode": "online",
               "summary": "Online session confirmed",
@@ -13787,6 +13855,91 @@
               "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;972eb2dd.2611c",
               "author": "Youngrok Jang",
               "sent": "2026-11-19T05:05:06-06:00"
+            }
+          ],
+          "part": null,
+          "stream": ""
+        },
+        {
+          "name": "AI 9.1 AIML",
+          "duration_minutes": 50,
+          "start_time": "15:40",
+          "end_time": "16:30",
+          "day": "Thursday",
+          "room_col_start": 3,
+          "room_col_end": 4,
+          "chair": "Sorour",
+          "agenda_item": "9.1",
+          "group_header": "R20",
+          "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "9.1",
+              "matched_agenda_item": "9.1",
+              "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
+              "hierarchy": [
+                {
+                  "agenda_item": "9",
+                  "description": "Release 20 NR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
+                },
+                {
+                  "agenda_item": "9.1",
+                  "description": "Artificial Intelligence (AI)/Machine Learning (ML) for NR air interface enhancements",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.1%20%28NR_AIML_air_Ph2%29/"
+            }
+          ],
+          "room_ids": [],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Thu 15:40-16:30 BMO 225-226",
+              "quote": "In Thursday offline and online sessions, we will discuss the remaining conclusions 3.2, 3.3, 3.4a and proposal 3.6.",
+              "mode": "online",
+              "summary": "Discuss conclusions 3.2, 3.3, 3.4a and proposal 3.6 in online",
+              "topics": [
+                "remaining conclusions 3.2",
+                "3.3",
+                "3.4a",
+                "proposal 3.6"
+              ],
+              "day": "Thursday",
+              "split": [],
+              "mail": "54eb6118.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;54eb6118.2611c",
+              "author": "Chenxi Hao",
+              "sent": "2026-11-19T09:15:47-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Thu 15:40-16:30 BMO 225-226",
+              "quote": "the remaining 3 proposals for afternoon online are: \nProposal 3-1(r1): \nAgreement:\nFor model applicability procedure for inference with Option B, the following inference related parameters are provided",
+              "mode": "online",
+              "summary": "Online session to discuss Proposal 3-1(r1), Proposal 3-2(r1), Proposal 1-3",
+              "topics": [
+                "Proposal 3-1(r1)",
+                "Proposal 3-2(r1)",
+                "Proposal 1-3"
+              ],
+              "day": "Thursday",
+              "tdocs": [
+                "R1-2609843",
+                "R1-2610935",
+                "R1-2610936"
+              ],
+              "split": [],
+              "mail": "771a8851.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;771a8851.2611c",
+              "author": "Huaning Niu",
+              "sent": "2026-11-19T12:34:06-06:00"
             }
           ],
           "part": null,
@@ -13839,7 +13992,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 14:00-15:00 Brk2",
+              "session": "Thu 14:00-15:00 BMO 214-215",
               "quote": "putting candidate proposals in section 4.6 for Thursday afternoon online discussion",
               "mode": "online",
               "summary": "Online discussion on candidate proposals in section 4.6",
@@ -13862,9 +14015,9 @@
         },
         {
           "name": "9.3.2",
-          "duration_minutes": 30,
+          "duration_minutes": 20,
           "start_time": "15:00",
-          "end_time": "15:30",
+          "end_time": "15:20",
           "day": "Thursday",
           "room_col_start": 4,
           "room_col_end": 5,
@@ -13910,8 +14063,8 @@
         },
         {
           "name": "9.3.3",
-          "duration_minutes": 60,
-          "start_time": "15:30",
+          "duration_minutes": 70,
+          "start_time": "15:20",
           "end_time": "16:30",
           "day": "Thursday",
           "room_col_start": 4,
@@ -13955,7 +14108,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 15:30-16:30 Brk2",
+              "session": "Thu 15:20-16:30 BMO 214-215",
               "quote": "Please have a check on the proposals for Thursday online.",
               "mode": "online",
               "summary": "Check FL summary #3 proposals for Thursday online session",
@@ -14073,7 +14226,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 14:40-15:25 Offline1",
+              "session": "Thu 14:40-15:25 BMO 212",
               "quote": "We’ll further discuss the above proposal in today’s offline.",
               "mode": "offline",
               "summary": "Discuss Proposal 3.7.2d in today's offline",
@@ -14143,7 +14296,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 15:25-16:00 Offline1",
+              "session": "Thu 15:25-16:00 BMO 212",
               "quote": "The updated proposals for Thursday offline/online are now available in v33 in draft folder.",
               "mode": "offline",
               "summary": "Updated proposals in v33 for Thursday offline session",
@@ -14205,7 +14358,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 16:00-16:30 Offline1",
+              "session": "Thu 16:00-16:30 BMO 212",
               "quote": "Please keep in mind that we have ONLY 30 mins offline discussion time. It would be highly appreciated if you could provide comments, as early as possible, and participate in offline session",
               "mode": "offline",
               "summary": "Offline discussion on Proposal #4-2-2b",
@@ -14221,7 +14374,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 16:00-16:30 Offline1",
+              "session": "Thu 16:00-16:30 BMO 212",
               "quote": "let’s discuss Proposal #4-2-2b soon during the offline session.",
               "mode": "offline",
               "summary": "Discuss Proposal #4-2-2b in upcoming offline session",
@@ -14290,7 +14443,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 14:00-14:30 Offline2",
+              "session": "Thu 14:00-14:30 BMO 221",
               "quote": "We have an offline discussion time slot after lunch, from 14:00-14:30. The summary has been updated for today’s offline discussion",
               "mode": "offline",
               "summary": "Offline discussion on Section 3.2 proposals/observations",
@@ -14362,7 +14515,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 14:30-15:50 Offline2",
+              "session": "Thu 14:30-15:50 BMO 221",
               "quote": "The FLS for our Thursday offline discussion is now uploaded in the folder “Thursday_offline”. Please check Section 4.4 of “draft R1-2610772 FLS for 6GR HARQ related aspects_v108” for proposals for the offline session.",
               "mode": "offline",
               "summary": "FLS uploaded for Thursday offline discussion (Section 4.4 proposals)",
@@ -14435,7 +14588,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 15:50-16:30 Offline2",
+              "session": "Thu 15:50-16:30 BMO 221",
               "quote": "we will have an offline session today at ~3:50 PM",
               "mode": "offline",
               "summary": "Offline session today at ~3:50 PM",
@@ -14504,7 +14657,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:00-17:30 Main",
+              "session": "Thu 17:00-17:30 Champions Ballroom A",
               "quote": "Final Round 4 FL summary for today's online has been uploaded in R1-2609888.",
               "mode": "online",
               "summary": "Round 4 FL summary uploaded in R1-2609888 for online session",
@@ -14569,7 +14722,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:30-17:50 Main",
+              "session": "Thu 17:30-17:50 Champions Ballroom A",
               "quote": "R1-2610897 is uploaded for online session discussion.",
               "mode": "online",
               "summary": "Online session discussion based on uploaded R1-2610897",
@@ -14639,7 +14792,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:50-18:25 Main",
+              "session": "Thu 17:50-18:25 Champions Ballroom A",
               "quote": "topics for today’s online discussion",
               "mode": "online",
               "summary": "Online discussion on Sec. 2.1 in R1-2610844",
@@ -14712,7 +14865,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 18:25-19:00 Main",
+              "session": "Thu 18:25-19:00 Champions Ballroom A",
               "quote": "The updated proposals for Thursday offline/online are now available in v33 in draft folder.",
               "mode": "online",
               "summary": "Updated proposals in v33 for Thursday online session",
@@ -14726,7 +14879,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 18:25-19:00 Main",
+              "session": "Thu 18:25-19:00 Champions Ballroom A",
               "quote": "Please check section 2.4 in R1-2610913 for coming online.",
               "mode": "online",
               "summary": "Check section 2.4 in R1-2610913 for coming online",
@@ -14748,7 +14901,7 @@
           "stream": ""
         },
         {
-          "name": "TBD: AI 8.1",
+          "name": "AI 10.5.2.1",
           "duration_minutes": 30,
           "start_time": "17:00",
           "end_time": "17:30",
@@ -14756,29 +14909,40 @@
           "room_col_start": 3,
           "room_col_end": 4,
           "chair": "Sorour",
-          "agenda_item": "8.1",
-          "group_header": "",
-          "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+          "agenda_item": "10.5.2.1",
+          "group_header": "6GR",
+          "description": "Downlink transmission scheme(s) for downlink control channels",
           "agenda_descriptions": [
             {
-              "agenda_item": "8.1",
-              "matched_agenda_item": "8.1",
-              "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+              "agenda_item": "10.5.2.1",
+              "matched_agenda_item": "10.5.2.1",
+              "description": "Downlink transmission scheme(s) for downlink control channels",
               "hierarchy": [
                 {
-                  "agenda_item": "8",
-                  "description": "Maintenance on Rel-19 NR and E-UTRA",
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
                   "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8%20%28Maintenance%20on%20Rel-19%20NR%20and%20E-UTRA%29/"
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
                 },
                 {
-                  "agenda_item": "8.1",
-                  "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+                  "agenda_item": "10.5",
+                  "description": "Multi-antenna system",
+                  "has_description": true
+                },
+                {
+                  "agenda_item": "10.5.2",
+                  "description": "MIMO operation",
                   "has_description": true,
-                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.2%20%28MIMO%20operation%29/"
+                },
+                {
+                  "agenda_item": "10.5.2.1",
+                  "description": "Downlink transmission scheme(s) for downlink control channels",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.2%20%28MIMO%20operation%29/10.5.2.1%20%28DL%20transmission%20scheme%20for%20control%29/"
                 }
               ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.2%20%28MIMO%20operation%29/10.5.2.1%20%28DL%20transmission%20scheme%20for%20control%29/"
             }
           ],
           "room_ids": [],
@@ -14841,7 +15005,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:30-18:00 Brk1",
+              "session": "Thu 17:30-18:00 BMO 225-226",
               "quote": "today’s online session, we will start with DMRS part (change of schedule communicated earlier). Proposals for PDSCH part will be communicated later",
               "mode": "online",
               "summary": "Online session starts with DMRS part, followed by PDSCH part",
@@ -14858,7 +15022,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 17:30-18:00 Brk1",
+              "session": "Thu 17:30-18:00 BMO 225-226",
               "quote": "For today’s second online session (afternoon), plan is to treat the following proposals:\n*\nProposal 4-6-2 (FDRA)\n*\nProposal 4-1-1 (multi-TRP transmission)",
               "mode": "online",
               "summary": "Online session to treat Proposal 4-6-2 (FDRA) and Proposal 4-1-1 (multi-TRP)",
@@ -14929,7 +15093,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 18:00-18:30 Brk1",
+              "session": "Thu 18:00-18:30 BMO 225-226",
               "quote": "our online time slot is as follows:\n*\t14:40 ~ 15:40 (60min)\n*\t18:00 ~ 18:30 (30min)",
               "mode": "online",
               "summary": "Online session confirmed",
@@ -14993,7 +15157,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 18:30-19:00 Brk1",
+              "session": "Thu 18:30-19:00 BMO 225-226",
               "quote": "and online at 6:30pm",
               "mode": "online",
               "summary": "Online session",
@@ -15062,7 +15226,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:00-17:30 Brk2",
+              "session": "Thu 17:00-17:30 BMO 214-215",
               "quote": "will be brought to the online session at 17:00 for discussion.",
               "mode": "online",
               "summary": "Online session to discuss Section 2.2 of FL#2 (R1-2610004)",
@@ -15236,7 +15400,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:00-17:30 Offline1",
+              "session": "Thu 17:00-17:30 BMO 212",
               "quote": "For the offline session, I plan to discuss 2.1.4-8 (link adaptation simulation)\nAls want to check if other discussions capturing options are stable or not.",
               "mode": "offline",
               "summary": "Discuss 2.1.4-8 (link adaptation simulation) and option stability",
@@ -15297,7 +15461,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 17:30-19:00 Offline1",
+              "session": "Thu 17:30-19:00 BMO 212",
               "quote": "contains the proposal for offline discussion today",
               "mode": "offline",
               "summary": "Offline discussion proposal updated in FL summary v043",
@@ -15311,7 +15475,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 17:30-19:00 Offline1",
+              "session": "Thu 17:30-19:00 BMO 212",
               "quote": "FL summary was further updated as v05, which includes the updated [FL3][M]\nProposal 3.3 for offline discussion.",
               "mode": "offline",
               "summary": "Offline discussion on updated Proposal 3.3 in FL summary v05",
@@ -15327,7 +15491,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 17:30-19:00 Offline1",
+              "session": "Thu 17:30-19:00 BMO 212",
               "quote": "The plan is to use this version for further discussion during the offline session today.",
               "mode": "offline",
               "summary": "Discuss draft LS (v03) on network-wide sensing performance during offline",
@@ -15343,7 +15507,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 17:30-19:00 Offline1",
+              "session": "Thu 17:30-19:00 BMO 212",
               "quote": "The updated FL summary for offline discussion is uploaded into the inbox. The offline proposals are listed in section 3.4.",
               "mode": "offline",
               "summary": "Updated FL summary uploaded for offline discussion on section 3.4 proposals",
@@ -15359,7 +15523,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 17:30-19:00 Offline1",
+              "session": "Thu 17:30-19:00 BMO 212",
               "quote": "The updated FL summary for offline discussion is uploaded into the inbox. The offline proposals are listed in section 3.4.",
               "mode": "offline",
               "summary": "Offline proposals listed in section 3.4",
@@ -15470,7 +15634,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Thu 18:00-19:00 Offline2",
+              "session": "Thu 18:00-19:00 BMO 221",
               "quote": "Please have a check on the proposals for offline proposals on Thursday.",
               "mode": "offline",
               "summary": "Check FL summary #3_v25 proposals for Thursday offline",
@@ -15484,7 +15648,7 @@
             },
             {
               "kind": "session",
-              "session": "Thu 18:00-19:00 Offline2",
+              "session": "Thu 18:00-19:00 BMO 221",
               "quote": "the schedule for Thursday afternoon offline (start from 6pm) is announced here as follows\n9.3.1\n9.3.2\n9.3.3 (If any)\n9.3 (TP/LS/Parameter list)",
               "mode": "offline",
               "summary": "Offline on 9.3.1, 9.3.2, 9.3.3, and 9.3 (TP/LS/Parameter list)",
@@ -15578,7 +15742,7 @@
       "day_name": "Friday",
       "rooms": [
         {
-          "name": "Main",
+          "name": "Champions Ballroom A",
           "table_index": 0,
           "room_index_in_table": 0,
           "id": "",
@@ -15587,7 +15751,7 @@
           "stream": ""
         },
         {
-          "name": "Brk1",
+          "name": "BMO 225-226",
           "table_index": 0,
           "room_index_in_table": 1,
           "id": "",
@@ -15596,7 +15760,7 @@
           "stream": ""
         },
         {
-          "name": "Brk2",
+          "name": "BMO 214-215",
           "table_index": 0,
           "room_index_in_table": 2,
           "id": "",
@@ -15605,7 +15769,7 @@
           "stream": ""
         },
         {
-          "name": "Offline1",
+          "name": "BMO 212",
           "table_index": 1,
           "room_index_in_table": 0,
           "id": "",
@@ -15614,7 +15778,7 @@
           "stream": ""
         },
         {
-          "name": "Offline2",
+          "name": "BMO 221",
           "table_index": 1,
           "room_index_in_table": 1,
           "id": "",
@@ -15729,7 +15893,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 09:00-09:50 Main",
+              "session": "Fri 09:00-09:50 Champions Ballroom A",
               "quote": "For the proposals for Fri online, please check Section 1.6 of V429 in the Online_Offline_Proposals subfolder",
               "mode": "online",
               "summary": "Check Section 1.6 of V429 for Friday online proposals",
@@ -15745,7 +15909,7 @@
             },
             {
               "kind": "session",
-              "session": "Fri 09:00-09:50 Main",
+              "session": "Fri 09:00-09:50 Champions Ballroom A",
               "quote": "R1-2610235 is uploaded to inbox for Fri online, where online proposals can be found in Section 1.6.",
               "mode": "online",
               "summary": "Online proposals for Friday online in Section 1.6 of R1-2610235",
@@ -15818,7 +15982,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 09:50-10:30 Main",
+              "session": "Fri 09:50-10:30 Champions Ballroom A",
               "quote": "I plan to use this for the online discussion Friday.",
               "mode": "online",
               "summary": "Online discussion on Friday using FL summary v75",
@@ -15841,10 +16005,10 @@
           "stream": ""
         },
         {
-          "name": "TBD: AI 9.1/9.2",
-          "duration_minutes": 40,
+          "name": "TBD: AI 9.1/9.2?",
+          "duration_minutes": 20,
           "start_time": "08:00",
-          "end_time": "08:40",
+          "end_time": "08:20",
           "day": "Friday",
           "room_col_start": 3,
           "room_col_end": 4,
@@ -15904,9 +16068,9 @@
         },
         {
           "name": "AI 9.5 NTN",
-          "duration_minutes": 40,
-          "start_time": "08:40",
-          "end_time": "09:20",
+          "duration_minutes": 30,
+          "start_time": "08:20",
+          "end_time": "08:50",
           "day": "Friday",
           "room_col_start": 3,
           "room_col_end": 4,
@@ -15946,9 +16110,9 @@
         },
         {
           "name": "AI 10.7.1 NTN",
-          "duration_minutes": 40,
-          "start_time": "09:20",
-          "end_time": "10:00",
+          "duration_minutes": 30,
+          "start_time": "08:50",
+          "end_time": "09:20",
           "day": "Friday",
           "room_col_start": 3,
           "room_col_end": 4,
@@ -15981,6 +16145,48 @@
                 }
               ],
               "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.7.1%20%28NTN%29/"
+            }
+          ],
+          "room_ids": [],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [],
+          "email_details": [],
+          "part": null,
+          "stream": ""
+        },
+        {
+          "name": "AI 9.4 NR-NTN",
+          "duration_minutes": 40,
+          "start_time": "09:20",
+          "end_time": "10:00",
+          "day": "Friday",
+          "room_col_start": 3,
+          "room_col_end": 4,
+          "chair": "Sorour",
+          "agenda_item": "9.4",
+          "group_header": "R20",
+          "description": "GNSS resilient NR-NTN operation",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "9.4",
+              "matched_agenda_item": "9.4",
+              "description": "GNSS resilient NR-NTN operation",
+              "hierarchy": [
+                {
+                  "agenda_item": "9",
+                  "description": "Release 20 NR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
+                },
+                {
+                  "agenda_item": "9.4",
+                  "description": "GNSS resilient NR-NTN operation",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.4%20%28GNSS_Resilient_NTN%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.4%20%28GNSS_Resilient_NTN%29/"
             }
           ],
           "room_ids": [],
@@ -16045,10 +16251,52 @@
           "stream": ""
         },
         {
-          "name": "10.8.1",
+          "name": "8.1 ISAC",
           "duration_minutes": 30,
           "start_time": "08:00",
           "end_time": "08:30",
+          "day": "Friday",
+          "room_col_start": 4,
+          "room_col_end": 5,
+          "chair": "Hiroki",
+          "agenda_item": "8.1",
+          "group_header": "6GR",
+          "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "8.1",
+              "matched_agenda_item": "8.1",
+              "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+              "hierarchy": [
+                {
+                  "agenda_item": "8",
+                  "description": "Maintenance on Rel-19 NR and E-UTRA",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8%20%28Maintenance%20on%20Rel-19%20NR%20and%20E-UTRA%29/"
+                },
+                {
+                  "agenda_item": "8.1",
+                  "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/8.1%20%28Maintenance%20on%20all%20items%20of%20Rel-19%20NR%20and%20E-UTRA%29/"
+            }
+          ],
+          "room_ids": [],
+          "room_scope": "assigned",
+          "notes": [],
+          "inferred_agenda_items": [],
+          "email_details": [],
+          "part": null,
+          "stream": ""
+        },
+        {
+          "name": "10.8.1",
+          "duration_minutes": 30,
+          "start_time": "08:30",
+          "end_time": "09:00",
           "day": "Friday",
           "room_col_start": 4,
           "room_col_end": 5,
@@ -16088,14 +16336,35 @@
           "room_scope": "assigned",
           "notes": [],
           "inferred_agenda_items": [],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Fri 08:30-09:00 BMO 214-215",
+              "quote": "The updated FL summary for online discussion is uploaded into the inbox (R1-2609698). The online proposals are listed in section 2.5.",
+              "mode": "online",
+              "summary": "Online proposals listed in section 2.5 (R1-2609698)",
+              "topics": [
+                "section 2.5"
+              ],
+              "day": "Friday",
+              "tdocs": [
+                "R1-2609698",
+                "R1-2610960"
+              ],
+              "split": [],
+              "mail": "77dc9325.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;77dc9325.2611c",
+              "author": "Fei Yongqiang",
+              "sent": "2026-11-20T00:09:14-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
         {
           "name": "10.8.2",
-          "duration_minutes": 50,
-          "start_time": "08:30",
+          "duration_minutes": 20,
+          "start_time": "09:00",
           "end_time": "09:20",
           "day": "Friday",
           "room_col_start": 4,
@@ -16141,23 +16410,94 @@
           "stream": ""
         },
         {
-          "name": "Break",
+          "name": "10.5.4.x post-meeting email discussion",
           "duration_minutes": 10,
           "start_time": "09:20",
           "end_time": "09:30",
           "day": "Friday",
           "room_col_start": 4,
           "room_col_end": 5,
-          "chair": null,
-          "agenda_item": null,
+          "chair": "Hiroki",
+          "agenda_item": "10.5.4.x",
           "group_header": "",
-          "description": null,
-          "agenda_descriptions": [],
+          "description": "Downlink control channel, scheduling and HARQ operation",
+          "agenda_descriptions": [
+            {
+              "agenda_item": "10.5.4.x",
+              "matched_agenda_item": "10.5.4",
+              "description": "Downlink control channel, scheduling and HARQ operation",
+              "hierarchy": [
+                {
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
+                },
+                {
+                  "agenda_item": "10.5",
+                  "description": "Multi-antenna system",
+                  "has_description": true
+                },
+                {
+                  "agenda_item": "10.5.4",
+                  "description": "Downlink control channel, scheduling and HARQ operation",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.4%20%28DL%20CTRL%2C%20Scheduling%2C%20HARQ%29/"
+                }
+              ],
+              "children": [
+                {
+                  "agenda_item": "10.5.4.1",
+                  "description": "Downlink control channel, scheduling for downlink and uplink transmission",
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.4%20%28DL%20CTRL%2C%20Scheduling%2C%20HARQ%29/10.5.4.1%20%28DL%20CTRL%2C%20scheduling%2C%20HARQ%29/"
+                },
+                {
+                  "agenda_item": "10.5.4.2",
+                  "description": "Downlink and uplink transmission without dynamic scheduling",
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.4%20%28DL%20CTRL%2C%20Scheduling%2C%20HARQ%29/10.5.4.2%20%28DL%20and%20UL%20transmission%29/"
+                },
+                {
+                  "agenda_item": "10.5.4.3",
+                  "description": "HARQ related Aspects",
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.4%20%28DL%20CTRL%2C%20Scheduling%2C%20HARQ%29/10.5.4.3%20%28HARQ%20related%20aspects%29/"
+                },
+                {
+                  "agenda_item": "10.5.4.4",
+                  "description": "Handling of potential multiple uplink transmissions",
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.4%20%28DL%20CTRL%2C%20Scheduling%2C%20HARQ%29/10.5.4.4%20%28Multiple%20UL%20transmission%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.5.4%20%28DL%20CTRL%2C%20Scheduling%2C%20HARQ%29/"
+            }
+          ],
           "room_ids": [],
           "room_scope": "assigned",
           "notes": [],
           "inferred_agenda_items": [],
-          "email_details": [],
+          "email_details": [
+            {
+              "kind": "session",
+              "session": "Fri 09:20-09:30 BMO 214-215",
+              "quote": "Two proposals on email discussions are in Section 2.5, to be approved today (I was told Hiroki planned 10 mins 9:20-9:30 to approve the email discussions for 10.5.4.x).",
+              "mode": null,
+              "summary": "Approve email discussions for 10.5.4.x (Section 2.5 proposals)",
+              "topics": [
+                "Section 2.5",
+                "email discussions for 10.5.4.x"
+              ],
+              "start": "09:20",
+              "end": "09:30",
+              "day": "Friday",
+              "tdocs": [
+                "R1-2609869"
+              ],
+              "split": [],
+              "mail": "ca453d0d.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;ca453d0d.2611c",
+              "author": "Sigen Ye",
+              "sent": "2026-11-20T07:41:24-06:00"
+            }
+          ],
           "part": null,
           "stream": ""
         },
@@ -16170,10 +16510,62 @@
           "room_col_start": 4,
           "room_col_end": 5,
           "chair": "Hiroki",
-          "agenda_item": "9.3.3",
+          "agenda_item": "9.3.1, 9.3.2, 9.3.3",
           "group_header": "R20",
-          "description": "Other procedures",
+          "description": "R2D signals, channels, waveform and procedures",
           "agenda_descriptions": [
+            {
+              "agenda_item": "9.3.1",
+              "matched_agenda_item": "9.3.1",
+              "description": "R2D signals, channels, waveform and procedures",
+              "hierarchy": [
+                {
+                  "agenda_item": "9",
+                  "description": "Release 20 NR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
+                },
+                {
+                  "agenda_item": "9.3",
+                  "description": "Solutions for Ambient IoT (Internet of Things) in NR Phase 2",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.3%20%28Ambient_IoT-Solutions_Ph2%29/"
+                },
+                {
+                  "agenda_item": "9.3.1",
+                  "description": "R2D signals, channels, waveform and procedures",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.3%20%28Ambient_IoT-Solutions_Ph2%29/9.3.1%20%28R2D%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.3%20%28Ambient_IoT-Solutions_Ph2%29/9.3.1%20%28R2D%29/"
+            },
+            {
+              "agenda_item": "9.3.2",
+              "matched_agenda_item": "9.3.2",
+              "description": "D2R signals, channels, waveform and procedures",
+              "hierarchy": [
+                {
+                  "agenda_item": "9",
+                  "description": "Release 20 NR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9%20%28Rel-20%20NR%29/"
+                },
+                {
+                  "agenda_item": "9.3",
+                  "description": "Solutions for Ambient IoT (Internet of Things) in NR Phase 2",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.3%20%28Ambient_IoT-Solutions_Ph2%29/"
+                },
+                {
+                  "agenda_item": "9.3.2",
+                  "description": "D2R signals, channels, waveform and procedures",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.3%20%28Ambient_IoT-Solutions_Ph2%29/9.3.2%20%28D2R%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/9.3%20%28Ambient_IoT-Solutions_Ph2%29/9.3.2%20%28D2R%29/"
+            },
             {
               "agenda_item": "9.3.3",
               "matched_agenda_item": "9.3.3",
@@ -16208,7 +16600,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 09:30-10:30 Brk2",
+              "session": "Fri 09:30-10:30 BMO 214-215",
               "quote": "RAN1 will endorse the TP and corresponding LS to RAN2 on Friday online session (see Proposals in Section 2).",
               "mode": "online",
               "summary": "Endorsement of TP and corresponding LS to RAN2 (Proposals in Section 2)",
@@ -16225,7 +16617,7 @@
             },
             {
               "kind": "session",
-              "session": "Fri 09:30-10:30 Brk2",
+              "session": "Fri 09:30-10:30 BMO 214-215",
               "quote": "RAN1 will endorse the TP and corresponding LS to RAN2 on Friday online session (see Proposals in Section 2 of FLS).",
               "mode": "online",
               "summary": "Endorse TP and LS to RAN2 on Friday online",
@@ -16246,7 +16638,7 @@
             },
             {
               "kind": "session",
-              "session": "Fri 09:30-10:30 Brk2",
+              "session": "Fri 09:30-10:30 BMO 214-215",
               "quote": "The LS to RAN2 will be endorsed on Friday online session (see Proposal in Section 2).",
               "mode": "online",
               "summary": "Endorse LS to RAN2 on higher layer parameters (Proposal in Section 2)",
@@ -16264,6 +16656,25 @@
               "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;55162148.2611c",
               "author": "Mixiang (Shawn)",
               "sent": "2026-11-20T04:32:43-06:00"
+            },
+            {
+              "kind": "session",
+              "session": "Fri 09:30-10:30 BMO 214-215",
+              "quote": "putting proposals in section 4.9 for Friday morning online discussion",
+              "mode": "online",
+              "summary": "Proposals in section 4.9 for Friday morning online discussion",
+              "topics": [
+                "section 4.9"
+              ],
+              "day": "Friday",
+              "tdocs": [
+                "R1-2609058"
+              ],
+              "split": [],
+              "mail": "ad9da8e8.2611c",
+              "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;ad9da8e8.2611c",
+              "author": "Jinzhe (A)",
+              "sent": "2026-11-20T09:29:03-06:00"
             }
           ],
           "part": null,
@@ -16321,7 +16732,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 08:00-08:50 Offline1",
+              "session": "Fri 08:00-08:50 BMO 212",
               "quote": "we will have an offline session tomorrow morning to PDSCH part and the following issues:\n*\nProposal 4-7-1 (frequency interleaving)\n*\nProposal 4-3-1 (TB mapping for 400 MHz)\n*\nProposal 4-6-1 (FDRA for 400 MHz)",
               "mode": "offline",
               "summary": "Offline on PDSCH (Proposals 4-7-1, 4-3-1, 4-6-1)",
@@ -16394,7 +16805,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 08:50-09:50 Offline1",
+              "session": "Fri 08:50-09:50 BMO 212",
               "quote": "Friday Offline (60min, am 8:50 ~ 9:50)\n* Proposal 6.2.1: Category B PUCCH\n* Proposal 6.5.1-1/2: Evaluation methodology for UCI on PUSCH\n* Proposal 6.3.1: PUCCH repetition",
               "mode": "offline",
               "summary": "Offline on Proposals 6.2.1, 6.5.1-1/2, 6.3.1, 6.4.1, 5.3.1-1, and 5.1.3",
@@ -16441,7 +16852,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 08:00-09:20 Offline2",
+              "session": "Fri 08:00-09:20 BMO 221",
               "quote": "the schedule for Friday morning offline (start from 8am) is announced here as follows\n9.3.1 (If any)\n9.3.2 (If any)\n9.3.3 (If any)\n9.3 (TP/LS/Parameter list)",
               "mode": "offline",
               "summary": "Schedule for Friday morning offline covering 9.3.1, 9.3.2, 9.3.3, and 9.3",
@@ -16536,7 +16947,7 @@
           "stream": ""
         },
         {
-          "name": "Sweep",
+          "name": "Sweep 6GR",
           "duration_minutes": 90,
           "start_time": "11:00",
           "end_time": "12:30",
@@ -16545,7 +16956,7 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": null,
-          "group_header": "",
+          "group_header": "6GR",
           "description": null,
           "agenda_descriptions": [],
           "room_ids": [],
@@ -16661,7 +17072,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 11:30-12:30 Brk1",
+              "session": "Fri 11:30-12:30 BMO 225-226",
               "quote": "In Tomorrow online, I will treat observations for PUCCH transmission as well.",
               "mode": "online",
               "summary": "Observations for PUCCH transmission to be treated in Friday online",
@@ -16683,21 +17094,21 @@
         },
         {
           "name": "10.8 Sensing",
-          "duration_minutes": 90,
+          "duration_minutes": 75,
           "start_time": "11:00",
-          "end_time": "12:30",
+          "end_time": "12:15",
           "day": "Friday",
           "room_col_start": 4,
           "room_col_end": 5,
           "chair": "Hiroki",
-          "agenda_item": "10.8",
+          "agenda_item": "10.8.1, 10.8.2, 10.8.3",
           "group_header": "6GR",
-          "description": "ISAC",
+          "description": "Evaluations",
           "agenda_descriptions": [
             {
-              "agenda_item": "10.8",
-              "matched_agenda_item": "10.8",
-              "description": "ISAC",
+              "agenda_item": "10.8.1",
+              "matched_agenda_item": "10.8.1",
+              "description": "Evaluations",
               "hierarchy": [
                 {
                   "agenda_item": "10",
@@ -16710,9 +17121,67 @@
                   "description": "ISAC",
                   "has_description": true,
                   "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/"
+                },
+                {
+                  "agenda_item": "10.8.1",
+                  "description": "Evaluations",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.1%20%28Evaluations%29/"
                 }
               ],
-              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/"
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.1%20%28Evaluations%29/"
+            },
+            {
+              "agenda_item": "10.8.2",
+              "matched_agenda_item": "10.8.2",
+              "description": "Aspects of integration with communication",
+              "hierarchy": [
+                {
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
+                },
+                {
+                  "agenda_item": "10.8",
+                  "description": "ISAC",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/"
+                },
+                {
+                  "agenda_item": "10.8.2",
+                  "description": "Aspects of integration with communication",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.2%20%28Aspects%20of%20integration%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.2%20%28Aspects%20of%20integration%29/"
+            },
+            {
+              "agenda_item": "10.8.3",
+              "matched_agenda_item": "10.8.3",
+              "description": "Waveform and frame structure",
+              "hierarchy": [
+                {
+                  "agenda_item": "10",
+                  "description": "Rel-20 Study of 6GR",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10%20%28FS_6G_Radio%29/"
+                },
+                {
+                  "agenda_item": "10.8",
+                  "description": "ISAC",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/"
+                },
+                {
+                  "agenda_item": "10.8.3",
+                  "description": "Waveform and frame structure",
+                  "has_description": true,
+                  "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.3%20%28Waveform%20and%20frame%20structure%29/"
+                }
+              ],
+              "drafts_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/drafts/10.8%20%28ISAC%29/10.8.3%20%28Waveform%20and%20frame%20structure%29/"
             }
           ],
           "room_ids": [],
@@ -16722,7 +17191,7 @@
           "email_details": [
             {
               "kind": "session",
-              "session": "Fri 11:00-12:30 Brk2",
+              "session": "Fri 11:00-12:15 BMO 214-215",
               "quote": "proposals for online discussion in comeback session on Friday",
               "mode": "online",
               "summary": "Online discussion in comeback session",
@@ -16738,16 +17207,13 @@
               "sent": "2026-11-19T19:16:00-06:00"
             }
           ],
-          "part": [
-            1,
-            2
-          ],
+          "part": null,
           "stream": ""
         },
         {
           "name": "A-IoT Phase2",
-          "duration_minutes": 90,
-          "start_time": "11:00",
+          "duration_minutes": 15,
+          "start_time": "12:15",
           "end_time": "12:30",
           "day": "Friday",
           "room_col_start": 4,
@@ -16764,10 +17230,7 @@
             "9.3"
           ],
           "email_details": [],
-          "part": [
-            2,
-            2
-          ],
+          "part": null,
           "stream": ""
         },
         {
@@ -16866,24 +17329,29 @@
       "caveats": []
     }
   ],
-  "source_file": "Draft RAN1#127 online and offline schedules - v02.docx",
-  "generated_at": "2026-12-14 19:07",
+  "source_file": "RAN1#127 online and offline schedules - v04.docx",
+  "generated_at": "2026-12-14 19:32",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "Draft RAN1#127 online and offline schedules - v02.docx",
-    "Draft RAN1#127 online and offline schedules - v02_hh.docx",
-    "RAN1#127 Sorour sessions online and offline schedules - v00.docx"
+    "RAN1#127 online and offline schedules - v04.docx",
+    "RAN1#127 online and offline schedules - v04_hh7.docx",
+    "RAN1#127 online and offline schedules - UE Features.docx",
+    "RAN1#127 Sorour sessions online and offline schedules - v05.docx"
   ],
   "source_labels": {
-    "Draft RAN1#127 online and offline schedules - v02.docx": "Main",
-    "Draft RAN1#127 online and offline schedules - v02_hh.docx": "Hiroki",
-    "RAN1#127 Sorour sessions online and offline schedules - v00.docx": "Sorour"
+    "RAN1#127 online and offline schedules - v04.docx": "Main",
+    "RAN1#127 online and offline schedules - v04_hh7.docx": "Hiroki",
+    "RAN1#127 online and offline schedules - UE Features.docx": "Ralf",
+    "RAN1#127 Sorour sessions online and offline schedules - v05.docx": "Sorour"
   },
   "source_urls": {
-    "Draft RAN1#127 online and offline schedules - v02.docx": "https://www.3gpp.org/ftp/tsg_ran/WG1_RL1/TSGR1_127/Inbox/Chair_notes/Draft%20RAN1%23127%20online%20and%20offline%20schedules%20-%20v02.docx",
-    "Draft RAN1#127 online and offline schedules - v02_hh.docx": "https://www.3gpp.org/ftp/tsg_ran/WG1_RL1/TSGR1_127/Inbox/Hiroki_notes/Draft%20RAN1%23127%20online%20and%20offline%20schedules%20-%20v02_hh.docx",
-    "RAN1#127 Sorour sessions online and offline schedules - v00.docx": "https://www.3gpp.org/ftp/tsg_ran/WG1_RL1/TSGR1_127/Inbox/Sorour_notes/RAN1%23127%20Sorour%20sessions%20online%20and%20offline%20schedules%20-%20v00.docx"
+    "RAN1#127 online and offline schedules - v04.docx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/Chair_notes/RAN1%23127%20online%20and%20offline%20schedules%20-%20v04.docx",
+    "RAN1#127 online and offline schedules - v04_hh7.docx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/Hiroki_notes/RAN1%23127%20online%20and%20offline%20schedules%20-%20v04_hh7.docx",
+    "RAN1#127 online and offline schedules - UE Features.docx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/Ralf_notes/RAN1%23127%20online%20and%20offline%20schedules%20-%20UE%20Features.docx",
+    "RAN1#127 Sorour sessions online and offline schedules - v05.docx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/Sorour_notes/RAN1%23127%20Sorour%20sessions%20online%20and%20offline%20schedules%20-%20v05.docx",
+    "RAN1#127 online and offline schedules - v01.docx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN1/Inbox/R1-2610231/RAN1%23127%20online%20and%20offline%20schedules%20-%20v01.docx",
+    "Draft RAN1#127 online and offline schedules - v02.docx": "https://www.3gpp.org/ftp/tsg_ran/WG1_RL1/TSGR1_127/Inbox/Chair_notes/Draft%20RAN1%23127%20online%20and%20offline%20schedules%20-%20v02.docx"
   },
   "source_mails": {},
   "timezone": "America/Edmonton",
@@ -23499,27 +23967,6 @@
         "author": "Sigen Ye",
         "sent": "2026-11-19T10:06:56-06:00",
         "date": "2026-11-19"
-      },
-      {
-        "kind": "informal",
-        "quote": "Two proposals on email discussions are in Section 2.5, to be approved today (I was told Hiroki planned 10 mins 9:20-9:30 to approve the email discussions for 10.5.4.x).",
-        "mode": null,
-        "summary": "Approve email discussions for 10.5.4.x (Section 2.5 proposals)",
-        "topics": [
-          "Section 2.5",
-          "email discussions for 10.5.4.x"
-        ],
-        "start": "09:20",
-        "end": "09:30",
-        "day": "Friday",
-        "tdocs": [
-          "R1-2609869"
-        ],
-        "mail": "ca453d0d.2611c",
-        "url": "https://list.etsi.org/scripts/wa.exe?A2=3GPP_TSG_RAN_WG1;ca453d0d.2611c",
-        "author": "Sigen Ye",
-        "sent": "2026-11-20T07:41:24-06:00",
-        "date": "2026-11-20"
       }
     ],
     "10.5.1.3": [
