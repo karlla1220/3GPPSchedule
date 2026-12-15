@@ -19,15 +19,15 @@
     "name": "agenda.csv",
     "size": 6189,
     "sha256": "549f724a850bd121128e1eb3a26982fb566474459b17f57e7ed8645154eafd45",
-    "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 05:42:01 GMT",
-    "ftp_modified": "213 20261214054201",
+    "etag": "\"b4fb922578cdd1:0\"",
+    "last_modified": "Tue, 15 Dec 2026 05:42:02 GMT",
+    "ftp_modified": null,
     "content_type": "application/octet-stream",
     "content_disposition": null
   },
   "email": {
     "list": "3GPP_TSG_RAN_WG2",
-    "checked_through": "2026-12-15T04:27:50+00:00"
+    "checked_through": "2026-12-15T08:04:05+00:00"
   },
   "metadata": {
     "starts_on": "2026-11-16",
