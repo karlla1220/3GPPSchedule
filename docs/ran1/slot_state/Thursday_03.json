@@ -2,8 +2,8 @@
   "day": "Thursday",
   "time_block_index": 3,
   "source_hashes": {
-    "Main Schedule": "0ceaa4241a1eed00",
-    "Sorour's schedule": "128219e50ba1acc1"
+    "Main Schedule": "5a649bab0cf98bd5",
+    "Sorour's schedule": "dd543b87df7be652"
   },
   "merged_sessions": [
     {
@@ -15,7 +15,7 @@
       "group_header": "6GR",
       "agenda_item": "10.5.3.3",
       "source_cells": [
-        "c9fbe7c"
+        "c1a781b"
       ],
       "description": "Other aspects",
       "agenda_descriptions": [
@@ -57,7 +57,7 @@
       "group_header": "6GR",
       "agenda_item": "10.6.2",
       "source_cells": [
-        "c9fbe7c"
+        "c1a781b"
       ],
       "description": "Uplink WUS and operation",
       "agenda_descriptions": [
@@ -94,7 +94,7 @@
       "group_header": "6GR",
       "agenda_item": "10.6.1.1",
       "source_cells": [
-        "c9fbe7c"
+        "c1a781b"
       ],
       "description": "Design of WUS with OFDM based sequence",
       "agenda_descriptions": [
@@ -136,7 +136,7 @@
       "group_header": "6GR",
       "agenda_item": "10.6.1.2",
       "source_cells": [
-        "c9fbe7c"
+        "c1a781b"
       ],
       "description": "WUS operation in RRC states",
       "agenda_descriptions": [
@@ -171,41 +171,31 @@
     },
     {
       "room_name": "RAN1_brk1",
-      "name": "AI 10.5.2.1",
+      "name": "TBD: AI 8.1",
       "duration_minutes": 30,
       "specified_start_time": null,
       "chair": "Sorour",
-      "group_header": "6GR",
-      "agenda_item": "10.5.2.1",
+      "group_header": "",
+      "agenda_item": "8.1",
       "source_cells": [
-        "ce48c6e",
-        "c6e9713"
+        "cdbc676",
+        "cad18e7"
       ],
-      "description": "Downlink transmission scheme(s) for downlink control channels",
+      "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
       "agenda_descriptions": [
         {
-          "agenda_item": "10.5.2.1",
-          "matched_agenda_item": "10.5.2.1",
-          "description": "Downlink transmission scheme(s) for downlink control channels",
+          "agenda_item": "8.1",
+          "matched_agenda_item": "8.1",
+          "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
           "hierarchy": [
             {
-              "agenda_item": "10",
-              "description": "Rel-20 Study of 6GR",
+              "agenda_item": "8",
+              "description": "Maintenance on Rel-19 NR and E-UTRA",
               "has_description": true
             },
             {
-              "agenda_item": "10.5",
-              "description": "Multi-antenna system",
-              "has_description": true
-            },
-            {
-              "agenda_item": "10.5.2",
-              "description": "MIMO operation",
-              "has_description": true
-            },
-            {
-              "agenda_item": "10.5.2.1",
-              "description": "Downlink transmission scheme(s) for downlink control channels",
+              "agenda_item": "8.1",
+              "description": "Maintenance on all items of Rel-19 NR and E-UTRA",
               "has_description": true
             }
           ]
@@ -221,8 +211,7 @@
       "group_header": "6GR",
       "agenda_item": "10.5.2.2",
       "source_cells": [
-        "ce48c6e",
-        "c6e9713",
+        "cdbc676",
         "cad18e7"
       ],
       "description": "Downlink transmission scheme(s) for downlink shared channels",
@@ -265,8 +254,7 @@
       "group_header": "6GR",
       "agenda_item": "10.5.2.3",
       "source_cells": [
-        "ce48c6e",
-        "c6e9713",
+        "cdbc676",
         "cad18e7"
       ],
       "description": "Uplink transmission scheme(s) for uplink channels",
@@ -309,8 +297,7 @@
       "group_header": "6GR",
       "agenda_item": "10.3.2",
       "source_cells": [
-        "ce48c6e",
-        "c6e9713",
+        "cdbc676",
         "cad18e7"
       ],
       "description": "Modulation",
@@ -348,7 +335,7 @@
       "group_header": "6GR",
       "agenda_item": "10.5.4.2",
       "source_cells": [
-        "ccda4f7"
+        "c489456"
       ],
       "description": "Downlink and uplink transmission without dynamic scheduling",
       "agenda_descriptions": [
@@ -390,7 +377,7 @@
       "group_header": "6GR",
       "agenda_item": "10.5.4.4",
       "source_cells": [
-        "ccda4f7"
+        "c489456"
       ],
       "description": "Handling of potential multiple uplink transmissions",
       "agenda_descriptions": [
@@ -432,7 +419,7 @@
       "group_header": "6GR",
       "agenda_item": "10.5.4.3",
       "source_cells": [
-        "ccda4f7"
+        "c489456"
       ],
       "description": "HARQ related Aspects",
       "agenda_descriptions": [
@@ -474,7 +461,7 @@
       "group_header": "6GR",
       "agenda_item": "10.3.2",
       "source_cells": [
-        "c996937"
+        "caca953"
       ],
       "description": "Modulation",
       "agenda_descriptions": [
@@ -511,7 +498,7 @@
       "group_header": "6GR",
       "agenda_item": "10.8",
       "source_cells": [
-        "c996937"
+        "caca953"
       ],
       "description": "ISAC",
       "agenda_descriptions": [
@@ -543,7 +530,7 @@
       "group_header": "",
       "agenda_item": null,
       "source_cells": [
-        "cb6dd25"
+        "ce07d16"
       ]
     },
     {
@@ -555,7 +542,7 @@
       "group_header": "6GR",
       "agenda_item": "10.7.1",
       "source_cells": [
-        "cb6dd25"
+        "ce07d16"
       ],
       "description": "NTN specific requirements and design",
       "agenda_descriptions": [
@@ -592,53 +579,47 @@
       "group_header": "R20",
       "agenda_item": null,
       "source_cells": [
-        "cb6dd25"
+        "ce07d16"
       ]
     }
   ],
-  "merged_at": "2026-11-19T01:02:30.950825+00:00",
+  "merged_at": "2026-12-15T01:06:31.368493+00:00",
   "meeting_id": "ran1#127",
   "schema_version": 3,
   "source_entries": {
     "Main Schedule": [
       {
-        "room_label": "Champions Ballroom A",
+        "room_label": "Main",
         "cell_text": "6GR (120)\n.10.5.3.3(30)\n\n.10.6.2 (20)\n.10.6.1.1 (35)\n.10.6.1.2 (35)",
         "fallback_start_time": null,
-        "cell_id": "c9fbe7c"
+        "cell_id": "c1a781b"
       },
       {
-        "room_label": "BMO 225-226",
-        "cell_text": "6GR (30)\n.10.5.2.1 (30)\n\n6GR (90)\n.10.5.2.2 (30)\n.10.5.2.3 (30)\n\n.10.3.2 Modulation (30)",
+        "room_label": "Brk1",
+        "cell_text": "AI 8.1 (30)\n\n\n6GR (90)\n.10.5.2.2 (30)\n.10.5.2.3 (30)\n\n.10.3.2 Modulation (30)",
         "fallback_start_time": null,
-        "cell_id": "ce48c6e"
+        "cell_id": "cdbc676"
       },
       {
-        "room_label": "BMO 214-215",
+        "room_label": "Brk2",
         "cell_text": "6GR (120)\n.10.5.4.2 (30)\n.10.5.4.4 (30)\n.10.5.4.3 (60)",
         "fallback_start_time": null,
-        "cell_id": "ccda4f7"
+        "cell_id": "c489456"
       },
       {
-        "room_label": "BMO 212",
+        "room_label": "Offline1",
         "cell_text": "Sorour (30)\n6GR (30)\n.10.3.2 Modulation (30)\n\nHiroki (90)\n6GR\n.10.8 Sensing (90)",
         "fallback_start_time": null,
-        "cell_id": "c996937"
+        "cell_id": "caca953"
       },
       {
-        "room_label": "BMO 221",
+        "room_label": "Offline2",
         "cell_text": "Sorouri (60)\nR20 NTN-NR (30)\n6GR .10.7.1 NTN (30)\n\nHiroki (60)\nR20\nA-IoT (60)",
         "fallback_start_time": null,
-        "cell_id": "cb6dd25"
+        "cell_id": "ce07d16"
       }
     ],
     "Sorour's schedule": [
-      {
-        "room_label": "Room 225-226",
-        "cell_text": "6GR (120)\nAI 10.5.2.1 (30)\n.10.5.2.2 (30)\n.10.5.2.3 (30)\n\n.10.3.2 Modulation (30)",
-        "fallback_start_time": null,
-        "cell_id": "c6e9713"
-      },
       {
         "room_label": "Room 225-226",
         "cell_text": "TBD: AI 8.1 (30)\n6GR (90)\nAI 10.5.2.2 PDSCH (30)\nAI 10.5.2.3 PUxCH (30)\nAI 10.3.2 Modulation (30)",
