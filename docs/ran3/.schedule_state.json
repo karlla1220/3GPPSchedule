@@ -1,161 +1,39 @@
 {
-  "meeting_id": "ran3#134",
-  "version": "20261120.1.0000",
+  "meeting_id": "ran3#135",
+  "version": "20261217.0.0000",
   "config_hash": "fdf80a0eb29dd64dbe8f8e0dbf1f6320eb2cbdcf53e080038977ac99443fe045",
   "schedule": {
-    "name": "RAN3_134_agenda_20261120_EOM.docx",
-    "url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN3/Inbox/Chairs_Notes/RAN3_134_agenda_20261120_EOM.docx",
-    "uploaded_at": "2026-11-20 19:48",
-    "size": 277801,
-    "sha256": "34439f430b81915d558f72e4c930f1f61a9194d9db64e4f34a3e58b4b3b0aba2",
-    "etag": null,
-    "last_modified": "Fri, 20 Nov 2026 19:48:38 GMT",
-    "ftp_modified": "213 20261120194838",
-    "content_type": "application/octet-stream",
-    "content_disposition": null
-  },
-  "offline": {
-    "name": "RAN3 offline discussion_ver_06.xlsx",
-    "url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN3/Offline_meeting_room/RAN3%20offline%20discussion_ver_06.xlsx",
-    "uploaded_at": "2026-11-19 19:12",
-    "size": 23298,
-    "sha256": "56f12f69a17de06574d46243b7c67b531f6b904853f7787557f00304cdf96703",
-    "etag": null,
-    "last_modified": "Thu, 19 Nov 2026 19:12:18 GMT",
-    "ftp_modified": "213 20261119191218",
-    "content_type": "application/octet-stream",
-    "content_disposition": null
-  },
-  "agenda": {
-    "name": "agenda.csv",
-    "url": "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_134/Agenda/agenda.csv",
-    "uploaded_at": "2026-12-15 05:42",
-    "size": 2828,
-    "sha256": "447a91ff8195ef425d9a1c52311d1917b6058ca7eb602f76aae203367014ef0f",
-    "etag": "\"c1d48b2578cdd1:0\"",
-    "last_modified": "Tue, 15 Dec 2026 05:42:02 GMT",
+    "name": "RAN3_135_agenda_20261217.docx",
+    "url": "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_135/Inbox/Chairs_Notes/RAN3_135_agenda_20261217.docx",
+    "uploaded_at": "2026-12-17 14:01",
+    "size": 151175,
+    "sha256": "f4e9abf46b60d2d05c5df74019d66c3911e19c8bd762bd076318b7bad832cecf",
+    "etag": "\"fb57d7132f8edd1:0\"",
+    "last_modified": "Thu, 17 Dec 2026 14:01:13 GMT",
     "ftp_modified": null,
-    "content_type": "application/octet-stream",
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     "content_disposition": null
   },
+  "offline": null,
+  "agenda": null,
   "metadata": {
-    "starts_on": "2026-11-16",
-    "ends_on": "2026-11-20",
-    "location": "Calgary",
-    "country": "CA",
-    "portal_timezone": "(GMT-07:00) Mountain Time (US & Canada)",
-    "portal_id": 60727,
-    "timezone": "America/Edmonton",
-    "starts_at": "2026-11-16T09:00:00-06:00",
-    "ends_at": "2026-11-20T17:30:00-06:00"
+    "starts_on": "2027-01-25",
+    "ends_on": "2027-01-29",
+    "location": "Japan",
+    "country": "JP",
+    "portal_timezone": "(GMT+09:00) Osaka, Sapporo, Tokyo",
+    "portal_id": 82694,
+    "timezone": "Asia/Tokyo",
+    "starts_at": "2027-01-25T09:00:00+09:00",
+    "ends_at": "2027-01-29T17:00:00+09:00"
   },
-  "cbs": {
-    "1": {
-      "agenda_item": "8.1",
-      "name": "CB: # 1_MultilingualPWS",
-      "moderator": "Nokia"
-    },
-    "2": {
-      "agenda_item": "9.1",
-      "name": "CB: # 2_R19PSCellinfo",
-      "moderator": "Huawei"
-    },
-    "3": {
-      "agenda_item": "9.2",
-      "name": "CB: # 3_R19UEperfm",
-      "moderator": "Huawei"
-    },
-    "4": {
-      "agenda_item": "9.3",
-      "name": "CB: # 4_CheckEndorsedCRs",
-      "moderator": "Huawei"
-    },
-    "5": {
-      "agenda_item": "10.3.1.3",
-      "name": "CB: # 5_6GRANCN_eval",
-      "moderator": "Samsung"
-    },
-    "6": {
-      "agenda_item": "10.3.2",
-      "name": "CB: # 6_6GConnectivity",
-      "moderator": "ZTE"
-    },
-    "7": {
-      "agenda_item": "10.6.1",
-      "name": "CB: # 7_6GContextFetch",
-      "moderator": "Huawei"
-    },
-    "8": {
-      "agenda_item": "10.6.2",
-      "name": "CB: # 8_6GDataBuffering",
-      "moderator": "CATT"
-    },
-    "9": {
-      "agenda_item": "10.8.1",
-      "name": "CB: # 9_6GServiceCharacterictics",
-      "moderator": "Nokia"
-    },
-    "AIML2": {
-      "agenda_item": "12.2.2",
-      "name": "CB: # AIML2_IntraCU-LTM",
-      "moderator": "CATT"
-    },
-    "AIML3": {
-      "agenda_item": "12.2.3",
-      "name": "CB: # AIML3_Inter-CU LTM",
-      "moderator": "ZTE"
-    },
-    "13": {
-      "agenda_item": "13.2",
-      "name": "CB: # 13_5GISAC",
-      "moderator": "Xiaomi"
-    },
-    "6GAIML1": {
-      "agenda_item": "10.5.1",
-      "name": "CB: # 6GAIML1_Usecase",
-      "moderator": "CATT"
-    },
-    "6GAIML2": {
-      "agenda_item": "10.5.2",
-      "name": "CB: # 6GAIML2_Framework",
-      "moderator": "ZTE"
-    },
-    "14": {
-      "agenda_item": "15.2",
-      "name": "CB: # 14_R20Mobility",
-      "moderator": "Lenovo"
-    },
-    "R20": {
-      "agenda_item": "11.2.2",
-      "name": "CB: # R20_SON&MDT_Intra-CULTM",
-      "moderator": "CATT"
-    },
-    "Rel20": {
-      "agenda_item": "14.4",
-      "name": "CB: # Rel20_AIoT",
-      "moderator": "LGE"
-    },
-    "19": {
-      "agenda_item": "31.2",
-      "name": "CB: # 19_TEI20mobrestriction",
-      "moderator": "Docomo"
-    },
-    "20": {
-      "agenda_item": "31.2",
-      "name": "CB: # 20_TEI20UEperm",
-      "moderator": "Huawei"
-    },
-    "21": {
-      "agenda_item": "31.2",
-      "name": "CB: # 21_TEI20NonMPS",
-      "moderator": "Ericsson"
-    }
-  },
+  "cbs": {},
   "llm": {
     "model": "gemini-3.8-flash",
     "uncertain": 1,
-    "applied": 1,
-    "kept_rules": 0
+    "applied": 0,
+    "kept_rules": 1,
+    "error": "LLM request failed after three attempts"
   },
   "warnings": []
 }

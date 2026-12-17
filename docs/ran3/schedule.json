@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "meeting_name": "RAN3#134",
+  "meeting_name": "RAN3#135",
   "days": [
     {
       "day_name": "Monday",
@@ -26,76 +26,9 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": "1–8",
-          "group_header": "Opening of the meeting (9:00am)",
-          "description": "Opening of the meeting (9:00am)\nReminders\nApproval of the Agenda\nApproval of the minutes from previous meetings\nDocuments for immediate consideration\nOrganizational topics",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "1",
-              "matched_agenda_item": "1",
-              "description": "Opening of the meeting (9:00am)",
-              "hierarchy": [
-                {
-                  "agenda_item": "1",
-                  "description": "Opening of the meeting (9:00am)"
-                }
-              ]
-            },
-            {
-              "agenda_item": "2",
-              "matched_agenda_item": "2",
-              "description": "Reminders",
-              "hierarchy": [
-                {
-                  "agenda_item": "2",
-                  "description": "Reminders"
-                }
-              ]
-            },
-            {
-              "agenda_item": "3",
-              "matched_agenda_item": "3",
-              "description": "Approval of the Agenda",
-              "hierarchy": [
-                {
-                  "agenda_item": "3",
-                  "description": "Approval of the Agenda"
-                }
-              ]
-            },
-            {
-              "agenda_item": "4",
-              "matched_agenda_item": "4",
-              "description": "Approval of the minutes from previous meetings",
-              "hierarchy": [
-                {
-                  "agenda_item": "4",
-                  "description": "Approval of the minutes from previous meetings"
-                }
-              ]
-            },
-            {
-              "agenda_item": "5",
-              "matched_agenda_item": "5",
-              "description": "Documents for immediate consideration",
-              "hierarchy": [
-                {
-                  "agenda_item": "5",
-                  "description": "Documents for immediate consideration"
-                }
-              ]
-            },
-            {
-              "agenda_item": "6",
-              "matched_agenda_item": "6",
-              "description": "Organizational topics",
-              "hierarchy": [
-                {
-                  "agenda_item": "6",
-                  "description": "Organizational topics"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 1",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -118,21 +51,9 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": "9",
-          "group_header": "Corrections to Rel-19 or earlier releases",
-          "description": "Corrections to Rel-19 or earlier releases",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "9",
-              "matched_agenda_item": "9",
-              "description": "Corrections to Rel-19 or earlier releases",
-              "hierarchy": [
-                {
-                  "agenda_item": "9",
-                  "description": "Corrections to Rel-19 or earlier releases"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 9",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -154,37 +75,16 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.3.1",
-          "group_header": "Study on 6G Radio",
-          "description": "RAN-CN control plane for non-connectivity services",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.1",
-              "matched_agenda_item": "10.3.1",
-              "description": "RAN-CN control plane for non-connectivity services",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.1",
-                  "description": "RAN-CN control plane for non-connectivity services"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.3.1",
-            "Not treated: 10.1,"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -200,36 +100,16 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.3.1",
-          "group_header": "Study on 6G Radio",
-          "description": "RAN-CN control plane for non-connectivity services",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.1",
-              "matched_agenda_item": "10.3.1",
-              "description": "RAN-CN control plane for non-connectivity services",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.1",
-                  "description": "RAN-CN control plane for non-connectivity services"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.3.1"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -237,7 +117,7 @@
           "stream": ""
         }
       ],
-      "date": "2026-11-16",
+      "date": "2027-01-25",
       "timeline": {
         "start": "09:00",
         "end": "19:00",
@@ -342,51 +222,16 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.1, 10.3.2",
-          "group_header": "Study on 6G Radio",
-          "description": "General\nRAN-CN control plane for connectivity services",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.1",
-              "matched_agenda_item": "10.1",
-              "description": "General",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.1",
-                  "description": "General"
-                }
-              ]
-            },
-            {
-              "agenda_item": "10.3.2",
-              "matched_agenda_item": "10.3.2",
-              "description": "RAN-CN control plane for connectivity services",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.2",
-                  "description": "RAN-CN control plane for connectivity services"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.1, 10.3.2"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -402,32 +247,16 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.2",
-          "group_header": "Study on 6G Radio",
-          "description": "Overall RAN architecture",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.2",
-              "matched_agenda_item": "10.2",
-              "description": "Overall RAN architecture",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.2",
-                  "description": "Overall RAN architecture"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.2"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -443,32 +272,16 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.6",
-          "group_header": "Study on 6G Radio",
-          "description": "Paging",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.6",
-              "matched_agenda_item": "10.6",
-              "description": "Paging",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.6",
-                  "description": "Paging"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.6"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -484,99 +297,53 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.8",
-          "group_header": "Study on 6G Radio",
-          "description": "Other functionalities",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.8",
-              "matched_agenda_item": "10.8",
-              "description": "Other functionalities",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.8",
-                  "description": "Other functionalities"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.8"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
-          "part": [
-            1,
-            2
-          ],
+          "part": null,
           "stream": ""
         },
         {
-          "name": "6G Offline (CB#5)",
-          "duration_minutes": 120,
-          "start_time": "17:00",
-          "end_time": "19:00",
+          "name": "6G Offline*",
+          "duration_minutes": 60,
+          "start_time": "19:00",
+          "end_time": "20:00",
           "day": "Tuesday",
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.3.1.3",
-          "group_header": "Study on 6G Radio",
-          "description": "Service Based Interface (SBI)",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.1.3",
-              "matched_agenda_item": "10.3.1.3",
-              "description": "Service Based Interface (SBI)",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.1",
-                  "description": "RAN-CN control plane for non-connectivity services"
-                },
-                {
-                  "agenda_item": "10.3.1.3",
-                  "description": "Service Based Interface (SBI)"
-                }
-              ]
-            }
-          ],
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G Offline (CB#5)",
-            "CB: # 5_6GRANCN_eval (moderator - Samsung)"
+            "6G Offline*",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
-          "part": [
-            2,
-            2
-          ],
+          "part": null,
           "stream": ""
         }
       ],
-      "date": "2026-11-17",
+      "date": "2027-01-26",
       "timeline": {
         "start": "08:00",
-        "end": "19:00",
+        "end": "20:00",
         "slot_minutes": 5,
         "label_minutes": 30,
         "breaks": [
@@ -614,15 +381,6 @@
           "kind": "",
           "detail": "",
           "stream": ""
-        },
-        {
-          "name": "Offline room",
-          "table_index": 0,
-          "room_index_in_table": 0,
-          "id": "offline",
-          "kind": "",
-          "detail": "",
-          "stream": ""
         }
       ],
       "sessions": [
@@ -647,9 +405,7 @@
             "6G Offline*",
             "* if needed"
           ],
-          "inferred_agenda_items": [
-            "10"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -664,21 +420,9 @@
           "room_col_end": 3,
           "chair": "Lixiang XU",
           "agenda_item": "12",
-          "group_header": "AI/ML for NG-RAN Phase 3 (RAN3-led)",
-          "description": "AI/ML for NG-RAN Phase 3 (RAN3-led)",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "12",
-              "matched_agenda_item": "12",
-              "description": "AI/ML for NG-RAN Phase 3 (RAN3-led)",
-              "hierarchy": [
-                {
-                  "agenda_item": "12",
-                  "description": "AI/ML for NG-RAN Phase 3 (RAN3-led)"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 12",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -693,35 +437,7 @@
           "stream": ""
         },
         {
-          "name": "Rel-20 Ambient IoT (GTW)",
-          "duration_minutes": 90,
-          "start_time": "09:00",
-          "end_time": "10:30",
-          "day": "Wednesday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": "Seokjung Kim",
-          "agenda_item": null,
-          "group_header": "",
-          "description": null,
-          "agenda_descriptions": [],
-          "room_ids": [
-            "offline"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "Rel-20 Ambient IoT (GTW)",
-            "Seokjung Kim (LGE)"
-          ],
-          "inferred_agenda_items": [
-            "14"
-          ],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "6G Offline (CB#9)",
+          "name": "6G Offline*",
           "duration_minutes": 30,
           "start_time": "10:30",
           "end_time": "11:00",
@@ -729,37 +445,17 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.8.1",
-          "group_header": "Study on 6G Radio",
-          "description": "Service Characteristics Awareness and Performance Monitoring",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.8.1",
-              "matched_agenda_item": "10.8.1",
-              "description": "Service Characteristics Awareness and Performance Monitoring",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.8",
-                  "description": "Other functionalities"
-                },
-                {
-                  "agenda_item": "10.8.1",
-                  "description": "Service Characteristics Awareness and Performance Monitoring"
-                }
-              ]
-            }
-          ],
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G Offline (CB#9)",
-            "CB: # 9_6GServiceCharacterictics (moderator - Nokia)"
+            "6G Offline*",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -776,69 +472,15 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": "13",
-          "group_header": "Integrated Sensing And Communication for NR (RAN3-led)",
-          "description": "Integrated Sensing And Communication for NR (RAN3-led)",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "13",
-              "matched_agenda_item": "13",
-              "description": "Integrated Sensing And Communication for NR (RAN3-led)",
-              "hierarchy": [
-                {
-                  "agenda_item": "13",
-                  "description": "Integrated Sensing And Communication for NR (RAN3-led)"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 13",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
             "ISAC SI: AI 13"
-          ],
-          "inferred_agenda_items": [],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "R20 SON/MDT (GTW)",
-          "duration_minutes": 120,
-          "start_time": "11:00",
-          "end_time": "13:00",
-          "day": "Wednesday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": "Ziqiao Liu, Xufei Dong",
-          "agenda_item": "11.2",
-          "group_header": "Data Collection for SON/MDT in NR Phase 5 (RAN3-led)",
-          "description": "MRO Enhancements",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "11.2",
-              "matched_agenda_item": "11.2",
-              "description": "MRO Enhancements",
-              "hierarchy": [
-                {
-                  "agenda_item": "11",
-                  "description": "Data Collection for SON/MDT in NR Phase 5 (RAN3-led)"
-                },
-                {
-                  "agenda_item": "11.2",
-                  "description": "MRO Enhancements"
-                }
-              ]
-            }
-          ],
-          "room_ids": [
-            "offline"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "R20 SON/MDT [AI:11.2] (GTW)",
-            "Ziqiao Liu (CATT), Xufei Dong (China Unicom)"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -855,25 +497,9 @@
           "room_col_end": 3,
           "chair": "Lixiang XU",
           "agenda_item": "10.5",
-          "group_header": "Study on 6G Radio",
-          "description": "AI/ML for RAN",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.5",
-              "matched_agenda_item": "10.5",
-              "description": "AI/ML for RAN",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.5",
-                  "description": "AI/ML for RAN"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -888,7 +514,7 @@
           "stream": ""
         },
         {
-          "name": "6G Offline (CB#8)",
+          "name": "6G Offline*",
           "duration_minutes": 30,
           "start_time": "16:30",
           "end_time": "17:00",
@@ -896,37 +522,17 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.6.2",
-          "group_header": "Study on 6G Radio",
-          "description": "Other",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.6.2",
-              "matched_agenda_item": "10.6.2",
-              "description": "Other",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.6",
-                  "description": "Paging"
-                },
-                {
-                  "agenda_item": "10.6.2",
-                  "description": "Other"
-                }
-              ]
-            }
-          ],
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G Offline (CB#8)",
-            "CB: # 8_6GDataBuffering (moderator - CATT)"
+            "6G Offline*",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -943,21 +549,9 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": "15",
-          "group_header": "NR mobility enhancements Phase 5",
-          "description": "NR mobility enhancements Phase 5",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "15",
-              "matched_agenda_item": "15",
-              "description": "NR mobility enhancements Phase 5",
-              "hierarchy": [
-                {
-                  "agenda_item": "15",
-                  "description": "NR mobility enhancements Phase 5"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 15",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -974,7 +568,7 @@
           "stream": ""
         },
         {
-          "name": "6G Offline (CB#6)",
+          "name": "XR",
           "duration_minutes": 120,
           "start_time": "17:00",
           "end_time": "19:00",
@@ -982,37 +576,18 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.3.2",
-          "group_header": "Study on 6G Radio",
-          "description": "RAN-CN control plane for connectivity services",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.2",
-              "matched_agenda_item": "10.3.2",
-              "description": "RAN-CN control plane for connectivity services",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.2",
-                  "description": "RAN-CN control plane for connectivity services"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "20",
+          "group_header": "AI 20",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G Offline (CB#6)",
-            "CB: # 6_6GConnectivity (moderator - ZTE)"
+            "XR: AI 20",
+            "6G Offline*",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1023,49 +598,24 @@
           "stream": ""
         },
         {
-          "name": "CB#5 (GTW)",
+          "name": "RAN3 Social Event",
           "duration_minutes": 60,
-          "start_time": "17:00",
-          "end_time": "18:00",
+          "start_time": "19:00",
+          "end_time": "20:00",
           "day": "Wednesday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Weiwei Wang",
-          "agenda_item": "10.3.1.3",
-          "group_header": "Study on 6G Radio",
-          "description": "Service Based Interface (SBI)",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.1.3",
-              "matched_agenda_item": "10.3.1.3",
-              "description": "Service Based Interface (SBI)",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.1",
-                  "description": "RAN-CN control plane for non-connectivity services"
-                },
-                {
-                  "agenda_item": "10.3.1.3",
-                  "description": "Service Based Interface (SBI)"
-                }
-              ]
-            }
-          ],
+          "chair": null,
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
-            "offline"
+            "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "CB#5 (GTW)",
-            "Weiwei Wang (Samsung)"
+            "RAN3 Social Event"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1073,10 +623,10 @@
           "stream": ""
         }
       ],
-      "date": "2026-11-18",
+      "date": "2027-01-27",
       "timeline": {
         "start": "08:00",
-        "end": "19:00",
+        "end": "20:00",
         "slot_minutes": 5,
         "label_minutes": 30,
         "breaks": [
@@ -1114,15 +664,6 @@
           "kind": "",
           "detail": "",
           "stream": ""
-        },
-        {
-          "name": "Offline room",
-          "table_index": 0,
-          "room_index_in_table": 0,
-          "id": "offline",
-          "kind": "",
-          "detail": "",
-          "stream": ""
         }
       ],
       "sessions": [
@@ -1147,9 +688,7 @@
             "6G Offline*",
             "* if needed"
           ],
-          "inferred_agenda_items": [
-            "10"
-          ],
+          "inferred_agenda_items": [],
           "email_details": [],
           "part": null,
           "stream": ""
@@ -1164,21 +703,9 @@
           "room_col_end": 3,
           "chair": "Xudong YANG",
           "agenda_item": "11",
-          "group_header": "Data Collection for SON/MDT in NR Phase 5 (RAN3-led)",
-          "description": "Data Collection for SON/MDT in NR Phase 5 (RAN3-led)",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "11",
-              "matched_agenda_item": "11",
-              "description": "Data Collection for SON/MDT in NR Phase 5 (RAN3-led)",
-              "hierarchy": [
-                {
-                  "agenda_item": "11",
-                  "description": "Data Collection for SON/MDT in NR Phase 5 (RAN3-led)"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 11",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -1193,35 +720,7 @@
           "stream": ""
         },
         {
-          "name": "ISAC offline (GTW)",
-          "duration_minutes": 90,
-          "start_time": "09:00",
-          "end_time": "10:30",
-          "day": "Thursday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": "Jiang Zheng Lisi Li",
-          "agenda_item": null,
-          "group_header": "",
-          "description": null,
-          "agenda_descriptions": [],
-          "room_ids": [
-            "offline"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "ISAC offline (GTW)",
-            "Jiang Zheng (China Telecom) Lisi Li (Xiaomi)"
-          ],
-          "inferred_agenda_items": [
-            "13"
-          ],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "6G Offline (CB#7)",
+          "name": "6G Offline*",
           "duration_minutes": 30,
           "start_time": "10:30",
           "end_time": "11:00",
@@ -1229,37 +728,17 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.6.1",
-          "group_header": "Study on 6G Radio",
-          "description": "UE context retrieval with and without Xa connectivity",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.6.1",
-              "matched_agenda_item": "10.6.1",
-              "description": "UE context retrieval with and without Xa connectivity",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.6",
-                  "description": "Paging"
-                },
-                {
-                  "agenda_item": "10.6.1",
-                  "description": "UE context retrieval with and without Xa connectivity"
-                }
-              ]
-            }
-          ],
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G Offline (CB#7)",
-            "CB: # 7_6GContextFetch (moderator - Huawei)"
+            "6G Offline*",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1276,21 +755,9 @@
           "room_col_end": 3,
           "chair": "Xudong YANG",
           "agenda_item": "14",
-          "group_header": "Solutions for Ambient IoT in NR Phase 2",
-          "description": "Solutions for Ambient IoT in NR Phase 2",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "14",
-              "matched_agenda_item": "14",
-              "description": "Solutions for Ambient IoT in NR Phase 2",
-              "hierarchy": [
-                {
-                  "agenda_item": "14",
-                  "description": "Solutions for Ambient IoT in NR Phase 2"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 14",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -1298,80 +765,6 @@
           "notes": [
             "Ambient IoT: AI 14",
             "X"
-          ],
-          "inferred_agenda_items": [],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "R20 mobility enhancements (GTW)",
-          "duration_minutes": 120,
-          "start_time": "11:00",
-          "end_time": "13:00",
-          "day": "Thursday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": "Shuigen Yang",
-          "agenda_item": null,
-          "group_header": "",
-          "description": null,
-          "agenda_descriptions": [],
-          "room_ids": [
-            "offline"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "R20 mobility enhancements (GTW)",
-            "Shuigen Yang (Lenovo)"
-          ],
-          "inferred_agenda_items": [
-            "15"
-          ],
-          "email_details": [],
-          "part": null,
-          "stream": ""
-        },
-        {
-          "name": "CB: # 9_6GServiceCharacterictics (GTW)",
-          "duration_minutes": 60,
-          "start_time": "13:00",
-          "end_time": "14:00",
-          "day": "Thursday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": "Arled Papa",
-          "agenda_item": "10.8.1",
-          "group_header": "Study on 6G Radio",
-          "description": "Service Characteristics Awareness and Performance Monitoring",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.8.1",
-              "matched_agenda_item": "10.8.1",
-              "description": "Service Characteristics Awareness and Performance Monitoring",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.8",
-                  "description": "Other functionalities"
-                },
-                {
-                  "agenda_item": "10.8.1",
-                  "description": "Service Characteristics Awareness and Performance Monitoring"
-                }
-              ]
-            }
-          ],
-          "room_ids": [
-            "offline"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "CB: # 9_6GServiceCharacterictics (GTW)",
-            "Arled Papa (Nokia)"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1388,21 +781,9 @@
           "room_col_end": 3,
           "chair": null,
           "agenda_item": "31",
-          "group_header": "Corrections and Enhancements to Rel-20",
-          "description": "Corrections and Enhancements to Rel-20",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "31",
-              "matched_agenda_item": "31",
-              "description": "Corrections and Enhancements to Rel-20",
-              "hierarchy": [
-                {
-                  "agenda_item": "31",
-                  "description": "Corrections and Enhancements to Rel-20"
-                }
-              ]
-            }
-          ],
+          "group_header": "AI 31",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
@@ -1427,36 +808,16 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.3.1",
-          "group_header": "Study on 6G Radio",
-          "description": "RAN-CN control plane for non-connectivity services",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.1",
-              "matched_agenda_item": "10.3.1",
-              "description": "RAN-CN control plane for non-connectivity services",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.1",
-                  "description": "RAN-CN control plane for non-connectivity services"
-                }
-              ]
-            }
-          ],
+          "agenda_item": "10",
+          "group_header": "AI 10",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G SI: AI 10.3.1"
+            "6G SI: AI 10"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1467,7 +828,7 @@
           "stream": ""
         },
         {
-          "name": "6G Offline (CB#6)",
+          "name": "6G Offline*",
           "duration_minutes": 30,
           "start_time": "16:30",
           "end_time": "17:00",
@@ -1475,37 +836,17 @@
           "room_col_start": 2,
           "room_col_end": 3,
           "chair": null,
-          "agenda_item": "10.3.2",
-          "group_header": "Study on 6G Radio",
-          "description": "RAN-CN control plane for connectivity services",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.2",
-              "matched_agenda_item": "10.3.2",
-              "description": "RAN-CN control plane for connectivity services",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.2",
-                  "description": "RAN-CN control plane for connectivity services"
-                }
-              ]
-            }
-          ],
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
             "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "6G Offline (CB#6)",
-            "CB: # 6_6GConnectivity (moderator - ZTE)"
+            "6G Offline*",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1513,45 +854,26 @@
           "stream": ""
         },
         {
-          "name": "CB: # 6GAIML2_Framework (GTW)",
-          "duration_minutes": 30,
-          "start_time": "16:30",
-          "end_time": "17:00",
+          "name": "6G Offline*",
+          "duration_minutes": 180,
+          "start_time": "17:00",
+          "end_time": "20:00",
           "day": "Thursday",
           "room_col_start": 2,
           "room_col_end": 3,
-          "chair": "Jiajun Chen",
-          "agenda_item": "10.5.2",
-          "group_header": "Study on 6G Radio",
-          "description": "AI/ML framework",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.5.2",
-              "matched_agenda_item": "10.5.2",
-              "description": "AI/ML framework",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.5",
-                  "description": "AI/ML for RAN"
-                },
-                {
-                  "agenda_item": "10.5.2",
-                  "description": "AI/ML framework"
-                }
-              ]
-            }
-          ],
+          "chair": null,
+          "agenda_item": null,
+          "group_header": "",
+          "description": null,
+          "agenda_descriptions": [],
           "room_ids": [
-            "offline"
+            "main"
           ],
           "room_scope": "assigned",
           "notes": [
-            "CB: # 6GAIML2_Framework (GTW)",
-            "Jiajun Chen (ZTE)"
+            "6G Offline*",
+            "(until 19:30 at latest)",
+            "* if needed"
           ],
           "inferred_agenda_items": [],
           "email_details": [],
@@ -1585,111 +907,12 @@
             2
           ],
           "stream": ""
-        },
-        {
-          "name": "6G Offline (CB#5)",
-          "duration_minutes": 120,
-          "start_time": "17:00",
-          "end_time": "19:00",
-          "day": "Thursday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": null,
-          "agenda_item": "10.3.1.3",
-          "group_header": "Study on 6G Radio",
-          "description": "Service Based Interface (SBI)",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.3.1.3",
-              "matched_agenda_item": "10.3.1.3",
-              "description": "Service Based Interface (SBI)",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.3",
-                  "description": "RAN-CN interface"
-                },
-                {
-                  "agenda_item": "10.3.1",
-                  "description": "RAN-CN control plane for non-connectivity services"
-                },
-                {
-                  "agenda_item": "10.3.1.3",
-                  "description": "Service Based Interface (SBI)"
-                }
-              ]
-            }
-          ],
-          "room_ids": [
-            "main"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "6G Offline (CB#5)",
-            "CB: # 5_6GRANCN_eval (moderator - Samsung)"
-          ],
-          "inferred_agenda_items": [],
-          "email_details": [],
-          "part": [
-            2,
-            2
-          ],
-          "stream": ""
-        },
-        {
-          "name": "CB: # 6GAIML1_Usecase (GTW)",
-          "duration_minutes": 60,
-          "start_time": "18:00",
-          "end_time": "19:00",
-          "day": "Thursday",
-          "room_col_start": 2,
-          "room_col_end": 3,
-          "chair": "Aijuan Liu",
-          "agenda_item": "10.5.1",
-          "group_header": "Study on 6G Radio",
-          "description": "AI/ML use cases",
-          "agenda_descriptions": [
-            {
-              "agenda_item": "10.5.1",
-              "matched_agenda_item": "10.5.1",
-              "description": "AI/ML use cases",
-              "hierarchy": [
-                {
-                  "agenda_item": "10",
-                  "description": "Study on 6G Radio"
-                },
-                {
-                  "agenda_item": "10.5",
-                  "description": "AI/ML for RAN"
-                },
-                {
-                  "agenda_item": "10.5.1",
-                  "description": "AI/ML use cases"
-                }
-              ]
-            }
-          ],
-          "room_ids": [
-            "offline"
-          ],
-          "room_scope": "assigned",
-          "notes": [
-            "CB: # 6GAIML1_Usecase (GTW)",
-            "Aijuan Liu (CATT)"
-          ],
-          "inferred_agenda_items": [],
-          "email_details": [],
-          "part": null,
-          "stream": ""
         }
       ],
-      "date": "2026-11-19",
+      "date": "2027-01-28",
       "timeline": {
         "start": "08:00",
-        "end": "19:00",
+        "end": "20:00",
         "slot_minutes": 5,
         "label_minutes": 30,
         "breaks": [
@@ -1852,8 +1075,6 @@
           "notes": [
             "CBs*",
             "END OF MEETING",
-            "End of Year Social",
-            "🍷 Event 🎉",
             "* if needed"
           ],
           "inferred_agenda_items": [],
@@ -1862,7 +1083,7 @@
           "stream": ""
         }
       ],
-      "date": "2026-11-20",
+      "date": "2027-01-29",
       "timeline": {
         "start": "08:00",
         "end": "16:30",
@@ -1887,33 +1108,27 @@
       "caveats": []
     }
   ],
-  "source_file": "RAN3_134_agenda_20261120_EOM.docx",
-  "generated_at": "2026-11-20 14:02",
+  "source_file": "RAN3_135_agenda_20261217.docx",
+  "generated_at": "2026-12-17 23:02",
   "contact_name": "",
   "contact_email": "",
   "source_files": [
-    "RAN3_134_agenda_20261120_EOM.docx",
-    "RAN3 offline discussion_ver_06.xlsx",
-    "agenda.csv"
+    "RAN3_135_agenda_20261217.docx"
   ],
   "source_labels": {
-    "RAN3_134_agenda_20261120_EOM.docx": "agenda_20261120",
-    "RAN3 offline discussion_ver_06.xlsx": "offline discussion_ver_06",
-    "agenda.csv": "agenda.csv"
+    "RAN3_135_agenda_20261217.docx": "agenda_20261217"
   },
   "source_urls": {
-    "RAN3_134_agenda_20261120_EOM.docx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN3/Inbox/Chairs_Notes/RAN3_134_agenda_20261120_EOM.docx",
-    "RAN3 offline discussion_ver_06.xlsx": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN3/Offline_meeting_room/RAN3%20offline%20discussion_ver_06.xlsx",
-    "agenda.csv": "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_134/Agenda/agenda.csv"
+    "RAN3_135_agenda_20261217.docx": "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_135/Inbox/Chairs_Notes/RAN3_135_agenda_20261217.docx"
   },
   "source_mails": {},
-  "timezone": "America/Edmonton",
+  "timezone": "Asia/Tokyo",
   "wg_id": "ran3",
-  "meeting_id": "ran3#134",
-  "starts_on": "2026-11-16",
-  "ends_on": "2026-11-20",
-  "starts_at": "2026-11-16T09:00:00-06:00",
-  "ends_at": "2026-11-20T17:30:00-06:00",
+  "meeting_id": "ran3#135",
+  "starts_on": "2027-01-25",
+  "ends_on": "2027-01-29",
+  "starts_at": "2027-01-25T09:00:00+09:00",
+  "ends_at": "2027-01-29T17:00:00+09:00",
   "is_demo": false,
   "topic_references": [],
   "topic_preamble": [],
