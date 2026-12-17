@@ -2,7 +2,7 @@
   "sync_url": "https://www.3gpp.org/ftp/Meetings_3GPP_SYNC/RAN3/",
   "archive_url": "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/",
   "meeting_specific": [
-    "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_134/",
+    "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_135-bis/",
     "https://www.3gpp.org/ftp/tsg_ran/WG3_Iu/TSGR3_135/"
   ],
   "meeting_specific_override": [],
