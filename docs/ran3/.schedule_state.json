@@ -31,9 +31,8 @@
   "llm": {
     "model": "gemini-3.8-flash",
     "uncertain": 1,
-    "applied": 0,
-    "kept_rules": 1,
-    "error": "LLM request failed after three attempts"
+    "applied": 1,
+    "kept_rules": 0
   },
   "warnings": []
 }
